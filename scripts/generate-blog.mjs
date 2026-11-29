@@ -149,6 +149,26 @@ function faqSchema(entries) {
     </script>`;
 }
 
+function howToSchema(meta, url) {
+  const howTo = meta.howTo;
+  if (!howTo?.steps?.length) return '';
+  return `
+    <script type="application/ld+json">
+      ${serializeJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'HowTo',
+        name: howTo.name || meta.h1,
+        description: meta.description,
+        step: howTo.steps.map((step, index) => ({
+          '@type': 'HowToStep',
+          position: index + 1,
+          name: step.name,
+          text: plainText(step.text),
+        })),
+      })}
+    </script>`;
+}
+
 function renderFaqs(faqs) {
   if (!faqs || faqs.length === 0) return '';
   const items = faqs
@@ -298,7 +318,7 @@ ${renderFaqs(meta.faqs)}
           },
         ],
       })}
-    </script>${faqSchema(faqEntries)}
+    </script>${faqSchema(faqEntries)}${howToSchema(meta, url)}
   </body>
 </html>
 `;
