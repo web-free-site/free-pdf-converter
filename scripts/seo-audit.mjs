@@ -2,11 +2,11 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import {
-  OFFICIAL_SITE_URL,
   canonicalBasePath,
   isIndexingBlocked,
   resolveSiteUrl,
 } from './indexing-policy.mjs';
+import { collectDistRouteSlugs } from './dist-routes.mjs';
 import { loadProductionEnv } from './load-production-env.mjs';
 import { createTranslationChecker } from './page-translation.mjs';
 
@@ -17,13 +17,10 @@ const __dirname = path.dirname(__filename);
 
 const DIST_DIR = path.resolve(__dirname, '../dist');
 const LOCALES_DIR = path.resolve(__dirname, '../public/locales');
-// The blog is BentoPDF's own content, so generate-blog.mjs and the hand-written
-// blog pages keep their canonicals on the official site, also in self-hosted
-// builds with a custom SITE_URL or BASE_URL.
 const SITE_URL = resolveSiteUrl();
 const BASE_PATH = (process.env.BASE_URL || '/').replace(/\/$/, '');
 const HOST = new URL(SITE_URL).hostname;
-const OFFICIAL_HOST = new URL(OFFICIAL_SITE_URL).hostname;
+const UPSTREAM_HOSTS = new Set(['bentopdf.com', 'www.bentopdf.com']);
 
 const NOINDEX_ALLOWLIST = new Set(['404.html', 'wasm-settings.html']);
 const SKIP_DIRS = new Set([
@@ -106,6 +103,71 @@ function hasTrailingSlash(href) {
   return pathname !== '/' && pathname.endsWith('/');
 }
 
+function hostFromHref(href) {
+  try {
+    return new URL(href).hostname;
+  } catch {
+    return null;
+  }
+}
+
+function auditNoUpstreamSeoUrls(file, html) {
+  const tagUrls = [
+    ...findAll(
+      html,
+      /<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/g
+    ),
+    ...findAll(
+      html,
+      /<meta[^>]+property=["']og:url["'][^>]*content=["']([^"']+)["']/g
+    ),
+    ...findAll(
+      html,
+      /<meta[^>]+name=["']twitter:url["'][^>]*content=["']([^"']+)["']/g
+    ),
+    ...findAll(
+      html,
+      /<link[^>]+rel=["']alternate["'][^>]*hreflang=["'][^"']+["'][^>]*href=["']([^"']+)["']/g
+    ),
+  ];
+  for (const href of tagUrls) {
+    const host = hostFromHref(href);
+    if (host && UPSTREAM_HOSTS.has(host)) {
+      fail(
+        'upstream-seo',
+        `${file.rel}: SEO tag still references upstream URL ${href}`
+      );
+    }
+  }
+
+  const ldBlocks = [
+    ...html.matchAll(
+      /<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/g
+    ),
+  ].map((m) => m[1]);
+  for (const block of ldBlocks) {
+    if (!/bentopdf\.com/i.test(block)) continue;
+    if (/"url"\s*:\s*"https?:\/\/[^"]*bentopdf\.com/i.test(block)) {
+      fail(
+        'upstream-seo',
+        `${file.rel}: JSON-LD url still references bentopdf.com`
+      );
+    }
+    if (/"@id"\s*:\s*"https?:\/\/[^"]*bentopdf\.com/i.test(block)) {
+      fail(
+        'upstream-seo',
+        `${file.rel}: JSON-LD @id still references bentopdf.com`
+      );
+    }
+    if (/"item"\s*:\s*"https?:\/\/[^"]*bentopdf\.com/i.test(block)) {
+      fail(
+        'upstream-seo',
+        `${file.rel}: JSON-LD breadcrumb item still references bentopdf.com`
+      );
+    }
+  }
+}
+
 function isBlogPage(rel) {
   return rel.startsWith('blog/');
 }
@@ -116,7 +178,10 @@ function expectedCanonicalForFile(rel) {
   const baseName = fileName.replace(/\.html$/, '');
   const slug = baseName === 'index' ? '' : baseName;
   if (isBlogPage(rel)) {
-    return `${OFFICIAL_SITE_URL}/blog${slug ? `/${slug}` : ''}`;
+    return `${SITE_URL}/blog${slug ? `/${slug}` : ''}`;
+  }
+  if (parts.length === 1 && baseName === 'index') {
+    return `${SITE_URL}/${parts[0]}`;
   }
   const segments = [SITE_URL];
   const canonicalBase = canonicalBasePath();
@@ -137,6 +202,8 @@ function expectedCanonicalForFile(rel) {
 function auditHtml(file, knownSlugs) {
   const html = fs.readFileSync(file.full, 'utf-8');
   const isLocalized = file.rel.split('/').some((seg) => LOCALE_DIRS.has(seg));
+
+  auditNoUpstreamSeoUrls(file, html);
 
   if (!isLocalized && /[—–]/.test(html)) {
     fail(
@@ -212,11 +279,15 @@ function auditHtml(file, knownSlugs) {
           `${file.rel}: homepage canonical should end with "/" (got "${actual}")`
         );
       }
-      const expectedHost = isBlogPage(file.rel) ? OFFICIAL_HOST : HOST;
-      if (url.hostname !== expectedHost) {
-        warn(
+      if (UPSTREAM_HOSTS.has(url.hostname)) {
+        fail(
           'canonical',
-          `${file.rel}: canonical host "${url.hostname}" != expected "${expectedHost}"`
+          `${file.rel}: canonical still points at upstream host "${url.hostname}"`
+        );
+      } else if (url.hostname !== HOST) {
+        fail(
+          'canonical',
+          `${file.rel}: canonical host "${url.hostname}" != expected "${HOST}"`
         );
       }
     } catch {
@@ -276,7 +347,12 @@ function auditHtml(file, knownSlugs) {
     if (!m) continue;
     try {
       const url = new URL(m[1]);
-      if (url.hostname !== HOST) {
+      if (UPSTREAM_HOSTS.has(url.hostname)) {
+        fail(
+          'hreflang',
+          `${file.rel}: hreflang still points at upstream host "${url.hostname}"`
+        );
+      } else if (url.hostname !== HOST) {
         fail(
           'hreflang',
           `${file.rel}: hreflang href host "${url.hostname}" != expected "${HOST}"`
@@ -425,11 +501,7 @@ function main() {
     fail('audit', 'no HTML files found in dist/');
   }
 
-  const knownSlugs = new Set(
-    files
-      .filter((f) => !f.rel.includes('/'))
-      .map((f) => f.rel.replace(/\.html$/, ''))
-  );
+  const knownSlugs = collectDistRouteSlugs(DIST_DIR);
   for (const file of files) auditHtml(file, knownSlugs);
   auditSitemap();
 
