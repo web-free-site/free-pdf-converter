@@ -149,6 +149,15 @@ function generateSitemap() {
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 `;
 
+  const howToGuides = fs.readdirSync(DIST_DIR).filter((entry) => {
+    if (!entry.startsWith('how-to-')) return false;
+    const full = path.join(DIST_DIR, entry);
+    return (
+      fs.statSync(full).isDirectory() &&
+      fs.existsSync(path.join(full, 'index.html'))
+    );
+  });
+
   for (const pageName of htmlFiles) {
     const priority = getPriority(pageName);
     const url = buildUrl('en', pageName);
@@ -172,6 +181,26 @@ function generateSitemap() {
 `;
   }
 
+  for (const guide of howToGuides) {
+    const url = `${SITE_URL}/${guide}`;
+    const sourcePath = path.join(projectRoot, 'public', guide, 'index.html');
+    let lastmod;
+    try {
+      lastmod = fs.statSync(sourcePath).mtime.toISOString().slice(0, 10);
+    } catch {
+      lastmod = new Date().toISOString().slice(0, 10);
+    }
+    sitemap += `  <url>
+    <loc>${url}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <priority>0.75</priority>
+  </url>
+`;
+  }
+  if (howToGuides.length > 0) {
+    console.log(`   How-to guides: ${howToGuides.length} URLs added`);
+  }
+
   const blogDir = path.join(DIST_DIR, 'blog');
   let blogCount = 0;
   if (fs.existsSync(blogDir)) {
@@ -181,7 +210,7 @@ function generateSitemap() {
       .map((file) => file.replace('.html', ''));
     for (const name of blogFiles) {
       const url =
-        name === 'index' ? `${SITE_URL}/blog/` : `${SITE_URL}/blog/${name}`;
+        name === 'index' ? `${SITE_URL}/blog` : `${SITE_URL}/blog/${name}`;
       const sourcePath = path.join(projectRoot, 'blog', `${name}.html`);
       let lastmod;
       try {

@@ -80,4 +80,16 @@ for (const file of files) {
     n++;
   }
 }
-console.log(`[branding] Updated ${n} HTML files for ${BRAND} @ ${SITE_URL}`);
+
+for (const extra of ['sitemap.xml', 'robots.txt']) {
+  const p = path.join(DIST, extra);
+  if (!fs.existsSync(p)) continue;
+  const prev = fs.readFileSync(p, 'utf8');
+  const next = brandHtml(prev);
+  if (next !== prev) {
+    fs.writeFileSync(p, next);
+    n++;
+  }
+}
+
+console.log(`[branding] Updated ${n} dist files for ${BRAND} @ ${SITE_URL}`);
