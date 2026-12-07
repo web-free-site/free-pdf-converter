@@ -41,6 +41,20 @@ function brandHtml(html) {
     /"url":\s*"https:\/\/free-pdf-converter\.web-free\.site"(?!\/)/g,
     `"url": "${SITE_URL}/"`
   );
+  out = out.replaceAll('contact@bentopdf.com', `${SITE_URL}/contact`);
+  out = out.replace(
+    /not even on the live website at bentopdf\.com/gi,
+    'through third-party analytics on this site'
+  );
+  out = out.replace(/\bat bentopdf\.com\b/gi, 'on this site');
+  out = out.replace(
+    /\bOn bentopdf\.com it's included\b/gi,
+    'On the upstream hosted build it is included'
+  );
+  out = out.replace(
+    /"description":\s*"Learn how to [^"]+ using BentoPDF"/g,
+    (m) => m.replace('BentoPDF', BRAND)
+  );
   return out;
 }
 

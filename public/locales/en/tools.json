@@ -21,11 +21,11 @@
   "convertToPdf": "Convert to PDF",
   "pdfMultiTool": {
     "name": "PDF Multi Tool",
-    "subtitle": "Merge, Split, Organize, Delete, Rotate, Add Blank Pages, Extract and Duplicate in a unified interface."
+    "subtitle": "Handle merging, splitting, rotating, and page cleanup from one screen when a single tool is not enough."
   },
   "mergePdf": {
     "name": "Merge PDF",
-    "subtitle": "Combine multiple PDFs into one file. Preserves Bookmarks.",
+    "subtitle": "Glue several PDFs end to end into one document and keep existing bookmarks when possible.",
     "retainPageLabels": "Keep original page labels from each file",
     "retainPageLabelsHint": "Off (default): the merged PDF uses natural page numbering 1–N. On: each file's original page labels are preserved (may produce duplicate labels).",
     "removeDuplicateFonts": "Remove duplicate fonts",
@@ -46,19 +46,19 @@
   },
   "splitPdf": {
     "name": "Split PDF",
-    "subtitle": "Extract a range of pages into a new PDF."
+    "subtitle": "Pull out page ranges from a PDF and save them as a smaller file."
   },
   "compressPdf": {
     "name": "Compress PDF",
-    "subtitle": "Reduce the file size of your PDF."
+    "subtitle": "Shrink oversized PDFs so they fit email attachments and chat uploads."
   },
   "pdfEditor": {
     "name": "PDF Editor",
-    "subtitle": "Annotate, highlight, redact, comment, add shapes/images, search, and view PDFs."
+    "subtitle": "Mark up PDFs with highlights, notes, shapes, and redactions without desktop software."
   },
   "editPdfText": {
     "name": "Edit PDF Text",
-    "subtitle": "Click any paragraph and edit it in place with live reflow, fonts, and styling.",
+    "subtitle": "Rewrite body text directly on the page with updated fonts and layout that reflows as you type.",
     "saved": "PDF saved successfully! ({{size}} KB)",
     "failedToLoad": "Failed to load the PDF Text Editor.",
     "loadingFonts": "Loading fonts...",
@@ -176,32 +176,32 @@
   },
   "jpgToPdf": {
     "name": "JPG to PDF",
-    "subtitle": "Create a PDF from JPG, JPEG, and JPEG2000 (JP2/JPX) images."
+    "subtitle": "Turn JPEG photos into a single PDF, ready to print or share."
   },
   "signPdf": {
     "name": "Sign PDF",
-    "subtitle": "Draw, type, or upload your signature."
+    "subtitle": "Place a handwritten, typed, or imported signature on any page."
   },
   "cropPdf": {
     "name": "Crop PDF",
-    "subtitle": "Trim the margins of every page in your PDF."
+    "subtitle": "Cut away extra white space or margins around each page."
   },
   "extractPages": {
     "name": "Extract Pages",
-    "subtitle": "Save a selection of pages as new files."
+    "subtitle": "Export only the pages you need into new PDF files."
   },
   "duplicateOrganize": {
     "name": "Duplicate & Organize",
-    "subtitle": "Duplicate, reorder, and delete pages.",
+    "subtitle": "Copy, shuffle, or drop pages to rebuild the page order you want.",
     "saveChanges": "Save Changes"
   },
   "deletePages": {
     "name": "Delete Pages",
-    "subtitle": "Remove specific pages from your document."
+    "subtitle": "Cut unwanted pages out of a PDF in a few clicks."
   },
   "editBookmarks": {
     "name": "Edit Bookmarks",
-    "subtitle": "Add, edit, import, delete and extract PDF bookmarks.",
+    "subtitle": "Create, rename, import, or export navigational bookmarks inside a PDF.",
     "autoExtractExisting": "Auto-extract existing bookmarks",
     "importSectionTitle": "Or Import Bookmarks",
     "csvFormat": "CSV format: title,page,level",
@@ -212,7 +212,7 @@
   },
   "tableOfContents": {
     "name": "Table of Contents",
-    "subtitle": "Generate a table of contents page from PDF bookmarks.",
+    "subtitle": "Build a contents page automatically from existing PDF bookmarks.",
     "titleLabel": "TOC Title",
     "fontSize": "Font Size",
     "fontFamily": "Font Family",
@@ -228,11 +228,11 @@
   },
   "pageNumbers": {
     "name": "Page Numbers",
-    "subtitle": "Insert page numbers into your document."
+    "subtitle": "Print consistent page numbers in the footer or header of every sheet."
   },
   "addPageLabels": {
     "name": "Add Page Labels",
-    "subtitle": "Apply PDF page labels with Roman numerals, prefixes, and custom starts.",
+    "subtitle": "Define custom page labels such as roman numerals or prefixed sections.",
     "uploadHint": "PDF file",
     "howLabelsWorkTitle": "How labels work",
     "howLabelsWorkStep1": "Leave Page Range empty to label all pages.",
@@ -291,24 +291,24 @@
   },
   "batesNumbering": {
     "name": "Bates Numbering",
-    "subtitle": "Add sequential Bates numbers across one or more PDF files."
+    "subtitle": "Stamp unique Bates identifiers across a document set for legal production."
   },
   "addWatermark": {
     "name": "Add Watermark",
-    "subtitle": "Stamp text or an image over your PDF pages.",
+    "subtitle": "Layer repeating text or a logo image across pages to discourage copying.",
     "applyToAllPages": "Apply to all pages"
   },
   "headerFooter": {
     "name": "Header & Footer",
-    "subtitle": "Add text to the top and bottom of pages."
+    "subtitle": "Repeat titles, dates, or filenames at the top or bottom of each page."
   },
   "invertColors": {
     "name": "Invert Colors",
-    "subtitle": "Create a \"dark mode\" version of your PDF."
+    "subtitle": "Swap light and dark colors for easier night reading."
   },
   "scannerEffect": {
     "name": "Scanner Effect",
-    "subtitle": "Make your PDF look like a scanned document.",
+    "subtitle": "Add subtle noise and contrast so a digital PDF resembles a paper scan.",
     "scanSettings": "Scan Settings",
     "colorspace": "Colorspace",
     "gray": "Gray",
@@ -325,7 +325,7 @@
   },
   "adjustColors": {
     "name": "Adjust Colors",
-    "subtitle": "Fine-tune brightness, contrast, saturation and more in your PDF.",
+    "subtitle": "Tune brightness, contrast, and saturation sliders on PDF page content.",
     "colorSettings": "Color Settings",
     "brightness": "Brightness",
     "contrast": "Contrast",
@@ -339,15 +339,15 @@
   },
   "backgroundColor": {
     "name": "Background Color",
-    "subtitle": "Change the background color of your PDF."
+    "subtitle": "Fill page backgrounds with a solid color behind existing content."
   },
   "changeTextColor": {
     "name": "Change Text Color",
-    "subtitle": "Change the color of text in your PDF."
+    "subtitle": "Recolor selected text without leaving the browser."
   },
   "addStamps": {
     "name": "Add Stamps",
-    "subtitle": "Add image stamps to your PDF using the annotation toolbar.",
+    "subtitle": "Place ready-made or custom stamp images on forms and contracts.",
     "usernameLabel": "Stamp Username",
     "usernamePlaceholder": "Enter your name (for stamps)",
     "usernameHint": "This name will appear on stamps you create.",
@@ -355,57 +355,57 @@
   },
   "removeAnnotations": {
     "name": "Remove Annotations",
-    "subtitle": "Strip comments, highlights, and links."
+    "subtitle": "Delete comments, sticky notes, and markup layers from a PDF."
   },
   "pdfFormFiller": {
     "name": "PDF Form Filler",
-    "subtitle": "Fill in forms directly in the browser. Also supports XFA forms.",
+    "subtitle": "Complete interactive PDF forms, including many legacy XFA layouts.",
     "uploadHint": "Upload a PDF with form fields. Fill them directly in the viewer below, then click the button to save and download the filled form. Also supports XFA forms.",
     "xfaNoteTitle": "Note on XFA Forms:",
     "xfaNoteDescription": "XFA (XML Forms Architecture) is a legacy format that's only supported by certain PDF viewers like BentoPDF and Firefox. If you open an XFA PDF in other software and see blank pages or no form fields, it means that viewer doesn't support XFA. To view and fill XFA forms properly, use Firefox or BentoPDF's Form Filler."
   },
   "createPdfForm": {
     "name": "Create PDF Form",
-    "subtitle": "Create fillable PDF forms with drag-and-drop text fields.",
+    "subtitle": "Drop text fields onto a blank PDF to make a fillable form.",
     "orSeparator": "OR",
     "createBlankPdf": "Create Blank PDF"
   },
   "removeBlankPages": {
     "name": "Remove Blank Pages",
-    "subtitle": "Automatically detect and delete blank pages.",
+    "subtitle": "Find and remove pages that contain almost no visible content.",
     "sensitivityHint": "Higher = stricter, only purely blank pages. Lower = allows pages with some content."
   },
   "imageToPdf": {
     "name": "Images to PDF",
-    "subtitle": "Convert JPG, PNG, BMP, GIF, TIFF, PNM, PGM, PBM, PPM, PAM, JXR, JPX, JP2, PSD, SVG, HEIC, WebP to PDF."
+    "subtitle": "Batch assorted image formats into one or more PDF documents."
   },
   "pngToPdf": {
     "name": "PNG to PDF",
-    "subtitle": "Create a PDF from one or more PNG images."
+    "subtitle": "Bundle PNG graphics into a PDF with layout controls."
   },
   "webpToPdf": {
     "name": "WebP to PDF",
-    "subtitle": "Create a PDF from one or more WebP images."
+    "subtitle": "Convert modern WebP pictures into a standard PDF album."
   },
   "svgToPdf": {
     "name": "SVG to PDF",
-    "subtitle": "Create a PDF from one or more SVG images."
+    "subtitle": "Render vector SVG artwork into fixed-layout PDF pages."
   },
   "bmpToPdf": {
     "name": "BMP to PDF",
-    "subtitle": "Create a PDF from one or more BMP images."
+    "subtitle": "Wrap bitmap BMP files in a portable PDF container."
   },
   "heicToPdf": {
     "name": "HEIC to PDF",
-    "subtitle": "Create a PDF from one or more HEIC images."
+    "subtitle": "Open iPhone HEIC shots and save them as a widely compatible PDF."
   },
   "tiffToPdf": {
     "name": "TIFF to PDF",
-    "subtitle": "Create a PDF from one or more TIFF images."
+    "subtitle": "Merge TIFF scans, including multi-page stacks, into PDF."
   },
   "textToPdf": {
     "name": "Text to PDF",
-    "subtitle": "Convert a plain text file into a PDF.",
+    "subtitle": "Wrap plain .txt files in a printable PDF layout.",
     "uploadFiles": "Upload Files",
     "typeText": "Type Text",
     "acceptedFormats": "Text files (.txt)",
@@ -418,7 +418,7 @@
   },
   "jsonToPdf": {
     "name": "JSON to PDF",
-    "subtitle": "Convert JSON files to PDF format.",
+    "subtitle": "Pretty-print JSON data into a readable PDF report.",
     "noteLabel": "Note:",
     "noteText": "Only JSON files created by the PDF-to-JSON converter tool are supported. Standard JSON files from other tools will not work.",
     "acceptedFormats": "Multiple JSON files",
@@ -437,7 +437,7 @@
   },
   "pdfToJpg": {
     "name": "PDF to JPG",
-    "subtitle": "Convert each PDF page into a JPG image.",
+    "subtitle": "Rasterize every PDF page to a JPEG image file.",
     "imageQuality": "Image Quality",
     "imageQualityExplanation": "Higher quality = larger file size",
     "alert": {
@@ -454,7 +454,7 @@
   },
   "pdfToPng": {
     "name": "PDF to PNG",
-    "subtitle": "Convert each PDF page into a PNG image.",
+    "subtitle": "Save each PDF page as a lossless PNG graphic.",
     "imageScale": "Image Scale",
     "imageScaleExplanation": "Higher scale = better quality but larger file size",
     "alert": {
@@ -471,7 +471,7 @@
   },
   "pdfToWebp": {
     "name": "PDF to WebP",
-    "subtitle": "Convert each PDF page into a WebP image.",
+    "subtitle": "Produce compact WebP images from PDF pages.",
     "imageQuality": "Image Quality",
     "imageQualityExplanation": "Higher quality = larger file size",
     "alert": {
@@ -488,7 +488,7 @@
   },
   "pdfToBmp": {
     "name": "PDF to BMP",
-    "subtitle": "Convert each PDF page into a BMP image.",
+    "subtitle": "Export pages as uncompressed BMP bitmaps.",
     "alert": {
       "invalidFile": "Invalid File",
       "invalidFileExplanation": "Please upload a PDF file.",
@@ -503,7 +503,7 @@
   },
   "pdfToTiff": {
     "name": "PDF to TIFF",
-    "subtitle": "Convert each PDF page into a TIFF image.",
+    "subtitle": "Generate TIFF scans from PDF pages, one file per page.",
     "dpi": "DPI (Resolution)",
     "dpiExplanation": "Higher DPI = better quality for printing, larger file size",
     "compression": "Compression",
@@ -524,7 +524,7 @@
   },
   "pdfToCbz": {
     "name": "PDF to CBZ",
-    "subtitle": "Convert a PDF into a CBZ (Comic Book Archive) file for comic readers.",
+    "subtitle": "Package PDF pages into a CBZ comic archive.",
     "imageFormat": "Image Format",
     "quality": "Image Quality",
     "qualityExplanation": "Higher quality = larger file size",
@@ -554,11 +554,11 @@
   },
   "pdfToGreyscale": {
     "name": "PDF to Greyscale",
-    "subtitle": "Convert all colors to black and white."
+    "subtitle": "Remove color information so the PDF prints in black and white."
   },
   "pdfToJson": {
     "name": "PDF to JSON",
-    "subtitle": "Convert PDF files to JSON format.",
+    "subtitle": "Serialize PDF structure and text into JSON for scripts.",
     "convertButton": "Convert to JSON",
     "status": {
       "selectAtLeastOne": "Please select at least 1 PDF file",
@@ -576,7 +576,7 @@
   },
   "ocrPdf": {
     "name": "OCR PDF",
-    "subtitle": "Make a PDF searchable and copyable.",
+    "subtitle": "Run optical character recognition so scanned pages become searchable.",
     "languagesInDocument": "Languages in Document",
     "searchLanguagesPlaceholder": "Search for languages...",
     "selectedLabel": "Selected:",
@@ -630,13 +630,13 @@
   },
   "alternateMerge": {
     "name": "Alternate & Mix Pages",
-    "subtitle": "Merge PDFs by alternating pages from each PDF. Preserves Bookmarks.",
+    "subtitle": "Interleave pages from multiple PDFs in a custom order.",
     "retainPageLabels": "Keep original page labels from each file",
     "retainPageLabelsHint": "Off (default): the merged PDF uses natural page numbering 1–N. On: each file's original page labels are preserved (may produce duplicate labels)."
   },
   "duplexCollate": {
     "name": "Duplex Collate",
-    "subtitle": "Reorder a PDF scanned as two blocks (all fronts, then all backs) into proper front/back order.",
+    "subtitle": "Fix duplex scans so fronts and backs read in proper sequence.",
     "totalPagesLabel": "Total pages:",
     "splitAfterPageLabel": "Split after page",
     "splitAfterPagePlaceholder": "e.g. 50",
@@ -681,59 +681,59 @@
   },
   "addAttachments": {
     "name": "Add Attachments",
-    "subtitle": "Embed one or more files into your PDF."
+    "subtitle": "Pack supporting files inside the PDF as attachments."
   },
   "extractAttachments": {
     "name": "Extract Attachments",
-    "subtitle": "Extract all embedded files from PDF(s) as a ZIP."
+    "subtitle": "Download embedded attachments bundled as a ZIP archive."
   },
   "editAttachments": {
     "name": "Edit Attachments",
-    "subtitle": "View or remove attachments in your PDF."
+    "subtitle": "List, preview, or delete files stored inside a PDF."
   },
   "dividePages": {
     "name": "Divide Pages",
-    "subtitle": "Divide pages horizontally or vertically."
+    "subtitle": "Split individual pages into separate columns or rows."
   },
   "addBlankPage": {
     "name": "Add Blank Page",
-    "subtitle": "Insert an empty page anywhere in your PDF."
+    "subtitle": "Drop a new empty sheet before or after any page."
   },
   "reversePages": {
     "name": "Reverse Pages",
-    "subtitle": "Flip the order of all pages in your document."
+    "subtitle": "Flip the entire page sequence from last to first."
   },
   "rotatePdf": {
     "name": "Rotate PDF",
-    "subtitle": "Turn pages in 90-degree increments."
+    "subtitle": "Rotate selected pages by 90-degree steps."
   },
   "rotateCustom": {
     "name": "Rotate by Custom Degrees",
-    "subtitle": "Rotate pages by any custom angle."
+    "subtitle": "Set an exact rotation angle for stubborn scanned pages."
   },
   "nUpPdf": {
     "name": "N-Up PDF",
-    "subtitle": "Arrange multiple pages onto a single sheet."
+    "subtitle": "Fit two or more pages on one printed sheet to save paper."
   },
   "combineToSinglePage": {
     "name": "Combine to Single Page",
-    "subtitle": "Stitch all pages into one continuous scroll."
+    "subtitle": "Concatenate all pages into one very tall scrolling page."
   },
   "viewMetadata": {
     "name": "View Metadata",
-    "subtitle": "Inspect the hidden properties of your PDF."
+    "subtitle": "Read title, author, and other document properties stored in the file."
   },
   "editMetadata": {
     "name": "Edit Metadata",
-    "subtitle": "Change the author, title, and other properties."
+    "subtitle": "Update author, title, keywords, and other info fields."
   },
   "pdfsToZip": {
     "name": "PDFs to ZIP",
-    "subtitle": "Package multiple PDF files into a ZIP archive."
+    "subtitle": "Zip together multiple PDFs for a single download."
   },
   "comparePdfs": {
     "name": "Compare PDFs",
-    "subtitle": "Compare two PDFs side by side.",
+    "subtitle": "Open two PDFs beside each other to spot visual differences.",
     "firstPdf": "First PDF",
     "secondPdf": "Second PDF",
     "clickOrDrop": "Click or drop",
@@ -777,27 +777,27 @@
   },
   "posterizePdf": {
     "name": "Posterize PDF",
-    "subtitle": "Split a large page into multiple smaller pages."
+    "subtitle": "Slice an oversized poster page into printable tiles."
   },
   "fixPageSize": {
     "name": "Fix Page Size",
-    "subtitle": "Standardize all pages to a uniform size."
+    "subtitle": "Normalize mixed page sizes to one consistent dimension."
   },
   "linearizePdf": {
     "name": "Linearize PDF",
-    "subtitle": "Optimize PDF for fast web viewing."
+    "subtitle": "Restructure a PDF so the first pages display quickly in a browser."
   },
   "pageDimensions": {
     "name": "Page Dimensions",
-    "subtitle": "Analyze page size, orientation, and units."
+    "subtitle": "Report width, height, orientation, and units for every page."
   },
   "removeRestrictions": {
     "name": "Remove Restrictions",
-    "subtitle": "Remove password protection and security restrictions associated with digitally signed PDF files."
+    "subtitle": "Clear printing or editing locks on signed or protected PDFs when permitted."
   },
   "repairPdf": {
     "name": "Repair PDF",
-    "subtitle": "Recover data from corrupted or damaged PDF files."
+    "subtitle": "Attempt recovery when a PDF will not open or reports errors."
   },
   "encryptPdf": {
     "name": "Encrypt PDF",
@@ -805,7 +805,7 @@
   },
   "sanitizePdf": {
     "name": "Sanitize PDF",
-    "subtitle": "Remove metadata, annotations, scripts, and more."
+    "subtitle": "Strip scripts, metadata, comments, and other hidden payloads."
   },
   "decryptPdf": {
     "name": "Decrypt PDF",
@@ -813,55 +813,55 @@
   },
   "flattenPdf": {
     "name": "Flatten PDF",
-    "subtitle": "Make form fields and annotations non-editable."
+    "subtitle": "Bake form entries and annotations into the page so they cannot be edited."
   },
   "removeMetadata": {
     "name": "Remove Metadata",
-    "subtitle": "Strip hidden data from your PDF."
+    "subtitle": "Erase hidden document properties for safer sharing."
   },
   "changePermissions": {
     "name": "Change Permissions",
-    "subtitle": "Set or change user permissions on a PDF."
+    "subtitle": "Allow or block printing, copying, and editing on a PDF."
   },
   "odtToPdf": {
     "name": "ODT to PDF",
-    "subtitle": "Convert OpenDocument Text files to PDF format. Supports multiple files.",
+    "subtitle": "Render OpenDocument Writer files as shareable PDFs.",
     "acceptedFormats": "ODT files",
     "convertButton": "Convert to PDF"
   },
   "csvToPdf": {
     "name": "CSV to PDF",
-    "subtitle": "Convert CSV spreadsheet files to PDF format. Supports multiple files.",
+    "subtitle": "Lay out spreadsheet rows from CSV as a formatted PDF table.",
     "acceptedFormats": "CSV files",
     "convertButton": "Convert to PDF"
   },
   "rtfToPdf": {
     "name": "RTF to PDF",
-    "subtitle": "Convert Rich Text Format documents to PDF. Supports multiple files.",
+    "subtitle": "Convert rich-text RTF manuscripts into PDF for distribution.",
     "acceptedFormats": "RTF files",
     "convertButton": "Convert to PDF"
   },
   "wordToPdf": {
     "name": "Word to PDF",
-    "subtitle": "Convert Word documents (DOCX, DOC, ODT, RTF) to PDF format. Supports multiple files.",
+    "subtitle": "Export Word-compatible documents (DOCX, DOC, ODT) to PDF.",
     "acceptedFormats": "DOCX, DOC, ODT, RTF files",
     "convertButton": "Convert to PDF"
   },
   "excelToPdf": {
     "name": "Excel to PDF",
-    "subtitle": "Convert Excel spreadsheets (XLSX, XLS, ODS, CSV) to PDF format. Supports multiple files.",
+    "subtitle": "Snapshot Excel or LibreOffice sheets (XLSX, XLS, ODS) as PDF.",
     "acceptedFormats": "XLSX, XLS, ODS, CSV files",
     "convertButton": "Convert to PDF"
   },
   "powerpointToPdf": {
     "name": "PowerPoint to PDF",
-    "subtitle": "Convert PowerPoint presentations (PPTX, PPT, ODP) to PDF format. Supports multiple files.",
+    "subtitle": "Save slide decks (PPTX, PPT, ODP) as a PDF handout.",
     "acceptedFormats": "PPTX, PPT, ODP files",
     "convertButton": "Convert to PDF"
   },
   "markdownToPdf": {
     "name": "Markdown to PDF",
-    "subtitle": "Write or paste Markdown and export it as a beautifully formatted PDF.",
+    "subtitle": "Preview Markdown notes and export them as styled PDF pages.",
     "paneMarkdown": "Markdown",
     "panePreview": "Preview",
     "btnUpload": "Select",
@@ -881,7 +881,7 @@
   },
   "pdfBooklet": {
     "name": "PDF Booklet",
-    "subtitle": "Rearrange pages for double-sided booklet printing. Fold and staple to create a booklet.",
+    "subtitle": "Reorder spreads so you can print and fold a booklet.",
     "howItWorks": "How it works:",
     "step1": "Upload a PDF file.",
     "step2": "Pages will be rearranged in booklet order.",
@@ -897,113 +897,113 @@
   },
   "xpsToPdf": {
     "name": "XPS to PDF",
-    "subtitle": "Convert XPS/OXPS documents to PDF format. Supports multiple files.",
+    "subtitle": "Translate Microsoft XPS or OXPS print files into PDF.",
     "acceptedFormats": "XPS, OXPS files",
     "convertButton": "Convert to PDF"
   },
   "mobiToPdf": {
     "name": "MOBI to PDF",
-    "subtitle": "Convert MOBI e-books to PDF format. Supports multiple files.",
+    "subtitle": "Turn Kindle MOBI ebooks into PDF pages you can annotate.",
     "acceptedFormats": "MOBI files",
     "convertButton": "Convert to PDF"
   },
   "epubToPdf": {
     "name": "EPUB to PDF",
-    "subtitle": "Convert EPUB e-books to PDF format. Supports multiple files.",
+    "subtitle": "Reflow EPUB books into a fixed PDF edition.",
     "acceptedFormats": "EPUB files",
     "convertButton": "Convert to PDF"
   },
   "fb2ToPdf": {
     "name": "FB2 to PDF",
-    "subtitle": "Convert FictionBook (FB2) e-books to PDF format. Supports multiple files.",
+    "subtitle": "Convert FictionBook FB2 novels into a printable PDF.",
     "acceptedFormats": "FB2 files",
     "convertButton": "Convert to PDF"
   },
   "cbzToPdf": {
     "name": "CBZ to PDF",
-    "subtitle": "Convert comic book archives (CBZ/CBR) to PDF format. Supports multiple files.",
+    "subtitle": "Unpack comic CBZ or CBR archives into a linear PDF.",
     "acceptedFormats": "CBZ, CBR files",
     "convertButton": "Convert to PDF"
   },
   "wpdToPdf": {
     "name": "WPD to PDF",
-    "subtitle": "Convert WordPerfect documents (WPD) to PDF format. Supports multiple files.",
+    "subtitle": "Open legacy WordPerfect WPD files and save them as PDF.",
     "acceptedFormats": "WPD files",
     "convertButton": "Convert to PDF"
   },
   "wpsToPdf": {
     "name": "WPS to PDF",
-    "subtitle": "Convert WPS Office documents to PDF format. Supports multiple files.",
+    "subtitle": "Convert Kingsoft WPS documents into PDF format.",
     "acceptedFormats": "WPS files",
     "convertButton": "Convert to PDF"
   },
   "xmlToPdf": {
     "name": "XML to PDF",
-    "subtitle": "Convert XML documents to PDF format. Supports multiple files.",
+    "subtitle": "Lay out structured XML content as a human-readable PDF.",
     "acceptedFormats": "XML files",
     "convertButton": "Convert to PDF"
   },
   "pagesToPdf": {
     "name": "Pages to PDF",
-    "subtitle": "Convert Apple Pages documents to PDF format. Supports multiple files.",
+    "subtitle": "Export Apple Pages documents to cross-platform PDF.",
     "acceptedFormats": "Pages files",
     "convertButton": "Convert to PDF"
   },
   "odgToPdf": {
     "name": "ODG to PDF",
-    "subtitle": "Convert OpenDocument Graphics (ODG) files to PDF format. Supports multiple files.",
+    "subtitle": "Convert OpenDocument Drawing diagrams into PDF.",
     "acceptedFormats": "ODG files",
     "convertButton": "Convert to PDF"
   },
   "odsToPdf": {
     "name": "ODS to PDF",
-    "subtitle": "Convert OpenDocument Spreadsheet (ODS) files to PDF format. Supports multiple files.",
+    "subtitle": "Print OpenDocument Calc spreadsheets to PDF.",
     "acceptedFormats": "ODS files",
     "convertButton": "Convert to PDF"
   },
   "odpToPdf": {
     "name": "ODP to PDF",
-    "subtitle": "Convert OpenDocument Presentation (ODP) files to PDF format. Supports multiple files.",
+    "subtitle": "Save OpenDocument Impress slides as a PDF package.",
     "acceptedFormats": "ODP files",
     "convertButton": "Convert to PDF"
   },
   "pubToPdf": {
     "name": "PUB to PDF",
-    "subtitle": "Convert Microsoft Publisher (PUB) files to PDF format. Supports multiple files.",
+    "subtitle": "Render Microsoft Publisher layouts as PDF for printing.",
     "acceptedFormats": "PUB files",
     "convertButton": "Convert to PDF"
   },
   "vsdToPdf": {
     "name": "VSD to PDF",
-    "subtitle": "Convert Microsoft Visio (VSD, VSDX) files to PDF format. Supports multiple files.",
+    "subtitle": "Export Visio diagrams (VSD, VSDX) into PDF for reviewers.",
     "acceptedFormats": "VSD, VSDX files",
     "convertButton": "Convert to PDF"
   },
   "psdToPdf": {
     "name": "PSD to PDF",
-    "subtitle": "Convert Adobe Photoshop (PSD) files to PDF format. Supports multiple files.",
+    "subtitle": "Flatten Photoshop PSD designs into PDF pages, including batches.",
     "acceptedFormats": "PSD files",
     "convertButton": "Convert to PDF"
   },
   "pdfToSvg": {
     "name": "PDF to SVG",
-    "subtitle": "Convert each page of a PDF file into a scalable vector graphic (SVG) for perfect quality at any size."
+    "subtitle": "Trace each page into SVG vector output when possible."
   },
   "extractTables": {
     "name": "Extract PDF Tables",
-    "subtitle": "Extract tables from PDF files and export as CSV, JSON, or Markdown."
+    "subtitle": "Grab table regions and export them as CSV, JSON, or Markdown."
   },
   "pdfToCsv": {
     "name": "PDF to CSV",
-    "subtitle": "Extract tables from PDF and convert to CSV format."
+    "subtitle": "Pull table data out of a PDF and download it as CSV."
   },
   "pdfToExcel": {
     "name": "PDF to Excel",
-    "subtitle": "Extract tables from PDF and convert to Excel (XLSX) format."
+    "subtitle": "Send detected tables into an Excel XLSX workbook."
   },
   "pdfToText": {
     "name": "PDF to Text",
-    "subtitle": "Extract text from PDF files and save as plain text (.txt). Supports multiple files.",
+    "subtitle": "Copy all selectable text from a PDF into a .txt file.",
     "noteLabel": "Note:",
     "noteText": "This tool works ONLY with digitally created PDFs. For scanned documents or image-based PDFs, use our OCR PDF tool instead.",
     "convertButton": "Extract Text"
@@ -1011,7 +1011,7 @@
   "digitalSignPdf": {
     "name": "Digital Signature PDF",
     "pageTitle": "Digital Signature PDF - Add Cryptographic Signature | BentoPDF",
-    "subtitle": "Add a cryptographic digital signature to your PDF using X.509 certificates. Supports PKCS#12 (.pfx, .p12) and PEM formats. Your private key never leaves your browser.",
+    "subtitle": "Apply a certificate-based digital signature recognized by validators.",
     "certificateSection": "Certificate",
     "uploadCert": "Upload certificate (.pfx, .p12, .pem)",
     "certPassword": "Certificate Password",
@@ -1097,12 +1097,12 @@
   "validateSignaturePdf": {
     "name": "Validate PDF Signature",
     "pageTitle": "Validate PDF Signature - Verify Digital Signatures | BentoPDF",
-    "subtitle": "Verify digital signatures in your PDF files. Check certificate validity, view signer details, and confirm document integrity. All processing happens in your browser."
+    "subtitle": "Check whether signatures are intact and view signer certificates."
   },
   "timestampPdf": {
     "name": "Timestamp PDF",
     "pageTitle": "Timestamp PDF Online Free - RFC 3161 Document Timestamp | BentoPDF",
-    "subtitle": "Add an RFC 3161 document timestamp to your PDF using a trusted Time Stamp Authority (TSA) server. Proves your document existed at a specific point in time. No certificate required.",
+    "subtitle": "Attach a trusted RFC 3161 timestamp proving when the file existed.",
     "tsaSectionTitle": "Timestamp Server (TSA)",
     "selectTsa": "Select a TSA server",
     "applyTimestamp": "Apply Timestamp",
@@ -1110,49 +1110,49 @@
   },
   "emailToPdf": {
     "name": "Email to PDF",
-    "subtitle": "Convert email files (EML, MSG) to PDF format. Supports Outlook exports and standard email formats.",
+    "subtitle": "Archive .eml or Outlook .msg messages as PDF records.",
     "acceptedFormats": "EML, MSG files",
     "convertButton": "Convert to PDF"
   },
   "fontToOutline": {
     "name": "Font to Outline",
-    "subtitle": "Convert all fonts to vector outlines for consistent rendering across all devices."
+    "subtitle": "Convert fonts to outlines to avoid missing-font surprises on print."
   },
   "deskewPdf": {
     "name": "Deskew PDF",
-    "subtitle": "Automatically straighten tilted scanned pages using OpenCV."
+    "subtitle": "Straighten crooked scans detected by automatic skew correction."
   },
   "pdfToWord": {
     "name": "PDF to Word",
-    "subtitle": "Convert PDF files to editable Word documents."
+    "subtitle": "Rebuild PDF content as an editable Word document."
   },
   "extractImages": {
     "name": "Extract Images",
-    "subtitle": "Extract all embedded images from your PDF files."
+    "subtitle": "Save every embedded picture from a PDF to your disk."
   },
   "pdfToMarkdown": {
     "name": "PDF to Markdown",
-    "subtitle": "Convert PDF text and tables to Markdown format."
+    "subtitle": "Turn PDF paragraphs and tables into Markdown text."
   },
   "preparePdfForAi": {
     "name": "Prepare PDF for AI",
-    "subtitle": "Extract PDF content as LlamaIndex JSON for RAG/LLM pipelines."
+    "subtitle": "Export cleaned text chunks formatted for RAG or LLM ingestion."
   },
   "pdfOcg": {
     "name": "PDF OCG",
-    "subtitle": "View, toggle, add, and delete OCG layers in your PDF."
+    "subtitle": "Show, hide, or edit optional content groups (OCG layers)."
   },
   "pdfToPdfa": {
     "name": "PDF to PDF/A",
-    "subtitle": "Convert PDF to PDF/A for long-term archiving."
+    "subtitle": "Convert ordinary PDFs into archival PDF/A for long-term storage."
   },
   "rasterizePdf": {
     "name": "Rasterize PDF",
-    "subtitle": "Convert PDF to image-based PDF. Flatten layers and remove selectable text."
+    "subtitle": "Burn pages to images so text can no longer be selected."
   },
   "pdfWorkflow": {
     "name": "PDF Workflow Builder",
-    "subtitle": "Build custom PDF processing pipelines with a visual node editor.",
+    "subtitle": "Chain conversion steps together using a drag-and-drop canvas instead of repeating jobs by hand.",
     "nodes": "Nodes",
     "searchNodes": "Search nodes...",
     "run": "Run",
@@ -1291,7 +1291,7 @@
   },
   "pdfOverlay": {
     "name": "PDF Overlay",
-    "subtitle": "Overlay or underlay pages from one PDF onto another.",
+    "subtitle": "Stack one PDF on top of another for comparison or letterhead.",
     "basePdfLabel": "Base PDF",
     "uploadBasePdf": "Upload base PDF",
     "overlayPdfLabel": "Overlay / Underlay PDF",
@@ -1318,10 +1318,10 @@
   },
   "unlockPdf": {
     "name": "Unlock PDF",
-    "subtitle": "Remove the password from a PDF so it opens freely. Requires the current password."
+    "subtitle": "Remove an opening password you know so the file opens freely."
   },
   "protectPdf": {
     "name": "Protect PDF",
-    "subtitle": "Password protect a PDF with strong AES encryption."
+    "subtitle": "Lock a PDF with a password and AES encryption."
   }
 }

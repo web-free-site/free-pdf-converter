@@ -13,46 +13,46 @@
     "breadcrumb": "Breadcrumb"
   },
   "hero": {
-    "title": "The",
-    "pdfToolkit": "PDF Toolkit",
-    "builtForPrivacy": "built for privacy",
-    "noSignups": "No Signups",
-    "unlimitedUse": "Unlimited Use",
-    "worksOffline": "Works Offline",
-    "startUsing": "Start Using Now"
+    "title": "Your",
+    "pdfToolkit": "PDF workbench",
+    "builtForPrivacy": "runs locally in the browser",
+    "noSignups": "No account",
+    "unlimitedUse": "No usage cap",
+    "worksOffline": "Works offline after load",
+    "startUsing": "Browse tools"
   },
   "features": {
-    "title": "Why choose",
-    "bentoPdf": "BentoPDF?",
+    "title": "Why people use",
+    "bentoPdf": "Free PDF Converter",
     "noSignup": {
       "title": "No Signup",
-      "description": "Start instantly, no accounts or emails."
+      "description": "Open any tool and start immediately; we do not ask for an email."
     },
     "noUploads": {
       "title": "No Uploads",
-      "description": "100% client-side, your files never leave your device."
+      "description": "Files are processed on your machine, not on our servers."
     },
     "foreverFree": {
       "title": "Forever Free",
-      "description": "All tools, no trials, no paywalls."
+      "description": "Every tool stays free without trials, tiers, or export stamps."
     },
     "noLimits": {
       "title": "No Limits",
-      "description": "Use as much as you want, no hidden caps."
+      "description": "Run the same job as many times as you need in one session."
     },
     "batchProcessing": {
       "title": "Batch Processing",
-      "description": "Handle unlimited PDFs in one go."
+      "description": "Queue several files when a tool supports multi-select."
     },
     "lightningFast": {
       "title": "Lightning Fast",
-      "description": "Process PDFs instantly, without waiting or delays."
+      "description": "Skip upload queues; speed depends on your device, not our backend."
     }
   },
   "tools": {
-    "title": "Get Started with",
-    "toolsLabel": "Tools",
-    "subtitle": "Click a tool to open the file uploader",
+    "title": "Choose a",
+    "toolsLabel": "tool",
+    "subtitle": "Each card opens a focused workflow for one job",
     "searchPlaceholder": "Search for a tool (e.g., 'split', 'organize'...)",
     "backToTools": "Back to Tools",
     "firstLoadNotice": "First load takes a moment as we download our conversion engine. After that, all loads will be instant."
@@ -162,7 +162,7 @@
     "weKeep": "We keep",
     "yourInfoSafe": "your information safe",
     "byFollowingStandards": "by following global security standards.",
-    "processingLocal": "All the processing happens locally on your device.",
+    "processingLocal": "Conversion happens in your browser tab; files are not sent to us for processing.",
     "gdpr": {
       "title": "GDPR compliance",
       "description": "Protects the personal data and privacy of individuals within the European Union."
@@ -219,7 +219,7 @@
     "buyMeCoffee": "Buy Me a Coffee"
   },
   "footer": {
-    "copyright": "© 2026 BentoPDF. All rights reserved.",
+    "copyright": "© 2026 Free PDF Converter. All rights reserved.",
     "version": "Version",
     "company": "Company",
     "aboutUs": "About Us",
