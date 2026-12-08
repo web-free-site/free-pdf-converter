@@ -120,7 +120,6 @@ function injectOrganizationLd(document) {
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/images/favicon.svg`,
     sameAs: [
-      'https://github.com/alam00000/bentopdf',
       process.env.SOURCE_CODE_URL ||
         'https://github.com/web-free-site/free-pdf-converter',
     ],

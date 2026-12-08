@@ -17,9 +17,10 @@
       <option value="custom">Custom</option>
     </select>
     <p class="mt-2 text-xs text-gray-400">
-      Powered by Hyper Compress: it recompresses images, subsets and merges
-      fonts, and strips dead weight while text, links, and forms keep working.
-      For image-only scans, turn on Rasterize pages under Custom Settings.
+      Uses the Hyper Compress WebAssembly module to rebuild image streams,
+      subset fonts, and remove bloat while keeping text, links, and form fields
+      usable. For scans that are only pictures, enable Rasterize pages under
+      Custom Settings.
     </p>
   </div>
 
@@ -52,8 +53,8 @@
       </select>
     </div>
     <p class="text-xs text-gray-500 mt-1">
-      Hyper Compress finds the best quality that fits. Leave it empty to use the
-      level as is.
+      When you set a cap, the engine searches for the strongest compression that
+      still fits. Leave the field blank to rely on the preset level only.
     </p>
   </div>
 
@@ -77,9 +78,9 @@
       class="hidden mt-4 p-4 bg-gray-900 rounded-lg border border-gray-700 space-y-3"
     >
       <p class="text-sm text-gray-400">
-        Fine-tune Hyper Compress. Picking a compression level resets these,
-        except Override content protection, Convert to grayscale, Preserve
-        PDF/A, and Brotli.
+        Advanced toggles for Hyper Compress. Changing the main compression level
+        resets most of these except Override content protection, Convert to
+        grayscale, Preserve PDF/A, and Brotli.
       </p>
       <label class="flex items-start gap-2 cursor-pointer">
         <input
@@ -93,10 +94,10 @@
             >Override content protection</span
           >
           <span class="block text-xs text-gray-500 mt-0.5"
-            >By default, Hyper Compress preserves content: it leaves digitally
-            signed PDFs untouched and won't rasterize pages that have text. Turn
-            this on to bypass both. Signed PDFs lose their signatures, and
-            Rasterize pages also turns text into images.</span
+            >By default the engine avoids flattening signed PDFs and skips
+            rasterizing pages that still contain real text. Enable this to force
+            both behaviors: signatures are removed and Rasterize pages may bake
+            text into images.</span
           >
         </span>
       </label>

@@ -42,19 +42,23 @@
       "renderingPreviews": "Rendering page previews...",
       "merging": "Merging PDFs...",
       "loadingDocuments": "Loading PDF documents..."
-    }
+    },
+    "seoH1": "Merge PDF Online Free - Glue several PDFs end to end into one document and keep existing book…"
   },
   "splitPdf": {
     "name": "Split PDF",
-    "subtitle": "Pull out page ranges from a PDF and save them as a smaller file."
+    "subtitle": "Pull out page ranges from a PDF and save them as a smaller file.",
+    "seoH1": "Split PDF Online Free - Pull out page ranges from a PDF and save them as a smaller file"
   },
   "compressPdf": {
     "name": "Compress PDF",
-    "subtitle": "Shrink oversized PDFs so they fit email attachments and chat uploads."
+    "subtitle": "Shrink oversized PDFs so they fit email attachments and chat uploads.",
+    "seoH1": "Compress PDF Online Free - Shrink oversized PDFs so they fit email attachments and chat uploads"
   },
   "pdfEditor": {
     "name": "PDF Editor",
-    "subtitle": "Mark up PDFs with highlights, notes, shapes, and redactions without desktop software."
+    "subtitle": "Mark up PDFs with highlights, notes, shapes, and redactions without desktop software.",
+    "seoH1": "PDF Editor Online Free - Mark up PDFs with highlights, notes, shapes, and redactions without d…"
   },
   "editPdfText": {
     "name": "Edit PDF Text",
@@ -172,32 +176,39 @@
     "tipNextPage": "Next page",
     "tipDocumentProperties": "Document properties",
     "tipHideBar": "Hide bar",
-    "tipShowBar": "Show bar"
+    "tipShowBar": "Show bar",
+    "seoH1": "Edit PDF Text Online Free - Rewrite body text directly on the page with updated fonts and layout…"
   },
   "jpgToPdf": {
     "name": "JPG to PDF",
-    "subtitle": "Turn JPEG photos into a single PDF, ready to print or share."
+    "subtitle": "Turn JPEG photos into a single PDF, ready to print or share.",
+    "seoH1": "JPG to PDF Online Free - Turn JPEG photos into a single PDF, ready to print or share"
   },
   "signPdf": {
     "name": "Sign PDF",
-    "subtitle": "Place a handwritten, typed, or imported signature on any page."
+    "subtitle": "Place a handwritten, typed, or imported signature on any page.",
+    "seoH1": "Sign PDF Online Free - Place a handwritten, typed, or imported signature on any page"
   },
   "cropPdf": {
     "name": "Crop PDF",
-    "subtitle": "Cut away extra white space or margins around each page."
+    "subtitle": "Cut away extra white space or margins around each page.",
+    "seoH1": "Crop PDF Online Free - Cut away extra white space or margins around each page"
   },
   "extractPages": {
     "name": "Extract Pages",
-    "subtitle": "Export only the pages you need into new PDF files."
+    "subtitle": "Export only the pages you need into new PDF files.",
+    "seoH1": "Extract Pages Online Free - Export only the pages you need into new PDF files"
   },
   "duplicateOrganize": {
     "name": "Duplicate & Organize",
     "subtitle": "Copy, shuffle, or drop pages to rebuild the page order you want.",
-    "saveChanges": "Save Changes"
+    "saveChanges": "Save Changes",
+    "seoH1": "Duplicate & Organize Online Free - Copy, shuffle, or drop pages to rebuild the page order you want"
   },
   "deletePages": {
     "name": "Delete Pages",
-    "subtitle": "Cut unwanted pages out of a PDF in a few clicks."
+    "subtitle": "Cut unwanted pages out of a PDF in a few clicks.",
+    "seoH1": "Delete Pages Online Free - Cut unwanted pages out of a PDF in a few clicks"
   },
   "editBookmarks": {
     "name": "Edit Bookmarks",
@@ -208,7 +219,8 @@
     "jsonFormat": "JSON format",
     "uploadCsvAction": "Click to upload CSV",
     "uploadJsonAction": "Click to upload JSON",
-    "orDragHere": "or drag here"
+    "orDragHere": "or drag here",
+    "seoH1": "Edit Bookmarks Online Free - Create, rename, import, or export navigational bookmarks inside a PDF"
   },
   "tableOfContents": {
     "name": "Table of Contents",
@@ -224,11 +236,13 @@
     "errorReadingFileWithMessage": "Error reading file: {{message}}",
     "successGeneratedDownloadStarted": "Table of contents generated successfully! Download started.",
     "workerErrorWithMessage": "Error: {{message}}",
-    "workerErrorOccurred": "Worker error occurred. Check console for details."
+    "workerErrorOccurred": "Worker error occurred. Check console for details.",
+    "seoH1": "Table of Contents Online Free - Build a contents page automatically from existing PDF bookmarks"
   },
   "pageNumbers": {
     "name": "Page Numbers",
-    "subtitle": "Print consistent page numbers in the footer or header of every sheet."
+    "subtitle": "Print consistent page numbers in the footer or header of every sheet.",
+    "seoH1": "Page Numbers Online Free - Print consistent page numbers in the footer or header of every sheet"
   },
   "addPageLabels": {
     "name": "Add Page Labels",
@@ -287,24 +301,29 @@
       "LowercaseLetters": "Lowercase Letters",
       "UppercaseLetters": "Uppercase Letters",
       "NoLabelPrefixOnly": "No Label Prefix Only"
-    }
+    },
+    "seoH1": "Add Page Labels Online Free - Define custom page labels such as roman numerals or prefixed sections"
   },
   "batesNumbering": {
     "name": "Bates Numbering",
-    "subtitle": "Stamp unique Bates identifiers across a document set for legal production."
+    "subtitle": "Stamp unique Bates identifiers across a document set for legal production.",
+    "seoH1": "Bates Numbering Online Free - Stamp unique Bates identifiers across a document set for legal produc…"
   },
   "addWatermark": {
     "name": "Add Watermark",
     "subtitle": "Layer repeating text or a logo image across pages to discourage copying.",
-    "applyToAllPages": "Apply to all pages"
+    "applyToAllPages": "Apply to all pages",
+    "seoH1": "Add Watermark Online Free - Layer repeating text or a logo image across pages to discourage copying"
   },
   "headerFooter": {
     "name": "Header & Footer",
-    "subtitle": "Repeat titles, dates, or filenames at the top or bottom of each page."
+    "subtitle": "Repeat titles, dates, or filenames at the top or bottom of each page.",
+    "seoH1": "Header & Footer Online Free - Repeat titles, dates, or filenames at the top or bottom of each page"
   },
   "invertColors": {
     "name": "Invert Colors",
-    "subtitle": "Swap light and dark colors for easier night reading."
+    "subtitle": "Swap light and dark colors for easier night reading.",
+    "seoH1": "Invert Colors Online Free - Swap light and dark colors for easier night reading"
   },
   "scannerEffect": {
     "name": "Scanner Effect",
@@ -321,7 +340,8 @@
     "noise": "Noise",
     "yellowish": "Yellowish",
     "resolution": "Resolution",
-    "processButton": "Apply Scanner Effect"
+    "processButton": "Apply Scanner Effect",
+    "seoH1": "Scanner Effect Online Free - Add subtle noise and contrast so a digital PDF resembles a paper scan"
   },
   "adjustColors": {
     "name": "Adjust Colors",
@@ -335,15 +355,18 @@
     "tint": "Tint",
     "gamma": "Gamma",
     "sepia": "Sepia",
-    "processButton": "Apply Color Adjustments"
+    "processButton": "Apply Color Adjustments",
+    "seoH1": "Adjust Colors Online Free - Tune brightness, contrast, and saturation sliders on PDF page content"
   },
   "backgroundColor": {
     "name": "Background Color",
-    "subtitle": "Fill page backgrounds with a solid color behind existing content."
+    "subtitle": "Fill page backgrounds with a solid color behind existing content.",
+    "seoH1": "Background Color Online Free - Fill page backgrounds with a solid color behind existing content"
   },
   "changeTextColor": {
     "name": "Change Text Color",
-    "subtitle": "Recolor selected text without leaving the browser."
+    "subtitle": "Recolor selected text without leaving the browser.",
+    "seoH1": "Change Text Color Online Free - Recolor selected text without leaving the browser"
   },
   "addStamps": {
     "name": "Add Stamps",
@@ -351,57 +374,69 @@
     "usernameLabel": "Stamp Username",
     "usernamePlaceholder": "Enter your name (for stamps)",
     "usernameHint": "This name will appear on stamps you create.",
-    "saveButton": "Save Stamped PDF"
+    "saveButton": "Save Stamped PDF",
+    "seoH1": "Add Stamps Online Free - Place ready-made or custom stamp images on forms and contracts"
   },
   "removeAnnotations": {
     "name": "Remove Annotations",
-    "subtitle": "Delete comments, sticky notes, and markup layers from a PDF."
+    "subtitle": "Delete comments, sticky notes, and markup layers from a PDF.",
+    "seoH1": "Remove Annotations Online Free - Delete comments, sticky notes, and markup layers from a PDF"
   },
   "pdfFormFiller": {
     "name": "PDF Form Filler",
     "subtitle": "Complete interactive PDF forms, including many legacy XFA layouts.",
     "uploadHint": "Upload a PDF with form fields. Fill them directly in the viewer below, then click the button to save and download the filled form. Also supports XFA forms.",
     "xfaNoteTitle": "Note on XFA Forms:",
-    "xfaNoteDescription": "XFA (XML Forms Architecture) is a legacy format that's only supported by certain PDF viewers like BentoPDF and Firefox. If you open an XFA PDF in other software and see blank pages or no form fields, it means that viewer doesn't support XFA. To view and fill XFA forms properly, use Firefox or BentoPDF's Form Filler."
+    "xfaNoteDescription": "XFA (XML Forms Architecture) is a legacy format that's only supported by certain PDF viewers like BentoPDF and Firefox. If you open an XFA PDF in other software and see blank pages or no form fields, it means that viewer doesn't support XFA. To view and fill XFA forms properly, use Firefox or BentoPDF's Form Filler.",
+    "seoH1": "PDF Form Filler Online Free - Complete interactive PDF forms, including many legacy XFA layouts"
   },
   "createPdfForm": {
     "name": "Create PDF Form",
     "subtitle": "Drop text fields onto a blank PDF to make a fillable form.",
     "orSeparator": "OR",
-    "createBlankPdf": "Create Blank PDF"
+    "createBlankPdf": "Create Blank PDF",
+    "seoH1": "Create PDF Form Online Free - Drop text fields onto a blank PDF to make a fillable form"
   },
   "removeBlankPages": {
     "name": "Remove Blank Pages",
     "subtitle": "Find and remove pages that contain almost no visible content.",
-    "sensitivityHint": "Higher = stricter, only purely blank pages. Lower = allows pages with some content."
+    "sensitivityHint": "Higher = stricter, only purely blank pages. Lower = allows pages with some content.",
+    "seoH1": "Remove Blank Pages Online Free - Find and remove pages that contain almost no visible content"
   },
   "imageToPdf": {
     "name": "Images to PDF",
-    "subtitle": "Batch assorted image formats into one or more PDF documents."
+    "subtitle": "Batch assorted image formats into one or more PDF documents.",
+    "seoH1": "Images to PDF Online Free - Batch assorted image formats into one or more PDF documents"
   },
   "pngToPdf": {
     "name": "PNG to PDF",
-    "subtitle": "Bundle PNG graphics into a PDF with layout controls."
+    "subtitle": "Bundle PNG graphics into a PDF with layout controls.",
+    "seoH1": "PNG to PDF Online Free - Bundle PNG graphics into a PDF with layout controls"
   },
   "webpToPdf": {
     "name": "WebP to PDF",
-    "subtitle": "Convert modern WebP pictures into a standard PDF album."
+    "subtitle": "Convert modern WebP pictures into a standard PDF album.",
+    "seoH1": "WebP to PDF Online Free - Convert modern WebP pictures into a standard PDF album"
   },
   "svgToPdf": {
     "name": "SVG to PDF",
-    "subtitle": "Render vector SVG artwork into fixed-layout PDF pages."
+    "subtitle": "Render vector SVG artwork into fixed-layout PDF pages.",
+    "seoH1": "SVG to PDF Online Free - Render vector SVG artwork into fixed-layout PDF pages"
   },
   "bmpToPdf": {
     "name": "BMP to PDF",
-    "subtitle": "Wrap bitmap BMP files in a portable PDF container."
+    "subtitle": "Wrap bitmap BMP files in a portable PDF container.",
+    "seoH1": "BMP to PDF Online Free - Wrap bitmap BMP files in a portable PDF container"
   },
   "heicToPdf": {
     "name": "HEIC to PDF",
-    "subtitle": "Open iPhone HEIC shots and save them as a widely compatible PDF."
+    "subtitle": "Open iPhone HEIC shots and save them as a widely compatible PDF.",
+    "seoH1": "HEIC to PDF Online Free - Open iPhone HEIC shots and save them as a widely compatible PDF"
   },
   "tiffToPdf": {
     "name": "TIFF to PDF",
-    "subtitle": "Merge TIFF scans, including multi-page stacks, into PDF."
+    "subtitle": "Merge TIFF scans, including multi-page stacks, into PDF.",
+    "seoH1": "TIFF to PDF Online Free - Merge TIFF scans, including multi-page stacks, into PDF"
   },
   "textToPdf": {
     "name": "Text to PDF",
@@ -414,7 +449,8 @@
     "textColor": "Text Color",
     "pageSize": "Page Size",
     "rtlAutoDetectNote": "RTL languages (Arabic, Urdu, Persian, etc.) are automatically detected and text direction is adjusted.",
-    "createButton": "Create PDF"
+    "createButton": "Create PDF",
+    "seoH1": "Text to PDF Online Free - Wrap plain .txt files in a printable PDF layout"
   },
   "jsonToPdf": {
     "name": "JSON to PDF",
@@ -433,7 +469,8 @@
       "zipError": "Error creating ZIP: {{message}}",
       "workerError": "Worker Error: {{message}}",
       "getStarted": "Select JSON files to get started"
-    }
+    },
+    "seoH1": "JSON to PDF Online Free - Pretty-print JSON data into a readable PDF report"
   },
   "pdfToJpg": {
     "name": "PDF to JPG",
@@ -450,7 +487,8 @@
     },
     "loader": {
       "converting": "Converting to JPG..."
-    }
+    },
+    "seoH1": "PDF to JPG Online Free - Rasterize every PDF page to a JPEG image file"
   },
   "pdfToPng": {
     "name": "PDF to PNG",
@@ -467,7 +505,8 @@
     },
     "loader": {
       "converting": "Converting to PNG..."
-    }
+    },
+    "seoH1": "PDF to PNG Online Free - Save each PDF page as a lossless PNG graphic"
   },
   "pdfToWebp": {
     "name": "PDF to WebP",
@@ -484,7 +523,8 @@
     },
     "loader": {
       "converting": "Converting to WebP..."
-    }
+    },
+    "seoH1": "PDF to WebP Online Free - Produce compact WebP images from PDF pages"
   },
   "pdfToBmp": {
     "name": "PDF to BMP",
@@ -499,7 +539,8 @@
     },
     "loader": {
       "converting": "Converting to BMP..."
-    }
+    },
+    "seoH1": "PDF to BMP Online Free - Export pages as uncompressed BMP bitmaps"
   },
   "pdfToTiff": {
     "name": "PDF to TIFF",
@@ -520,7 +561,8 @@
       "conversionSuccess": "PDF converted to TIFFs successfully!",
       "conversionError": "Failed to convert PDF to TIFF. The file might be corrupted.",
       "conversionOutOfMemory": "The browser ran out of memory while converting. Try a lower DPI, or uncheck the multi-page TIFF option to convert pages one at a time."
-    }
+    },
+    "seoH1": "PDF to TIFF Online Free - Generate TIFF scans from PDF pages, one file per page"
   },
   "pdfToCbz": {
     "name": "PDF to CBZ",
@@ -550,11 +592,13 @@
       "noFileExplanation": "Please upload a PDF file first.",
       "conversionSuccess": "PDF converted to CBZ successfully!",
       "conversionError": "Failed to convert PDF to CBZ. The file might be corrupted."
-    }
+    },
+    "seoH1": "PDF to CBZ Online Free - Package PDF pages into a CBZ comic archive"
   },
   "pdfToGreyscale": {
     "name": "PDF to Greyscale",
-    "subtitle": "Remove color information so the PDF prints in black and white."
+    "subtitle": "Remove color information so the PDF prints in black and white.",
+    "seoH1": "PDF to Greyscale Online Free - Remove color information so the PDF prints in black and white"
   },
   "pdfToJson": {
     "name": "PDF to JSON",
@@ -572,7 +616,8 @@
       "zipError": "Error creating ZIP: {{message}}",
       "workerError": "Worker Error: {{message}}",
       "getStarted": "Select PDF files to get started"
-    }
+    },
+    "seoH1": "PDF to JSON Online Free - Serialize PDF structure and text into JSON for scripts"
   },
   "ocrPdf": {
     "name": "OCR PDF",
@@ -626,13 +671,15 @@
     "characterFilteringLabel": "Character Filtering:",
     "characterFilteringDescription": "Use whitelists to filter out unwanted characters and improve accuracy for specific document types (invoices, forms, etc.).",
     "multiLanguageSupportLabel": "Multi-language Support:",
-    "multiLanguageSupportDescription": "Select multiple languages for documents containing mixed language content."
+    "multiLanguageSupportDescription": "Select multiple languages for documents containing mixed language content.",
+    "seoH1": "OCR PDF Online Free - Run optical character recognition so scanned pages become searchable"
   },
   "alternateMerge": {
     "name": "Alternate & Mix Pages",
     "subtitle": "Interleave pages from multiple PDFs in a custom order.",
     "retainPageLabels": "Keep original page labels from each file",
-    "retainPageLabelsHint": "Off (default): the merged PDF uses natural page numbering 1–N. On: each file's original page labels are preserved (may produce duplicate labels)."
+    "retainPageLabelsHint": "Off (default): the merged PDF uses natural page numbering 1–N. On: each file's original page labels are preserved (may produce duplicate labels).",
+    "seoH1": "Alternate & Mix Pages Online Free - Interleave pages from multiple PDFs in a custom order"
   },
   "duplexCollate": {
     "name": "Duplex Collate",
@@ -677,59 +724,73 @@
     "faqOddPagesQuestion": "What if my scan has an odd number of pages?",
     "faqOddPagesAnswer": "A duplex scan should have an even page count. If it does not, a page was probably scanned twice or missed. The tool warns you before processing, and any unpaired pages are appended at the end so nothing is lost.",
     "faqBackOrderQuestion": "Why would I keep the back block as-is?",
-    "faqBackOrderAnswer": "It depends on how the stack was fed for the second pass. Flipping the whole stack over produces back sides in reverse order, which is the default. If your scanner returned them in the same order as the fronts, choose to keep the block as-is."
+    "faqBackOrderAnswer": "It depends on how the stack was fed for the second pass. Flipping the whole stack over produces back sides in reverse order, which is the default. If your scanner returned them in the same order as the fronts, choose to keep the block as-is.",
+    "seoH1": "Duplex Collate Online Free - Fix duplex scans so fronts and backs read in proper sequence"
   },
   "addAttachments": {
     "name": "Add Attachments",
-    "subtitle": "Pack supporting files inside the PDF as attachments."
+    "subtitle": "Pack supporting files inside the PDF as attachments.",
+    "seoH1": "Add Attachments Online Free - Pack supporting files inside the PDF as attachments"
   },
   "extractAttachments": {
     "name": "Extract Attachments",
-    "subtitle": "Download embedded attachments bundled as a ZIP archive."
+    "subtitle": "Download embedded attachments bundled as a ZIP archive.",
+    "seoH1": "Extract Attachments Online Free - Download embedded attachments bundled as a ZIP archive"
   },
   "editAttachments": {
     "name": "Edit Attachments",
-    "subtitle": "List, preview, or delete files stored inside a PDF."
+    "subtitle": "List, preview, or delete files stored inside a PDF.",
+    "seoH1": "Edit Attachments Online Free - List, preview, or delete files stored inside a PDF"
   },
   "dividePages": {
     "name": "Divide Pages",
-    "subtitle": "Split individual pages into separate columns or rows."
+    "subtitle": "Split individual pages into separate columns or rows.",
+    "seoH1": "Divide Pages Online Free - Split individual pages into separate columns or rows"
   },
   "addBlankPage": {
     "name": "Add Blank Page",
-    "subtitle": "Drop a new empty sheet before or after any page."
+    "subtitle": "Drop a new empty sheet before or after any page.",
+    "seoH1": "Add Blank Page Online Free - Drop a new empty sheet before or after any page"
   },
   "reversePages": {
     "name": "Reverse Pages",
-    "subtitle": "Flip the entire page sequence from last to first."
+    "subtitle": "Flip the entire page sequence from last to first.",
+    "seoH1": "Reverse Pages Online Free - Flip the entire page sequence from last to first"
   },
   "rotatePdf": {
     "name": "Rotate PDF",
-    "subtitle": "Rotate selected pages by 90-degree steps."
+    "subtitle": "Rotate selected pages by 90-degree steps.",
+    "seoH1": "Rotate PDF Online Free - Rotate selected pages by 90-degree steps"
   },
   "rotateCustom": {
     "name": "Rotate by Custom Degrees",
-    "subtitle": "Set an exact rotation angle for stubborn scanned pages."
+    "subtitle": "Set an exact rotation angle for stubborn scanned pages.",
+    "seoH1": "Rotate by Custom Degrees Online Free - Set an exact rotation angle for stubborn scanned pages"
   },
   "nUpPdf": {
     "name": "N-Up PDF",
-    "subtitle": "Fit two or more pages on one printed sheet to save paper."
+    "subtitle": "Fit two or more pages on one printed sheet to save paper.",
+    "seoH1": "N-Up PDF Online Free - Fit two or more pages on one printed sheet to save paper"
   },
   "combineToSinglePage": {
     "name": "Combine to Single Page",
-    "subtitle": "Concatenate all pages into one very tall scrolling page."
+    "subtitle": "Concatenate all pages into one very tall scrolling page.",
+    "seoH1": "Combine to Single Page Online Free - Concatenate all pages into one very tall scrolling page"
   },
   "viewMetadata": {
     "name": "View Metadata",
-    "subtitle": "Read title, author, and other document properties stored in the file."
+    "subtitle": "Read title, author, and other document properties stored in the file.",
+    "seoH1": "View Metadata Online Free - Read title, author, and other document properties stored in the file"
   },
   "editMetadata": {
     "name": "Edit Metadata",
-    "subtitle": "Update author, title, keywords, and other info fields."
+    "subtitle": "Update author, title, keywords, and other info fields.",
+    "seoH1": "Edit Metadata Online Free - Update author, title, keywords, and other info fields"
   },
   "pdfsToZip": {
     "name": "PDFs to ZIP",
-    "subtitle": "Zip together multiple PDFs for a single download."
+    "subtitle": "Zip together multiple PDFs for a single download.",
+    "seoH1": "PDFs to ZIP Online Free - Zip together multiple PDFs for a single download"
   },
   "comparePdfs": {
     "name": "Compare PDFs",
@@ -773,31 +834,38 @@
     "loadingFile": "Loading {{name}}...",
     "invalidFile": "Invalid File",
     "invalidFileMsg": "Please select a valid PDF file.",
-    "loadError": "Could not load PDF. It may be corrupt or password-protected."
+    "loadError": "Could not load PDF. It may be corrupt or password-protected.",
+    "seoH1": "Compare PDFs Online Free - Open two PDFs beside each other to spot visual differences"
   },
   "posterizePdf": {
     "name": "Posterize PDF",
-    "subtitle": "Slice an oversized poster page into printable tiles."
+    "subtitle": "Slice an oversized poster page into printable tiles.",
+    "seoH1": "Posterize PDF Online Free - Slice an oversized poster page into printable tiles"
   },
   "fixPageSize": {
     "name": "Fix Page Size",
-    "subtitle": "Normalize mixed page sizes to one consistent dimension."
+    "subtitle": "Normalize mixed page sizes to one consistent dimension.",
+    "seoH1": "Fix Page Size Online Free - Normalize mixed page sizes to one consistent dimension"
   },
   "linearizePdf": {
     "name": "Linearize PDF",
-    "subtitle": "Restructure a PDF so the first pages display quickly in a browser."
+    "subtitle": "Restructure a PDF so the first pages display quickly in a browser.",
+    "seoH1": "Linearize PDF Online Free - Restructure a PDF so the first pages display quickly in a browser"
   },
   "pageDimensions": {
     "name": "Page Dimensions",
-    "subtitle": "Report width, height, orientation, and units for every page."
+    "subtitle": "Report width, height, orientation, and units for every page.",
+    "seoH1": "Page Dimensions Online Free - Report width, height, orientation, and units for every page"
   },
   "removeRestrictions": {
     "name": "Remove Restrictions",
-    "subtitle": "Clear printing or editing locks on signed or protected PDFs when permitted."
+    "subtitle": "Clear printing or editing locks on signed or protected PDFs when permitted.",
+    "seoH1": "Remove Restrictions Online Free - Clear printing or editing locks on signed or protected PDFs when perm…"
   },
   "repairPdf": {
     "name": "Repair PDF",
-    "subtitle": "Attempt recovery when a PDF will not open or reports errors."
+    "subtitle": "Attempt recovery when a PDF will not open or reports errors.",
+    "seoH1": "Repair PDF Online Free - Attempt recovery when a PDF will not open or reports errors"
   },
   "encryptPdf": {
     "name": "Encrypt PDF",
@@ -805,7 +873,8 @@
   },
   "sanitizePdf": {
     "name": "Sanitize PDF",
-    "subtitle": "Strip scripts, metadata, comments, and other hidden payloads."
+    "subtitle": "Strip scripts, metadata, comments, and other hidden payloads.",
+    "seoH1": "Sanitize PDF Online Free - Strip scripts, metadata, comments, and other hidden payloads"
   },
   "decryptPdf": {
     "name": "Decrypt PDF",
@@ -813,51 +882,60 @@
   },
   "flattenPdf": {
     "name": "Flatten PDF",
-    "subtitle": "Bake form entries and annotations into the page so they cannot be edited."
+    "subtitle": "Bake form entries and annotations into the page so they cannot be edited.",
+    "seoH1": "Flatten PDF Online Free - Bake form entries and annotations into the page so they cannot be edited"
   },
   "removeMetadata": {
     "name": "Remove Metadata",
-    "subtitle": "Erase hidden document properties for safer sharing."
+    "subtitle": "Erase hidden document properties for safer sharing.",
+    "seoH1": "Remove Metadata Online Free - Erase hidden document properties for safer sharing"
   },
   "changePermissions": {
     "name": "Change Permissions",
-    "subtitle": "Allow or block printing, copying, and editing on a PDF."
+    "subtitle": "Allow or block printing, copying, and editing on a PDF.",
+    "seoH1": "Change Permissions Online Free - Allow or block printing, copying, and editing on a PDF"
   },
   "odtToPdf": {
     "name": "ODT to PDF",
     "subtitle": "Render OpenDocument Writer files as shareable PDFs.",
     "acceptedFormats": "ODT files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "ODT to PDF Online Free - Render OpenDocument Writer files as shareable PDFs"
   },
   "csvToPdf": {
     "name": "CSV to PDF",
     "subtitle": "Lay out spreadsheet rows from CSV as a formatted PDF table.",
     "acceptedFormats": "CSV files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "CSV to PDF Online Free - Lay out spreadsheet rows from CSV as a formatted PDF table"
   },
   "rtfToPdf": {
     "name": "RTF to PDF",
     "subtitle": "Convert rich-text RTF manuscripts into PDF for distribution.",
     "acceptedFormats": "RTF files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "RTF to PDF Online Free - Convert rich-text RTF manuscripts into PDF for distribution"
   },
   "wordToPdf": {
     "name": "Word to PDF",
     "subtitle": "Export Word-compatible documents (DOCX, DOC, ODT) to PDF.",
     "acceptedFormats": "DOCX, DOC, ODT, RTF files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "Word to PDF Online Free - Export Word-compatible documents (DOCX, DOC, ODT) to PDF"
   },
   "excelToPdf": {
     "name": "Excel to PDF",
     "subtitle": "Snapshot Excel or LibreOffice sheets (XLSX, XLS, ODS) as PDF.",
     "acceptedFormats": "XLSX, XLS, ODS, CSV files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "Excel to PDF Online Free - Snapshot Excel or LibreOffice sheets (XLSX, XLS, ODS) as PDF"
   },
   "powerpointToPdf": {
     "name": "PowerPoint to PDF",
     "subtitle": "Save slide decks (PPTX, PPT, ODP) as a PDF handout.",
     "acceptedFormats": "PPTX, PPT, ODP files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "PowerPoint to PDF Online Free - Save slide decks (PPTX, PPT, ODP) as a PDF handout"
   },
   "markdownToPdf": {
     "name": "Markdown to PDF",
@@ -877,7 +955,8 @@
     "optAllowHtml": "Allow HTML tags",
     "optBreaks": "Convert newlines to <br>",
     "optLinkify": "Auto-convert URLs to links",
-    "optTypographer": "Typographer (smart quotes, etc.)"
+    "optTypographer": "Typographer (smart quotes, etc.)",
+    "seoH1": "Markdown to PDF Online Free - Preview Markdown notes and export them as styled PDF pages"
   },
   "pdfBooklet": {
     "name": "PDF Booklet",
@@ -893,120 +972,141 @@
     "pagesPerSheet": "Pages per Sheet",
     "createBooklet": "Create Booklet",
     "processing": "Processing...",
-    "pageCount": "Page count will be padded to multiple of 4 if needed."
+    "pageCount": "Page count will be padded to multiple of 4 if needed.",
+    "seoH1": "PDF Booklet Online Free - Reorder spreads so you can print and fold a booklet"
   },
   "xpsToPdf": {
     "name": "XPS to PDF",
     "subtitle": "Translate Microsoft XPS or OXPS print files into PDF.",
     "acceptedFormats": "XPS, OXPS files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "XPS to PDF Online Free - Translate Microsoft XPS or OXPS print files into PDF"
   },
   "mobiToPdf": {
     "name": "MOBI to PDF",
     "subtitle": "Turn Kindle MOBI ebooks into PDF pages you can annotate.",
     "acceptedFormats": "MOBI files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "MOBI to PDF Online Free - Turn Kindle MOBI ebooks into PDF pages you can annotate"
   },
   "epubToPdf": {
     "name": "EPUB to PDF",
     "subtitle": "Reflow EPUB books into a fixed PDF edition.",
     "acceptedFormats": "EPUB files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "EPUB to PDF Online Free - Reflow EPUB books into a fixed PDF edition"
   },
   "fb2ToPdf": {
     "name": "FB2 to PDF",
     "subtitle": "Convert FictionBook FB2 novels into a printable PDF.",
     "acceptedFormats": "FB2 files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "FB2 to PDF Online Free - Convert FictionBook FB2 novels into a printable PDF"
   },
   "cbzToPdf": {
     "name": "CBZ to PDF",
     "subtitle": "Unpack comic CBZ or CBR archives into a linear PDF.",
     "acceptedFormats": "CBZ, CBR files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "CBZ to PDF Online Free - Unpack comic CBZ or CBR archives into a linear PDF"
   },
   "wpdToPdf": {
     "name": "WPD to PDF",
     "subtitle": "Open legacy WordPerfect WPD files and save them as PDF.",
     "acceptedFormats": "WPD files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "WPD to PDF Online Free - Open legacy WordPerfect WPD files and save them as PDF"
   },
   "wpsToPdf": {
     "name": "WPS to PDF",
     "subtitle": "Convert Kingsoft WPS documents into PDF format.",
     "acceptedFormats": "WPS files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "WPS to PDF Online Free - Convert Kingsoft WPS documents into PDF format"
   },
   "xmlToPdf": {
     "name": "XML to PDF",
     "subtitle": "Lay out structured XML content as a human-readable PDF.",
     "acceptedFormats": "XML files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "XML to PDF Online Free - Lay out structured XML content as a human-readable PDF"
   },
   "pagesToPdf": {
     "name": "Pages to PDF",
     "subtitle": "Export Apple Pages documents to cross-platform PDF.",
     "acceptedFormats": "Pages files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "Pages to PDF Online Free - Export Apple Pages documents to cross-platform PDF"
   },
   "odgToPdf": {
     "name": "ODG to PDF",
     "subtitle": "Convert OpenDocument Drawing diagrams into PDF.",
     "acceptedFormats": "ODG files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "ODG to PDF Online Free - Convert OpenDocument Drawing diagrams into PDF"
   },
   "odsToPdf": {
     "name": "ODS to PDF",
     "subtitle": "Print OpenDocument Calc spreadsheets to PDF.",
     "acceptedFormats": "ODS files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "ODS to PDF Online Free - Print OpenDocument Calc spreadsheets to PDF"
   },
   "odpToPdf": {
     "name": "ODP to PDF",
     "subtitle": "Save OpenDocument Impress slides as a PDF package.",
     "acceptedFormats": "ODP files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "ODP to PDF Online Free - Save OpenDocument Impress slides as a PDF package"
   },
   "pubToPdf": {
     "name": "PUB to PDF",
     "subtitle": "Render Microsoft Publisher layouts as PDF for printing.",
     "acceptedFormats": "PUB files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "PUB to PDF Online Free - Render Microsoft Publisher layouts as PDF for printing"
   },
   "vsdToPdf": {
     "name": "VSD to PDF",
     "subtitle": "Export Visio diagrams (VSD, VSDX) into PDF for reviewers.",
     "acceptedFormats": "VSD, VSDX files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "VSD to PDF Online Free - Export Visio diagrams (VSD, VSDX) into PDF for reviewers"
   },
   "psdToPdf": {
     "name": "PSD to PDF",
     "subtitle": "Flatten Photoshop PSD designs into PDF pages, including batches.",
     "acceptedFormats": "PSD files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "PSD to PDF Online Free - Flatten Photoshop PSD designs into PDF pages, including batches"
   },
   "pdfToSvg": {
     "name": "PDF to SVG",
-    "subtitle": "Trace each page into SVG vector output when possible."
+    "subtitle": "Trace each page into SVG vector output when possible.",
+    "seoH1": "PDF to SVG Online Free - Trace each page into SVG vector output when possible"
   },
   "extractTables": {
     "name": "Extract PDF Tables",
-    "subtitle": "Grab table regions and export them as CSV, JSON, or Markdown."
+    "subtitle": "Grab table regions and export them as CSV, JSON, or Markdown.",
+    "seoH1": "Extract PDF Tables Online Free - Grab table regions and export them as CSV, JSON, or Markdown"
   },
   "pdfToCsv": {
     "name": "PDF to CSV",
-    "subtitle": "Pull table data out of a PDF and download it as CSV."
+    "subtitle": "Pull table data out of a PDF and download it as CSV.",
+    "seoH1": "PDF to CSV Online Free - Pull table data out of a PDF and download it as CSV"
   },
   "pdfToExcel": {
     "name": "PDF to Excel",
-    "subtitle": "Send detected tables into an Excel XLSX workbook."
+    "subtitle": "Send detected tables into an Excel XLSX workbook.",
+    "seoH1": "PDF to Excel Online Free - Send detected tables into an Excel XLSX workbook"
   },
   "pdfToText": {
     "name": "PDF to Text",
     "subtitle": "Copy all selectable text from a PDF into a .txt file.",
     "noteLabel": "Note:",
     "noteText": "This tool works ONLY with digitally created PDFs. For scanned documents or image-based PDFs, use our OCR PDF tool instead.",
-    "convertButton": "Extract Text"
+    "convertButton": "Extract Text",
+    "seoH1": "PDF to Text Online Free - Copy all selectable text from a PDF into a .txt file"
   },
   "digitalSignPdf": {
     "name": "Digital Signature PDF",
@@ -1092,12 +1192,14 @@
     "applySignature": "Apply Digital Signature",
     "successMessage": "PDF signed successfully! The signature can be verified in any PDF reader.",
     "internetRequiredTitle": "Internet connection required",
-    "internetRequiredDescription": "Signing may need to fetch certificate chain information from your certificate issuer's server to validate the signature."
+    "internetRequiredDescription": "Signing may need to fetch certificate chain information from your certificate issuer's server to validate the signature.",
+    "seoH1": "Digital Signature PDF Online Free - Apply a certificate-based digital signature recognized by validators"
   },
   "validateSignaturePdf": {
     "name": "Validate PDF Signature",
     "pageTitle": "Validate PDF Signature - Verify Digital Signatures | BentoPDF",
-    "subtitle": "Check whether signatures are intact and view signer certificates."
+    "subtitle": "Check whether signatures are intact and view signer certificates.",
+    "seoH1": "Validate PDF Signature Online Free - Check whether signatures are intact and view signer certificates"
   },
   "timestampPdf": {
     "name": "Timestamp PDF",
@@ -1106,49 +1208,60 @@
     "tsaSectionTitle": "Timestamp Server (TSA)",
     "selectTsa": "Select a TSA server",
     "applyTimestamp": "Apply Timestamp",
-    "successMessage": "PDF timestamped successfully! The timestamp can be verified in any PDF reader."
+    "successMessage": "PDF timestamped successfully! The timestamp can be verified in any PDF reader.",
+    "seoH1": "Timestamp PDF Online Free - Attach a trusted RFC 3161 timestamp proving when the file existed"
   },
   "emailToPdf": {
     "name": "Email to PDF",
     "subtitle": "Archive .eml or Outlook .msg messages as PDF records.",
     "acceptedFormats": "EML, MSG files",
-    "convertButton": "Convert to PDF"
+    "convertButton": "Convert to PDF",
+    "seoH1": "Email to PDF Online Free - Archive .eml or Outlook .msg messages as PDF records"
   },
   "fontToOutline": {
     "name": "Font to Outline",
-    "subtitle": "Convert fonts to outlines to avoid missing-font surprises on print."
+    "subtitle": "Convert fonts to outlines to avoid missing-font surprises on print.",
+    "seoH1": "Font to Outline Online Free - Convert fonts to outlines to avoid missing-font surprises on print"
   },
   "deskewPdf": {
     "name": "Deskew PDF",
-    "subtitle": "Straighten crooked scans detected by automatic skew correction."
+    "subtitle": "Straighten crooked scans detected by automatic skew correction.",
+    "seoH1": "Deskew PDF Online Free - Straighten crooked scans detected by automatic skew correction"
   },
   "pdfToWord": {
     "name": "PDF to Word",
-    "subtitle": "Rebuild PDF content as an editable Word document."
+    "subtitle": "Rebuild PDF content as an editable Word document.",
+    "seoH1": "PDF to Word Online Free - Rebuild PDF content as an editable Word document"
   },
   "extractImages": {
     "name": "Extract Images",
-    "subtitle": "Save every embedded picture from a PDF to your disk."
+    "subtitle": "Save every embedded picture from a PDF to your disk.",
+    "seoH1": "Extract Images Online Free - Save every embedded picture from a PDF to your disk"
   },
   "pdfToMarkdown": {
     "name": "PDF to Markdown",
-    "subtitle": "Turn PDF paragraphs and tables into Markdown text."
+    "subtitle": "Turn PDF paragraphs and tables into Markdown text.",
+    "seoH1": "PDF to Markdown Online Free - Turn PDF paragraphs and tables into Markdown text"
   },
   "preparePdfForAi": {
     "name": "Prepare PDF for AI",
-    "subtitle": "Export cleaned text chunks formatted for RAG or LLM ingestion."
+    "subtitle": "Export cleaned text chunks formatted for RAG or LLM ingestion.",
+    "seoH1": "Prepare PDF for AI Online Free - Export cleaned text chunks formatted for RAG or LLM ingestion"
   },
   "pdfOcg": {
     "name": "PDF OCG",
-    "subtitle": "Show, hide, or edit optional content groups (OCG layers)."
+    "subtitle": "Show, hide, or edit optional content groups (OCG layers).",
+    "seoH1": "PDF OCG Online Free - Show, hide, or edit optional content groups (OCG layers)"
   },
   "pdfToPdfa": {
     "name": "PDF to PDF/A",
-    "subtitle": "Convert ordinary PDFs into archival PDF/A for long-term storage."
+    "subtitle": "Convert ordinary PDFs into archival PDF/A for long-term storage.",
+    "seoH1": "PDF to PDF/A Online Free - Convert ordinary PDFs into archival PDF/A for long-term storage"
   },
   "rasterizePdf": {
     "name": "Rasterize PDF",
-    "subtitle": "Burn pages to images so text can no longer be selected."
+    "subtitle": "Burn pages to images so text can no longer be selected.",
+    "seoH1": "Rasterize PDF Online Free - Burn pages to images so text can no longer be selected"
   },
   "pdfWorkflow": {
     "name": "PDF Workflow Builder",
@@ -1287,7 +1400,8 @@
     "resetWithDefaults": "Custom overrides cleared. Pre-configured defaults are active.",
     "resetNoDefaults": "All configurations and cached modules have been cleared.",
     "licenseTitle": "License Notice:",
-    "licenseDescription": "The external modules (PyMuPDF, Ghostscript, CoherentPDF) are licensed under AGPL-3.0 or similar copyleft licenses. By configuring and using these modules, you agree to their respective license terms. BentoPDF is compatible with any Ghostscript WASM and PyMuPDF WASM implementation that follows the expected interface."
+    "licenseDescription": "The external modules (PyMuPDF, Ghostscript, CoherentPDF) are licensed under AGPL-3.0 or similar copyleft licenses. By configuring and using these modules, you agree to their respective license terms. BentoPDF is compatible with any Ghostscript WASM and PyMuPDF WASM implementation that follows the expected interface.",
+    "seoH1": "wasmSettings Online Free - Browser-based wasmsettings with no upload"
   },
   "pdfOverlay": {
     "name": "PDF Overlay",
@@ -1314,14 +1428,17 @@
     "faqSinglePageQuestion": "Can I use a single-page PDF as overlay for all pages?",
     "faqSinglePageAnswer": "Yes! Enable the \"Loop\" option and your overlay PDF pages will repeat across all base pages. A single-page watermark will apply to every page.",
     "faqPrivacyQuestion": "Are my files private and secure?",
-    "faqPrivacyAnswer": "Absolutely! All processing happens in your browser. Your files never leave your device, ensuring complete privacy."
+    "faqPrivacyAnswer": "Absolutely! All processing happens in your browser. Your files never leave your device, ensuring complete privacy.",
+    "seoH1": "PDF Overlay Online Free - Stack one PDF on top of another for comparison or letterhead"
   },
   "unlockPdf": {
     "name": "Unlock PDF",
-    "subtitle": "Remove an opening password you know so the file opens freely."
+    "subtitle": "Remove an opening password you know so the file opens freely.",
+    "seoH1": "Unlock PDF Online Free - Remove an opening password you know so the file opens freely"
   },
   "protectPdf": {
     "name": "Protect PDF",
-    "subtitle": "Lock a PDF with a password and AES encryption."
+    "subtitle": "Lock a PDF with a password and AES encryption.",
+    "seoH1": "Protect PDF Online Free - Lock a PDF with a password and AES encryption"
   }
 }

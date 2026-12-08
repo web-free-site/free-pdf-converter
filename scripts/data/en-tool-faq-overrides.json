@@ -3,7 +3,7 @@
     "faqs": [
       {
         "q": "When should I use File Mode versus Page Mode?",
-        "a": "File Mode is fastest when each uploaded PDF should contribute pages in file order, optionally trimmed with per-file ranges like 1-3, 5. Page Mode expands every page into a thumbnail grid so you can interleave sheets from different sources—ideal for mixed appendices or inserting a single cover between chapters."
+        "a": "File Mode is fastest when each uploaded PDF should contribute pages in file order, optionally trimmed with per-file ranges like 1-3, 5. Page Mode expands every page into a thumbnail grid so you can interleave sheets from different sources - ideal for mixed appendices or inserting a single cover between chapters."
       },
       {
         "q": "Are navigation bookmarks kept in the combined document?",
@@ -11,7 +11,7 @@
       },
       {
         "q": "Can I limit how many pages each input contributes?",
-        "a": "In File Mode, type a range in the Pages field beside a filename—for example 2, 4-7—or leave it empty to take the entire document. Page Mode ignores per-file limits because you pick individual thumbnails instead."
+        "a": "In File Mode, type a range in the Pages field beside a filename - for example 2, 4-7 - or leave it empty to take the entire document. Page Mode ignores per-file limits because you pick individual thumbnails instead."
       },
       {
         "q": "What does the Keep original page labels option change?",
@@ -23,7 +23,7 @@
       },
       {
         "q": "Will mixed page sizes stay mixed after merging?",
-        "a": "Each page keeps its native dimensions and rotation—a landscape slide can sit next to a portrait letter page without scaling. If you need one uniform size for printing, send the merged file to <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a>."
+        "a": "Each page keeps its native dimensions and rotation - a landscape slide can sit next to a portrait letter page without scaling. If you need one uniform size for printing, send the merged file to <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a>."
       },
       {
         "q": "Where is merging performed?",
@@ -83,7 +83,7 @@
     "faqs": [
       {
         "q": "What is the fastest way to mark pages for removal?",
-        "a": "After upload, either type ranges in the box—2, 4-6, 9—or click thumbnails in the preview grid. Selected pages highlight so you can verify the list before choosing Delete Pages & Download."
+        "a": "After upload, either type ranges in the box - 2, 4-6, 9 - or click thumbnails in the preview grid. Selected pages highlight so you can verify the list before choosing Delete Pages & Download."
       },
       {
         "q": "Can I remove every page in the document?",
@@ -110,12 +110,12 @@
         "a": "No. Thumbnails render and the replacement PDF assembles entirely in your browser, so sensitive material never transits the network."
       },
       {
-        "q": "I only want a few pages—should I delete the rest?",
+        "q": "I only want a few pages - should I delete the rest?",
         "a": "When the keep list is shorter than the delete list, <a href=\"/extract-pages\" class=\"text-indigo-300 hover:text-indigo-400\">Extract Pages</a> is simpler: specify pages to retain and everything else is omitted in one step."
       }
     ],
     "uiHints": [
-      "The preview grid and the text field stay in sync—editing one updates the other.",
+      "The preview grid and the text field stay in sync - editing one updates the other.",
       "Total Pages at the top reflects the uploaded document before any deletions."
     ]
   },
@@ -155,7 +155,7 @@
       }
     ],
     "uiHints": [
-      "Apply redactions before sharing—the editor can prompt you if unapplied marks remain at download.",
+      "Apply redactions before sharing - the editor can prompt you if unapplied marks remain at download.",
       "Non-Latin characters in new text boxes trigger automatic Noto font embedding for reliable display."
     ]
   },
@@ -167,7 +167,7 @@
       },
       {
         "q": "Which encryption standard is applied?",
-        "a": "The tool wraps the PDF with 256-bit AES through QPDF’s PDF 2.0–compatible implementation. There is no weaker cipher toggle—strength depends on choosing a long, unpredictable password."
+        "a": "The tool wraps the PDF with 256-bit AES through QPDF’s PDF 2.0–compatible implementation. There is no weaker cipher toggle - strength depends on choosing a long, unpredictable password."
       },
       {
         "q": "What if I only set a user password?",
@@ -187,7 +187,7 @@
       },
       {
         "q": "Will recipients on modern systems be able to open the file?",
-        "a": "Current readers—including Adobe Acrobat Reader, browser PDF viewers, Preview, and Edge—support AES-256. Very old software predating AES support may reject the file."
+        "a": "Current readers - including Adobe Acrobat Reader, browser PDF viewers, Preview, and Edge - support AES-256. Very old software predating AES support may reject the file."
       },
       {
         "q": "Where is encryption performed?",
@@ -203,7 +203,7 @@
       },
       {
         "q": "How faithful is layout for complex PDFs?",
-        "a": "Simple documents with linear text and basic styling convert closely. Multi-column layouts, text over images, unusual fonts, and interactive forms may shift—plan a quick cleanup pass in your word processor."
+        "a": "Simple documents with linear text and basic styling convert closely. Multi-column layouts, text over images, unusual fonts, and interactive forms may shift - plan a quick cleanup pass in your word processor."
       },
       {
         "q": "Why is my DOCX blank or nearly empty?",
@@ -239,7 +239,7 @@
       },
       {
         "q": "How do I explode every page into its own file?",
-        "a": "Select Split All Pages into Separate Files. The tool writes page-1.pdf, page-2.pdf, and so on, packaged in split-pages.zip—handy for per-sheet workflows."
+        "a": "Select Split All Pages into Separate Files. The tool writes page-1.pdf, page-2.pdf, and so on, packaged in split-pages.zip - handy for per-sheet workflows."
       },
       {
         "q": "Can bookmark structure define split boundaries?",
@@ -247,7 +247,7 @@
       },
       {
         "q": "How does Split N Times work?",
-        "a": "Enter a chunk size—for example 5 on a 23-page file—and you receive sequential PDFs covering full chunks plus a shorter tail file. The UI warns when the last segment will be smaller than the chunk."
+        "a": "Enter a chunk size - for example 5 on a 23-page file - and you receive sequential PDFs covering full chunks plus a shorter tail file. The UI warns when the last segment will be smaller than the chunk."
       },
       {
         "q": "Is there a visual alternative to typing page numbers?",
@@ -255,7 +255,7 @@
       },
       {
         "q": "How do I isolate odd or even sheets?",
-        "a": "Split by Even/Odd Pages extracts either set in original order—useful when reprinting duplex jobs on a simplex printer."
+        "a": "Split by Even/Odd Pages extracts either set in original order - useful when reprinting duplex jobs on a simplex printer."
       },
       {
         "q": "Does splitting degrade image or text quality?",
@@ -268,7 +268,7 @@
     ],
     "uiHints": [
       "Change Split Mode in the dropdown to reveal range, even/odd, bookmark, N-times, or visual panels.",
-      "Watch the output option when using ranges—combined versus one PDF per range changes the ZIP contents."
+      "Watch the output option when using ranges - combined versus one PDF per range changes the ZIP contents."
     ]
   },
   "bates-numbering": {
@@ -283,7 +283,7 @@
       },
       {
         "q": "Does numbering restart when I add another PDF?",
-        "a": "No—it continues across the ordered file list. A 30-page first volume ending at 000030 means the next file starts at 000031. Drag files to reorder; process volumes separately if each needs its own sequence starting at 1."
+        "a": "No - it continues across the ordered file list. A 30-page first volume ending at 000030 means the next file starts at 000031. Drag files to reorder; process volumes separately if each needs its own sequence starting at 1."
       },
       {
         "q": "How much zero padding can I apply?",
@@ -291,7 +291,7 @@
       },
       {
         "q": "Where is the stamp placed on the sheet?",
-        "a": "Pick header or footer at left, center, or right. Margin offsets scale with page size within bounds so placement stays consistent on Letter, A4, and larger exhibits. Existing content is not reflowed—stamps may overlap edge-to-edge artwork."
+        "a": "Pick header or footer at left, center, or right. Margin offsets scale with page size within bounds so placement stays consistent on Letter, A4, and larger exhibits. Existing content is not reflowed - stamps may overlap edge-to-edge artwork."
       },
       {
         "q": "Are the numbers real text?",
@@ -299,7 +299,7 @@
       },
       {
         "q": "What is delivered when multiple files are stamped?",
-        "a": "Each PDF keeps its original filename with Bates text burned in. One file downloads directly; two or more arrive as bates_numbered.zip. Files are not merged—internal page order is unchanged."
+        "a": "Each PDF keeps its original filename with Bates text burned in. One file downloads directly; two or more arrive as bates_numbered.zip. Files are not merged - internal page order is unchanged."
       },
       {
         "q": "Is production data sent off the machine?",

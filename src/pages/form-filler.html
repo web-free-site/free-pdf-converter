@@ -7,14 +7,14 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="Form Filler Online Free - Form Filler Tool | BentoPDF"
+      content="Form Filler Online Free - Form Filler Tool | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Form Filler online. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Complete interactive PDF forms, including many legacy XFA layouts."
     />
     <meta name="keywords" content="form filler, online pdf" />
-    <meta name="author" content="BentoPDF" />
+    <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -28,7 +28,7 @@
     <meta property="og:url" content="https://www.bentopdf.com/form-filler" />
     <meta
       property="og:title"
-      content="Form Filler Online Free - Form Filler Tool | BentoPDF"
+      content="Form Filler Online Free - Form Filler Tool | Free PDF Converter"
     />
     <meta
       property="og:description"
@@ -40,7 +40,7 @@
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="Free PDF Converter" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -54,14 +54,14 @@
       name="twitter:image"
       content="https://www.bentopdf.com/images/twitter-form-filler.png"
     />
-    <meta name="twitter:site" content="@BentoPDF" />
+    <meta name="twitter:site" content="@Free PDF Converter" />
 
     <!-- Mobile Web App -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Form Filler" />
 
-    <title>PDF Form Filler - BentoPDF</title>
+    <title>PDF Form Filler - Free PDF Converter</title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -88,7 +88,7 @@
       href="/images/apple-touch-icon.png"
     />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <script src="https://ref.web-free.site/r.js" defer></script>
+    <script src="https://ref.web-free.site/r.js" defer=""></script>
   </head>
 
   <body class="antialiased bg-gray-900">
@@ -114,9 +114,10 @@
 
         <h1
           class="text-2xl font-bold text-white mb-2"
-          data-i18n="tools:pdfFormFiller.name"
+          data-i18n="tools:pdfFormFiller.seoH1"
         >
-          PDF Form Filler
+          PDF Form Filler Online Free - Complete interactive PDF forms,
+          including many legacy XFA layouts
         </h1>
         <p
           class="text-gray-400 mb-4"
@@ -136,10 +137,11 @@
             >
             <span data-i18n="tools:pdfFormFiller.xfaNoteDescription"
               >XFA (XML Forms Architecture) is a legacy format that's only
-              supported by certain PDF viewers like BentoPDF and Firefox. If you
-              open an XFA PDF in other software and see blank pages or no form
-              fields, it means that viewer doesn't support XFA. To view and fill
-              XFA forms properly, use Firefox or BentoPDF's Form Filler.</span
+              supported by certain PDF viewers like Free PDF Converter and
+              Firefox. If you open an XFA PDF in other software and see blank
+              pages or no form fields, it means that viewer doesn't support XFA.
+              To view and fill XFA forms properly, use Firefox or Free PDF
+              Converter's Form Filler.</span
             >
           </p>
         </div>
@@ -184,7 +186,7 @@
             <!-- PDF.js viewer iframe will be loaded here -->
           </div>
           <button id="process-btn" class="btn-gradient w-full mt-4">
-            Save & Download Filled Form
+            Save &amp; Download Filled Form
           </button>
         </div>
       </div>
@@ -201,7 +203,6 @@
         <p
           id="loader-text"
           class="text-white text-lg font-medium"
-          data-i18n="loader.processing"
           data-i18n="loader.processing"
         >
           Processing...
@@ -220,7 +221,6 @@
           id="alert-title"
           class="text-xl font-bold text-white mb-2"
           data-i18n="alert.title"
-          data-i18n="alert.title"
         >
           Alert
         </h3>
@@ -235,6 +235,32 @@
     </div>
 
     <!-- How It Works Section -->
+    <section
+      class="max-w-4xl mx-auto px-4 py-10 border-t border-gray-800"
+      data-wf-tool-guide=""
+    >
+      <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
+        When to use this tool
+      </h2>
+      <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
+        <p>
+          Complete interactive PDF forms, including many legacy XFA layouts.
+          Free PDF Converter hosts this utility at web-free.site with processing
+          in your browser, which suits confidential paperwork.
+        </p>
+        <p>
+          Keep the tab open until the progress message clears. If your browser
+          blocks downloads, allow them for this site once.
+        </p>
+        <p>
+          <strong class="text-gray-200">Quick checklist:</strong> use an
+          up-to-date browser, confirm the input opens without errors, enter any
+          file password when asked, and download the result before closing the
+          tab. For modules that fail to load, visit the WASM settings page
+          linked from the footer.
+        </p>
+      </div>
+    </section>
     <section class="max-w-4xl mx-auto px-4 py-12">
       <h2
         class="text-2xl md:text-3xl font-bold text-white mb-8 text-center"
@@ -250,9 +276,9 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload File</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step1">
-              Click or drag and drop your file to begin
+            <h3 class="text-lg font-semibold text-white mb-1">Upload</h3>
+            <p class="text-gray-400">
+              Add the file(s) required for pdf form filler.
             </p>
           </div>
         </div>
@@ -263,9 +289,11 @@
             2
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step2">
-              Click the process button to start
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Adjust settings
+            </h3>
+            <p class="text-gray-400">
+              Use the on-screen options that control how this tool behaves.
             </p>
           </div>
         </div>
@@ -276,9 +304,22 @@
             3
           </div>
           <div class="flex-1">
+            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
+            <p class="text-gray-400">
+              Click the main action button and let the worker finish the job.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div
+            class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold"
+          >
+            4
+          </div>
+          <div class="flex-1">
             <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step3">
-              Save your processed file instantly
+            <p class="text-gray-400">
+              Save the output to your downloads folder.
             </p>
           </div>
         </div>
@@ -299,35 +340,48 @@
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
-          <p class="text-gray-400 text-sm">Free online merge PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Glue several PDFs end to end into one document and keep existing
+            bookmarks when possible.
+          </p>
         </a>
         <a
           href="compress-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
-          <p class="text-gray-400 text-sm">Free online compress PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Shrink oversized PDFs so they fit email attachments and chat
+            uploads.
+          </p>
         </a>
         <a
           href="split-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
-          <p class="text-gray-400 text-sm">Free online split PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Pull out page ranges from a PDF and save them as a smaller file.
+          </p>
         </a>
         <a
           href="edit-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
-          <p class="text-gray-400 text-sm">Free online edit PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Mark up PDFs with highlights, notes, shapes, and redactions without
+            desktop software.
+          </p>
         </a>
         <a
           href="rotate-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
-          <p class="text-gray-400 text-sm">Free online rotate PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Rotate selected pages by 90-degree steps.
+          </p>
         </a>
       </div>
     </section>
@@ -343,112 +397,78 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            How do I fill out a PDF form that won't let me type in it?
+            Which kinds of fields can I fill?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Upload the PDF and it opens in an embedded viewer that turns the
-            form fields into live inputs, so you can type into text boxes, tick
-            checkboxes, and pick from dropdowns and radio buttons. If nothing
-            becomes editable, the document has no real form fields; add some
-            with
+            Text boxes, checkboxes, radio buttons, and dropdown lists in
+            AcroForm PDFs, along with the fields of supported XFA forms.
+            Anything that is not an actual form field, such as a scanned form,
+            will not become editable.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            My PDF looks like a form but nothing is clickable. What can I do?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            It is probably a flat or scanned document without form fields. Use
+            <a href="/edit-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >Edit PDF</a
+            >
+            to type over the page, or recreate it as a fillable form with
             <a
               href="/form-creator"
               class="text-indigo-300 hover:text-indigo-400"
               >Create PDF Form</a
-            >
-            first.
+            >.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            What is an XFA form and can I fill one here?
+            Why would an XFA form look blank in my browser's built-in viewer?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            XFA is an older XML-based form format that Chrome and most online
-            tools can't render, which is why those forms show up as blank pages
-            elsewhere. This form filler and Firefox both support XFA, so you can
-            fill and save those forms here.
+            XFA is an older format that some viewers do not render, so the page
+            appears empty or shows a message to upgrade. This tool's embedded
+            viewer supports many XFA forms, so upload the file here instead.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            How do I save the filled form?
+            Will my answers show up in other PDF programs?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Click Save &amp; Download Filled Form and the viewer writes your
-            entries into the PDF's form fields and downloads the file. The
-            values are stored in the fields themselves, so they show up in other
-            PDF viewers, not just this one.
+            Yes. Entries are written into the form fields of the saved PDF, so
+            common readers display them. Open the saved file in another viewer
+            to check before sending it.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I sign the form after filling it in?
+            Can I print the form with my answers?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            This tool fills fields only. Download the filled PDF, then open it
-            in
-            <a href="/sign-pdf" class="text-indigo-300 hover:text-indigo-400"
-              >Sign PDF</a
-            >
-            to add your signature where the form expects one.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Can someone else edit my answers after I send the filled form?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            The fields stay editable in the downloaded file, so a recipient
-            could change them. To lock the answers in place, run the filled PDF
-            through
+            Download the filled PDF and print it from your PDF reader. If the
+            printed output misses some field text, flatten the file first with
             <a href="/flatten-pdf" class="text-indigo-300 hover:text-indigo-400"
               >Flatten PDF</a
-            >, which turns the fields into fixed page content.
+            >.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I save a partially completed form and finish it later?
+            Does the tool support calculated or scripted fields?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Download the form with whatever you've filled in so far; the values
-            are kept in the fields. Upload that same file again later and the
-            viewer shows your earlier entries ready to continue.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Does the form filler work with password-protected forms?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            If the PDF requires a password to open, the tool prompts for it
-            before loading the form. The downloaded copy is saved without that
-            password, so protect it again with
-            <a href="/protect-pdf" class="text-indigo-300 hover:text-indigo-400"
-              >Protect PDF</a
-            >
-            if the form needs to stay locked.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Is the information I type into the form sent anywhere?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            No. The form is rendered by a PDF.js viewer embedded in the page,
-            your entries are held in that viewer's memory, and the completed PDF
-            is written and downloaded on your device. Nothing you type is
-            transmitted, which is the point when the form holds tax, medical, or
-            ID details.
+            Support depends on the form and the embedded viewer. Basic fields
+            work reliably. If a form relies on complex scripts, test the saved
+            result in the program that your recipient will use.
           </p>
         </details>
       </div>
@@ -466,7 +486,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Form Filler - BentoPDF",
+        "name": "Form Filler - Free PDF Converter",
         "applicationCategory": "PDF Tool",
         "operatingSystem": "Any - Web Browser",
         "offers": {
@@ -481,26 +501,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to form filler online",
-        "description": "Learn how to form filler using BentoPDF",
+        "name": "How to PDF Form Filler on Free PDF Converter",
+        "description": "Steps to use PDF Form Filler at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload File",
-            "text": "Click or drag and drop your file"
+            "name": "Upload",
+            "text": "Add the file(s) required for pdf form filler."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Process",
-            "text": "Click the process button"
+            "name": "Adjust settings",
+            "text": "Use the on-screen options that control how this tool behaves."
           },
           {
             "@type": "HowToStep",
             "position": 3,
+            "name": "Process",
+            "text": "Click the main action button and let the worker finish the job."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
             "name": "Download",
-            "text": "Download your processed file"
+            "text": "Save the output to your downloads folder."
           }
         ]
       }
@@ -982,7 +1008,7 @@
 
     <!-- Cloudflare Web Analytics -->
     <script
-      defer
+      defer=""
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token": "3e2f5f96ab32442ebb6e6f650615b58a"}'
     ></script>

@@ -7,17 +7,17 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="JPG to PDF Converter Free - Turn Images into a PDF | BentoPDF"
+      content="JPG to PDF Converter Free - Turn Images into a PDF | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Create a PDF from JPG, JPEG, and JPEG2000 (JP2/JPX) images. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Turn JPEG photos into a single PDF, ready to print or share."
     />
     <meta
       name="keywords"
       content="jpg to pdf, jpeg to pdf, image to pdf, picture to pdf"
     />
-    <meta name="author" content="BentoPDF" />
+    <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -31,7 +31,7 @@
     <meta property="og:url" content="https://www.bentopdf.com/jpg-to-pdf" />
     <meta
       property="og:title"
-      content="JPG to PDF Converter Free - Turn Images into a PDF | BentoPDF"
+      content="JPG to PDF Converter Free - Turn Images into a PDF | Free PDF Converter"
     />
     <meta
       property="og:description"
@@ -43,14 +43,14 @@
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="Free PDF Converter" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://www.bentopdf.com/jpg-to-pdf" />
     <meta
       name="twitter:title"
-      content="JPG to PDF Converter Free - Turn Images into a PDF | BentoPDF"
+      content="JPG to PDF Converter Free - Turn Images into a PDF | Free PDF Converter"
     />
     <meta
       name="twitter:description"
@@ -60,14 +60,16 @@
       name="twitter:image"
       content="https://www.bentopdf.com/images/twitter-jpg-to-pdf.png"
     />
-    <meta name="twitter:site" content="@BentoPDF" />
+    <meta name="twitter:site" content="@Free PDF Converter" />
 
     <!-- Mobile Web App -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="JPG to PDF" />
 
-    <title>JPG to PDF Converter Free - Turn Images into a PDF | BentoPDF</title>
+    <title>
+      JPG to PDF Converter Free - Turn Images into a PDF | Free PDF Converter
+    </title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -94,7 +96,7 @@
       href="/images/apple-touch-icon.png"
     />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <script src="https://ref.web-free.site/r.js" defer></script>
+    <script src="https://ref.web-free.site/r.js" defer=""></script>
   </head>
 
   <body class="antialiased bg-gray-900">
@@ -120,12 +122,13 @@
 
         <h1
           class="text-2xl font-bold text-white mb-2"
-          data-i18n="tools:jpgToPdf.name"
+          data-i18n="tools:jpgToPdf.seoH1"
         >
-          JPG to PDF
+          JPG to PDF Online Free - Turn JPEG photos into a single PDF, ready to
+          print or share
         </h1>
         <p class="text-gray-400 mb-6" data-i18n="tools:jpgToPdf.subtitle">
-          Create a PDF from JPG, JPEG, and JPEG2000 (JP2/JPX) images.
+          Turn JPEG photos into a single PDF, ready to print or share.
         </p>
 
         <!-- Drop Zone -->
@@ -152,7 +155,7 @@
             id="file-input"
             type="file"
             class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer"
-            multiple
+            multiple=""
             accept="image/jpeg, image/jpg, image/jp2, .jp2, .jpx, .jpeg, .jpg"
           />
         </div>
@@ -192,7 +195,9 @@
               class="w-full bg-gray-700 border border-gray-600 text-white rounded-lg p-2.5"
             >
               <option value="high">High Quality (Larger file)</option>
-              <option value="medium" selected>Medium Quality (Balanced)</option>
+              <option value="medium" selected="">
+                Medium Quality (Balanced)
+              </option>
               <option value="low">Low Quality (Smaller file)</option>
             </select>
             <p class="mt-1 text-xs text-gray-400">
@@ -234,7 +239,6 @@
           id="alert-title"
           class="text-xl font-bold text-white mb-2"
           data-i18n="alert.title"
-          data-i18n="alert.title"
         >
           Alert
         </h3>
@@ -249,6 +253,32 @@
     </div>
 
     <!-- How It Works Section -->
+    <section
+      class="max-w-4xl mx-auto px-4 py-10 border-t border-gray-800"
+      data-wf-tool-guide=""
+    >
+      <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
+        When to use this tool
+      </h2>
+      <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
+        <p>
+          Turn JPEG photos into a single PDF, ready to print or share. Free PDF
+          Converter hosts this utility at web-free.site with processing in your
+          browser, which suits confidential paperwork.
+        </p>
+        <p>
+          Batch conversions often download as a zip even for one file, so you
+          can spot which output belongs to which source name.
+        </p>
+        <p>
+          <strong class="text-gray-200">Quick checklist:</strong> use an
+          up-to-date browser, confirm the input opens without errors, enter any
+          file password when asked, and download the result before closing the
+          tab. For modules that fail to load, visit the WASM settings page
+          linked from the footer.
+        </p>
+      </div>
+    </section>
     <section class="max-w-4xl mx-auto px-4 py-12">
       <h2
         class="text-2xl md:text-3xl font-bold text-white mb-8 text-center"
@@ -264,9 +294,11 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload File</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step1">
-              Click or drag and drop your file to begin
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Choose source files
+            </h3>
+            <p class="text-gray-400">
+              Select the jpg files you want converted.
             </p>
           </div>
         </div>
@@ -277,9 +309,11 @@
             2
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step2">
-              Click the process button to start
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Review options
+            </h3>
+            <p class="text-gray-400">
+              Adjust layout or quality settings if the tool exposes them.
             </p>
           </div>
         </div>
@@ -290,9 +324,25 @@
             3
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step3">
-              Save your processed file instantly
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Convert locally
+            </h3>
+            <p class="text-gray-400">
+              Transformation runs in the browser; nothing is queued on a remote
+              server.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div
+            class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold"
+          >
+            4
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-semibold text-white mb-1">Get your PDF</h3>
+            <p class="text-gray-400">
+              Download the PDF output ready to print, email, or archive.
             </p>
           </div>
         </div>
@@ -313,35 +363,48 @@
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
-          <p class="text-gray-400 text-sm">Free online merge PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Glue several PDFs end to end into one document and keep existing
+            bookmarks when possible.
+          </p>
         </a>
         <a
           href="compress-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
-          <p class="text-gray-400 text-sm">Free online compress PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Shrink oversized PDFs so they fit email attachments and chat
+            uploads.
+          </p>
         </a>
         <a
           href="split-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
-          <p class="text-gray-400 text-sm">Free online split PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Pull out page ranges from a PDF and save them as a smaller file.
+          </p>
         </a>
         <a
           href="edit-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
-          <p class="text-gray-400 text-sm">Free online edit PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Mark up PDFs with highlights, notes, shapes, and redactions without
+            desktop software.
+          </p>
         </a>
         <a
           href="rotate-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
-          <p class="text-gray-400 text-sm">Free online rotate PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Rotate selected pages by 90-degree steps.
+          </p>
         </a>
       </div>
     </section>
@@ -357,104 +420,107 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I combine multiple JPG files into one PDF?
+            Which tool should I use for photos from a digital camera?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Yes. Select or drag in as many JPGs as you need and each image
-            becomes its own full-size page in a single file named from_jpgs.pdf.
-            Pages follow the order of the file list, so remove and re-add a file
-            if you want it in a different spot.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            What does the JPG quality setting actually change?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            High Quality passes your original JPEG data through unchanged.
-            Medium (the default) re-encodes each image at 75% JPEG quality and
-            scales the longest side down to 2500 pixels if it's larger; Low uses
-            50% quality and a 1500 pixel limit. For phone photos, Medium is
-            usually 40 to 60% smaller than High with no visible difference on
-            screen.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Does it support JPEG 2000 (.jp2 and .jpx) files?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Yes. JPEG 2000 files are accepted alongside .jpg and .jpeg, which is
-            useful for medical imaging and geospatial data. If your browser
-            can't decode a JPEG 2000 file for recompression, the original file
-            is embedded as is, whichever quality you chose.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            What page size will my JPGs get in the PDF?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Each image is placed as a full-size page with the image's own
-            proportions, so portrait photos give portrait pages and landscape
-            scans give landscape pages. There's no fixed A4 or Letter option in
-            this tool.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Which quality setting is best for scanned documents?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Medium works for most scans that will be read on screen or printed
-            at normal size, since 2500 pixels on the long side keeps text crisp.
-            Choose High if the scans must stay at full resolution for OCR or
-            archiving, and Low for quick sharing where size matters more than
-            detail.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Why were some of my files skipped?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Only .jpg, .jpeg, .jp2, and .jpx files are accepted, so PNG, HEIC,
-            WebP, and other formats are left out with a notice. Use the matching
-            converter for those, or
+            This one is a good fit, since camera photos are normally JPEGs. For
+            a mix of formats, use
             <a
               href="/image-to-pdf"
               class="text-indigo-300 hover:text-indigo-400"
-              >Image to PDF</a
+              >Images to PDF</a
+            >; for iPhone HEIC files, use
+            <a href="/heic-to-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >HEIC to PDF</a
+            >.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            How do I keep an ID or receipt photo readable while making the PDF
+            small?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            Medium quality is a good balance, because it reduces the longest
+            side to 2500 pixels and re-encodes at 75% quality. If the document
+            is for upload to a portal with a size cap, follow with
+            <a
+              href="/compress-pdf"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Compress PDF</a
+            >.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            Can I choose A4 or Letter page size?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            There is no paper size setting, and each page follows its photo's
+            proportions. Standardize afterward with
+            <a
+              href="/fix-page-size"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Fix Page Size</a
+            >.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            What name does the PDF have?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            The combined file downloads as from_jpgs.pdf. Rename it afterward if
+            needed.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            How do I add searchable text to a scanned page in the PDF?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            The PDF only contains the pictures. Run
+            <a href="/ocr-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >OCR PDF</a
             >
-            for a mixed set of formats.
+            to add text you can search and copy.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I make the PDF on my phone?
+            Does the order of selecting files matter?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Yes. The tool runs in a mobile browser; tap the upload area to pick
-            photos from your camera roll. Medium quality keeps the resulting PDF
-            a reasonable size for a large set of photos.
+            Yes. Pages follow the order of the list. If you want a different
+            order, reorder the pages in the output with
+            <a
+              href="/organize-pdf"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Organize PDF</a
+            >.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Are my photos uploaded to create the PDF?
+            Is the photo's location or camera information kept in the PDF?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            No. Recompression happens on a canvas in your browser and the PDF is
-            assembled by the PyMuPDF engine running as WebAssembly, so the
-            photos never leave your device.
+            At Medium and Low, each image is redrawn and re-encoded, which
+            normally drops that information. At High Quality the original JPEG
+            data is embedded, so some metadata may remain. If privacy matters,
+            check the result or run
+            <a
+              href="/remove-metadata"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Remove Metadata</a
+            >.
           </p>
         </details>
       </div>
@@ -472,7 +538,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JPG to PDF - BentoPDF",
+        "name": "JPG to PDF - Free PDF Converter",
         "applicationCategory": "PDF Tool",
         "operatingSystem": "Any - Web Browser",
         "offers": {
@@ -487,26 +553,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to convert JPG to PDF online",
-        "description": "Learn how to convert JPG to PDF using BentoPDF",
+        "name": "How to JPG to PDF on Free PDF Converter",
+        "description": "Steps to use JPG to PDF at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload File",
-            "text": "Click or drag and drop your file"
+            "name": "Choose source files",
+            "text": "Select the jpg files you want converted."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Process",
-            "text": "Click the process button"
+            "name": "Review options",
+            "text": "Adjust layout or quality settings if the tool exposes them."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Download",
-            "text": "Download your processed file"
+            "name": "Convert locally",
+            "text": "Transformation runs in the browser; nothing is queued on a remote server."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Get your PDF",
+            "text": "Download the PDF output ready to print, email, or archive."
           }
         ]
       }
@@ -988,7 +1060,7 @@
 
     <!-- Cloudflare Web Analytics -->
     <script
-      defer
+      defer=""
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token": "3e2f5f96ab32442ebb6e6f650615b58a"}'
     ></script>

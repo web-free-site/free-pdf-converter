@@ -7,14 +7,14 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="PDF to PDF/A Online Free - PDF to PDF/A Tool | BentoPDF"
+      content="PDF to PDF/A Online Free - PDF to PDF/A Tool | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Convert PDF to PDF/A for long-term archiving. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Convert ordinary PDFs into archival PDF/A for long-term storage."
     />
     <meta name="keywords" content="pdf to pdfa, online pdf" />
-    <meta name="author" content="BentoPDF" />
+    <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -28,7 +28,7 @@
     <meta property="og:url" content="https://www.bentopdf.com/pdf-to-pdfa" />
     <meta
       property="og:title"
-      content="PDF to PDF/A Online Free - PDF to PDF/A Tool | BentoPDF"
+      content="PDF to PDF/A Online Free - PDF to PDF/A Tool | Free PDF Converter"
     />
     <meta
       property="og:description"
@@ -40,7 +40,7 @@
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="Free PDF Converter" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -54,14 +54,16 @@
       name="twitter:image"
       content="https://www.bentopdf.com/images/twitter-pdf-to-pdfa.png"
     />
-    <meta name="twitter:site" content="@BentoPDF" />
+    <meta name="twitter:site" content="@Free PDF Converter" />
 
     <!-- Mobile Web App -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="PDF to PDF/A" />
 
-    <title>PDF to PDF/A - Convert PDF for Long-term Archiving - BentoPDF</title>
+    <title>
+      PDF to PDF/A - Convert PDF for Long-term Archiving - Free PDF Converter
+    </title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -88,7 +90,7 @@
       href="/images/apple-touch-icon.png"
     />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <script src="https://ref.web-free.site/r.js" defer></script>
+    <script src="https://ref.web-free.site/r.js" defer=""></script>
   </head>
 
   <body class="antialiased bg-gray-900">
@@ -114,12 +116,13 @@
 
         <h1
           class="text-2xl font-bold text-white mb-2"
-          data-i18n="tools:pdfToPdfa.name"
+          data-i18n="tools:pdfToPdfa.seoH1"
         >
-          PDF to PDF/A
+          PDF to PDF/A Online Free - Convert ordinary PDFs into archival PDF/A
+          for long-term storage
         </h1>
         <p class="text-gray-400 mb-6" data-i18n="tools:pdfToPdfa.subtitle">
-          Convert PDF to PDF/A for long-term archiving.
+          Convert ordinary PDFs into archival PDF/A for long-term storage.
         </p>
 
         <div
@@ -149,7 +152,7 @@
             type="file"
             class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer"
             accept="application/pdf"
-            multiple
+            multiple=""
           />
         </div>
 
@@ -184,7 +187,7 @@
               <option value="PDF/A-1b">
                 PDF/A-1b (Strict, no transparency)
               </option>
-              <option value="PDF/A-2b" selected>
+              <option value="PDF/A-2b" selected="">
                 PDF/A-2b (Recommended, allows transparency)
               </option>
               <option value="PDF/A-3b">
@@ -250,7 +253,6 @@
           id="alert-title"
           class="text-xl font-bold text-white mb-2"
           data-i18n="alert.title"
-          data-i18n="alert.title"
         >
           Alert
         </h3>
@@ -265,6 +267,32 @@
     </div>
 
     <!-- How It Works Section -->
+    <section
+      class="max-w-4xl mx-auto px-4 py-10 border-t border-gray-800"
+      data-wf-tool-guide=""
+    >
+      <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
+        When to use this tool
+      </h2>
+      <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
+        <p>
+          Convert ordinary PDFs into archival PDF/A for long-term storage. Free
+          PDF Converter hosts this utility at web-free.site with processing in
+          your browser, which suits confidential paperwork.
+        </p>
+        <p>
+          Export quality depends on how the PDF was built; scanned pages become
+          images, while digital PDFs may yield selectable text.
+        </p>
+        <p>
+          <strong class="text-gray-200">Quick checklist:</strong> use an
+          up-to-date browser, confirm the input opens without errors, enter any
+          file password when asked, and download the result before closing the
+          tab. For modules that fail to load, visit the WASM settings page
+          linked from the footer.
+        </p>
+      </div>
+    </section>
     <section class="max-w-4xl mx-auto px-4 py-12">
       <h2
         class="text-2xl md:text-3xl font-bold text-white mb-8 text-center"
@@ -280,9 +308,9 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload File</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step1">
-              Click or drag and drop your file to begin
+            <h3 class="text-lg font-semibold text-white mb-1">Upload PDF</h3>
+            <p class="text-gray-400">
+              Load the PDF you need to export or transform.
             </p>
           </div>
         </div>
@@ -293,9 +321,12 @@
             2
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step2">
-              Click the process button to start
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Set export options
+            </h3>
+            <p class="text-gray-400">
+              Pick format-specific settings such as DPI, pages, or text mode
+              when available.
             </p>
           </div>
         </div>
@@ -306,9 +337,26 @@
             3
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step3">
-              Save your processed file instantly
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Export in-browser
+            </h3>
+            <p class="text-gray-400">
+              The converter reads the PDF locally and builds the output format.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div
+            class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold"
+          >
+            4
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Download export
+            </h3>
+            <p class="text-gray-400">
+              Save images, documents, or data files to your computer.
             </p>
           </div>
         </div>
@@ -329,35 +377,48 @@
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
-          <p class="text-gray-400 text-sm">Free online merge PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Glue several PDFs end to end into one document and keep existing
+            bookmarks when possible.
+          </p>
         </a>
         <a
           href="compress-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
-          <p class="text-gray-400 text-sm">Free online compress PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Shrink oversized PDFs so they fit email attachments and chat
+            uploads.
+          </p>
         </a>
         <a
           href="split-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
-          <p class="text-gray-400 text-sm">Free online split PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Pull out page ranges from a PDF and save them as a smaller file.
+          </p>
         </a>
         <a
           href="edit-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
-          <p class="text-gray-400 text-sm">Free online edit PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Mark up PDFs with highlights, notes, shapes, and redactions without
+            desktop software.
+          </p>
         </a>
         <a
           href="rotate-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
-          <p class="text-gray-400 text-sm">Free online rotate PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Rotate selected pages by 90-degree steps.
+          </p>
         </a>
       </div>
     </section>
@@ -373,105 +434,75 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            Which PDF/A version should I choose?
+            What is PDF/A used for?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            PDF/A-2b, the default, suits most archiving and accepts transparency
-            and JPEG 2000 images. Pick PDF/A-1b only when a recipient demands
-            it, since it's the strictest level and forbids transparency and
-            layers, and PDF/A-3b when the archive needs to carry embedded files,
-            such as the XML data used by e-invoicing formats.
+            Long-term archiving of documents such as contracts, court filings,
+            medical records, and government submissions. It requires everything
+            needed to display the document to be inside the file, so it looks
+            the same decades from now.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            What does the conversion actually change in my file?
+            What is the difference between PDF/A-1b, 2b, and 3b?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Ghostscript rewrites the PDF so it meets the standard: every font is
-            embedded as a subset, colors are converted to device-independent
-            color with an sRGB output intent, and features the chosen level
-            forbids are dropped rather than failing the whole run. Page content
-            stays intact and text remains selectable.
+            A-1b is the strictest and oldest, A-2b allows transparency and newer
+            compression, and A-3b additionally allows embedded files of any
+            type. The b stands for basic conformance, which concentrates on
+            visual reproduction.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Why is the PDF/A file bigger than the original?
+            Which features may be dropped when converting?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            PDF/A requires all fonts to be embedded, so any font the original
-            referenced but didn't include is now stored inside the file, and the
-            sRGB color profile is added too.
-            <a
-              href="/compress-pdf"
-              class="text-indigo-300 hover:text-indigo-400"
-              >Compress PDF</a
+            Things the chosen level forbids, such as encryption, audio and
+            video, JavaScript, and in strict levels transparency or layers.
+            Review the result if your document relies on interactive features.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            Does PDF/A stop people from editing the document?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            No. PDF/A is about preservation, not locking. If you need to prevent
+            changes, combine it with
+            <a href="/protect-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >Protect PDF</a
+            >, though note that PDF/A itself does not allow encryption.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            How can I check if my file is truly PDF/A?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            Open it in Adobe Acrobat's preflight tools or use a dedicated
+            validator such as veraPDF. Viewers sometimes show a PDF/A badge, but
+            a validator gives a full report.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            Should I OCR scanned documents before archiving?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            Often yes. A scan with a text layer is searchable, which helps
+            future retrieval. Run
+            <a href="/ocr-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >OCR PDF</a
             >
-            can reduce the size; re-validate afterward if strict compliance
-            matters.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            When should I turn on Pre-flatten?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Only if the normal conversion fails. Pre-flatten renders every page
-            to a 300 DPI image before Ghostscript runs, which gets around broken
-            fonts or unusual transparency but leaves you with no selectable
-            text, so try without it first. It also needs the PyMuPDF module,
-            which loads on first use.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Is the output guaranteed to pass a PDF/A validator?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Not guaranteed. Ghostscript produces conformant output for the vast
-            majority of files, but it isn't a validator, so if a court,
-            repository, or auditor requires proof, check the result with a
-            dedicated PDF/A validator such as veraPDF.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Can I convert multiple PDFs to PDF/A at once?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Yes. Add multiple files and they're converted one after another with
-            the same settings; a single file downloads directly and several
-            download together as pdfa-converted.zip.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Are my records uploaded to a server for PDF/A conversion?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            No. Ghostscript runs as a WebAssembly module inside your browser, so
-            the conversion happens on your machine and the files never leave it.
-            The module itself is fetched from a CDN the first time you use the
-            tool, which is why the first run takes a little longer.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Can I convert a password-protected PDF to PDF/A?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            The tool asks for the open password first, then converts the
-            decrypted file. PDF/A itself forbids encryption, so the output is
-            always unprotected; a password-protected PDF/A isn't possible.
+            first, then convert the result to PDF/A.
           </p>
         </details>
       </div>
@@ -489,7 +520,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PDF to PDF/A - BentoPDF",
+        "name": "PDF to PDF/A - Free PDF Converter",
         "applicationCategory": "PDF Tool",
         "operatingSystem": "Any - Web Browser",
         "offers": {
@@ -504,26 +535,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to pdf to pdfa online",
-        "description": "Learn how to pdf to pdfa using BentoPDF",
+        "name": "How to PDF to PDF/A on Free PDF Converter",
+        "description": "Steps to use PDF to PDF/A at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload File",
-            "text": "Click or drag and drop your file"
+            "name": "Upload PDF",
+            "text": "Load the PDF you need to export or transform."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Process",
-            "text": "Click the process button"
+            "name": "Set export options",
+            "text": "Pick format-specific settings such as DPI, pages, or text mode when available."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Download",
-            "text": "Download your processed file"
+            "name": "Export in-browser",
+            "text": "The converter reads the PDF locally and builds the output format."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Download export",
+            "text": "Save images, documents, or data files to your computer."
           }
         ]
       }
@@ -1005,7 +1042,7 @@
 
     <!-- Cloudflare Web Analytics -->
     <script
-      defer
+      defer=""
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token": "3e2f5f96ab32442ebb6e6f650615b58a"}'
     ></script>

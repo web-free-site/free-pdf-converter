@@ -7,14 +7,14 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="PDF to Markdown Online Free - PDF to Markdown Tool | BentoPDF"
+      content="PDF to Markdown Online Free - PDF to Markdown Tool | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Convert PDF text and tables to Markdown format. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Turn PDF paragraphs and tables into Markdown text."
     />
     <meta name="keywords" content="pdf to markdown, online pdf" />
-    <meta name="author" content="BentoPDF" />
+    <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -31,7 +31,7 @@
     />
     <meta
       property="og:title"
-      content="PDF to Markdown Online Free - PDF to Markdown Tool | BentoPDF"
+      content="PDF to Markdown Online Free - PDF to Markdown Tool | Free PDF Converter"
     />
     <meta
       property="og:description"
@@ -43,7 +43,7 @@
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="Free PDF Converter" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -60,14 +60,14 @@
       name="twitter:image"
       content="https://www.bentopdf.com/images/twitter-pdf-to-markdown.png"
     />
-    <meta name="twitter:site" content="@BentoPDF" />
+    <meta name="twitter:site" content="@Free PDF Converter" />
 
     <!-- Mobile Web App -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="PDF to Markdown" />
 
-    <title>PDF to Markdown - BentoPDF</title>
+    <title>PDF to Markdown - Free PDF Converter</title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -94,7 +94,7 @@
       href="/images/apple-touch-icon.png"
     />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <script src="https://ref.web-free.site/r.js" defer></script>
+    <script src="https://ref.web-free.site/r.js" defer=""></script>
   </head>
 
   <body class="antialiased bg-gray-900">
@@ -120,12 +120,13 @@
 
         <h1
           class="text-2xl font-bold text-white mb-2"
-          data-i18n="tools:pdfToMarkdown.name"
+          data-i18n="tools:pdfToMarkdown.seoH1"
         >
-          PDF to Markdown
+          PDF to Markdown Online Free - Turn PDF paragraphs and tables into
+          Markdown text
         </h1>
         <p class="text-gray-400 mb-6" data-i18n="tools:pdfToMarkdown.subtitle">
-          Convert PDF text and tables to Markdown format.
+          Turn PDF paragraphs and tables into Markdown text.
         </p>
 
         <div
@@ -155,7 +156,7 @@
             type="file"
             class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer"
             accept="application/pdf"
-            multiple
+            multiple=""
           />
         </div>
 
@@ -229,6 +230,32 @@
     </div>
 
     <!-- How It Works Section -->
+    <section
+      class="max-w-4xl mx-auto px-4 py-10 border-t border-gray-800"
+      data-wf-tool-guide=""
+    >
+      <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
+        When to use this tool
+      </h2>
+      <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
+        <p>
+          Turn PDF paragraphs and tables into Markdown text. Free PDF Converter
+          hosts this utility at web-free.site with processing in your browser,
+          which suits confidential paperwork.
+        </p>
+        <p>
+          Export quality depends on how the PDF was built; scanned pages become
+          images, while digital PDFs may yield selectable text.
+        </p>
+        <p>
+          <strong class="text-gray-200">Quick checklist:</strong> use an
+          up-to-date browser, confirm the input opens without errors, enter any
+          file password when asked, and download the result before closing the
+          tab. For modules that fail to load, visit the WASM settings page
+          linked from the footer.
+        </p>
+      </div>
+    </section>
     <section class="max-w-4xl mx-auto px-4 py-12">
       <h2
         class="text-2xl md:text-3xl font-bold text-white mb-8 text-center"
@@ -244,9 +271,9 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload File</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step1">
-              Click or drag and drop your file to begin
+            <h3 class="text-lg font-semibold text-white mb-1">Upload PDF</h3>
+            <p class="text-gray-400">
+              Load the PDF you need to export or transform.
             </p>
           </div>
         </div>
@@ -257,9 +284,12 @@
             2
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step2">
-              Click the process button to start
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Set export options
+            </h3>
+            <p class="text-gray-400">
+              Pick format-specific settings such as DPI, pages, or text mode
+              when available.
             </p>
           </div>
         </div>
@@ -270,9 +300,26 @@
             3
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step3">
-              Save your processed file instantly
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Export in-browser
+            </h3>
+            <p class="text-gray-400">
+              The converter reads the PDF locally and builds the output format.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div
+            class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold"
+          >
+            4
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Download export
+            </h3>
+            <p class="text-gray-400">
+              Save images, documents, or data files to your computer.
             </p>
           </div>
         </div>
@@ -293,35 +340,48 @@
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
-          <p class="text-gray-400 text-sm">Free online merge PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Glue several PDFs end to end into one document and keep existing
+            bookmarks when possible.
+          </p>
         </a>
         <a
           href="compress-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
-          <p class="text-gray-400 text-sm">Free online compress PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Shrink oversized PDFs so they fit email attachments and chat
+            uploads.
+          </p>
         </a>
         <a
           href="split-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
-          <p class="text-gray-400 text-sm">Free online split PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Pull out page ranges from a PDF and save them as a smaller file.
+          </p>
         </a>
         <a
           href="edit-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
-          <p class="text-gray-400 text-sm">Free online edit PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Mark up PDFs with highlights, notes, shapes, and redactions without
+            desktop software.
+          </p>
         </a>
         <a
           href="rotate-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
-          <p class="text-gray-400 text-sm">Free online rotate PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Rotate selected pages by 90-degree steps.
+          </p>
         </a>
       </div>
     </section>
@@ -337,103 +397,83 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            How well does PDF to Markdown preserve the document structure?
+            Will tables be converted to Markdown tables?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Headings, paragraphs, lists, and basic bold and italic formatting
-            are converted, and each page is separated by a horizontal rule (---)
-            in the output. Heading levels are inferred from font sizes, so a
-            document with inconsistent styling may come out with some headings
-            at the wrong level.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            What does the Include Images option do?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            When it's checked, pictures from the PDF are embedded directly in
-            the Markdown as base64 data, so the single .md file is
-            self-contained but can get large. Leave it off for text-heavy
-            documents to keep the output small and readable in a plain editor.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Why is the Markdown empty or almost empty?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            The converter reads the PDF's text layer, so a scanned document
-            that's only images has nothing to convert. Run it through
-            <a href="/ocr-pdf" class="text-indigo-300 hover:text-indigo-400"
-              >OCR PDF</a
+            Tables are converted when the engine recognizes the table structure.
+            Complex tables with merged cells may not translate cleanly, so
+            review them. For table-only extraction,
+            <a
+              href="/extract-tables"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Extract Tables</a
             >
-            first to add a text layer, then convert the result.
+            can export Markdown for each table.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            How does it handle multi-column layouts, footnotes, and sidebars?
+            Are links preserved?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Complex layouts are the weak spot: multi-column text can be
-            interleaved, and sidebars or footnotes may land in the wrong place.
-            Expect to review and tidy the output for magazine-style pages, while
-            single-column documents need little cleanup.
+            Check the output for important links. Text is extracted, but links
+            depend on how the PDF defines them, so verify any URLs you need.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I convert several PDFs to Markdown at once?
+            Is this a good way to prepare a PDF for an AI assistant or a notes
+            app?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Upload multiple PDFs and click Convert once. One file downloads as
-            filename.md; several come back as markdown-files.zip with one .md
-            per PDF, and duplicate names get a numbered suffix.
+            It can be, since Markdown keeps structure in plain text. For output
+            built specifically for language models, see
+            <a
+              href="/prepare-pdf-for-ai"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Prepare PDF for AI</a
+            >.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Is this the same as PDF to Text?
+            What do I do with images when I do not embed them?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            No.
-            <a href="/pdf-to-text" class="text-indigo-300 hover:text-indigo-400"
-              >PDF to Text</a
+            They are left out of the Markdown. If you need the pictures, extract
+            them with
+            <a
+              href="/extract-images"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Extract Images</a
             >
-            gives you raw text with no structure, which is better for feeding
-            into scripts. PDF to Markdown keeps headings, lists, and emphasis so
-            the result is ready to paste into Obsidian, a wiki, or a static site
-            generator.
+            and link to them from your notes.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I convert a password-protected PDF?
+            Why do some headings come out as plain text?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            If the file needs a password to open, you're prompted for it before
-            conversion starts and the text is extracted as usual. The password
-            isn't stored anywhere, and the Markdown output has no protection of
-            its own.
+            Heading levels are inferred from font size. If the PDF uses uniform
+            sizes or bold text for headings, the tool cannot tell them from body
+            text, so you may need to add # marks by hand.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Is my PDF uploaded to convert it to Markdown?
+            How can I clean up hyphenated line breaks?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            No. Conversion runs on a PyMuPDF engine loaded into your browser as
-            WebAssembly, and the .md file or ZIP is generated on your machine.
-            Research papers, contracts, and internal docs stay private.
+            Text extraction keeps the line structure of the PDF. Search the
+            Markdown for hyphens at the end of lines and fix them in your editor
+            if the layout breaks words across lines.
           </p>
         </details>
       </div>
@@ -451,7 +491,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PDF to Markdown - BentoPDF",
+        "name": "PDF to Markdown - Free PDF Converter",
         "applicationCategory": "PDF Tool",
         "operatingSystem": "Any - Web Browser",
         "offers": {
@@ -466,26 +506,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to pdf to markdown online",
-        "description": "Learn how to pdf to markdown using BentoPDF",
+        "name": "How to PDF to Markdown on Free PDF Converter",
+        "description": "Steps to use PDF to Markdown at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload File",
-            "text": "Click or drag and drop your file"
+            "name": "Upload PDF",
+            "text": "Load the PDF you need to export or transform."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Process",
-            "text": "Click the process button"
+            "name": "Set export options",
+            "text": "Pick format-specific settings such as DPI, pages, or text mode when available."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Download",
-            "text": "Download your processed file"
+            "name": "Export in-browser",
+            "text": "The converter reads the PDF locally and builds the output format."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Download export",
+            "text": "Save images, documents, or data files to your computer."
           }
         ]
       }
@@ -967,7 +1013,7 @@
 
     <!-- Cloudflare Web Analytics -->
     <script
-      defer
+      defer=""
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token": "3e2f5f96ab32442ebb6e6f650615b58a"}'
     ></script>

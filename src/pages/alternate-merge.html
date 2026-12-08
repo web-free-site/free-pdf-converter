@@ -7,14 +7,14 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="Alternate Merge Online Free - Alternate Merge Tool | BentoPDF"
+      content="Alternate Merge Online Free - Alternate Merge Tool | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Merge PDFs by alternating pages from each PDF. Preserves Bookmarks. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Interleave pages from multiple PDFs in a custom order."
     />
     <meta name="keywords" content="alternate merge, online pdf" />
-    <meta name="author" content="BentoPDF" />
+    <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -31,7 +31,7 @@
     />
     <meta
       property="og:title"
-      content="Alternate Merge Online Free - Alternate Merge Tool | BentoPDF"
+      content="Alternate Merge Online Free - Alternate Merge Tool | Free PDF Converter"
     />
     <meta
       property="og:description"
@@ -43,7 +43,7 @@
     />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="Free PDF Converter" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -60,14 +60,14 @@
       name="twitter:image"
       content="https://www.bentopdf.com/images/twitter-alternate-merge.png"
     />
-    <meta name="twitter:site" content="@BentoPDF" />
+    <meta name="twitter:site" content="@Free PDF Converter" />
 
     <!-- Mobile Web App -->
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Alternate Merge" />
 
-    <title>Alternate & Mix PDF Pages - BentoPDF</title>
+    <title>Alternate &amp; Mix PDF Pages - Free PDF Converter</title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -94,7 +94,7 @@
       href="/images/apple-touch-icon.png"
     />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
-    <script src="https://ref.web-free.site/r.js" defer></script>
+    <script src="https://ref.web-free.site/r.js" defer=""></script>
   </head>
 
   <body class="antialiased bg-gray-900">
@@ -120,12 +120,13 @@
 
         <h1
           class="text-2xl font-bold text-white mb-2"
-          data-i18n="tools:alternateMerge.name"
+          data-i18n="tools:alternateMerge.seoH1"
         >
-          Alternate & Mix Pages
+          Alternate &amp; Mix Pages Online Free - Interleave pages from multiple
+          PDFs in a custom order
         </h1>
         <p class="text-gray-400 mb-6" data-i18n="tools:alternateMerge.subtitle">
-          Merge PDFs by alternating pages from each PDF. Preserves Bookmarks.
+          Interleave pages from multiple PDFs in a custom order.
         </p>
 
         <div
@@ -155,7 +156,7 @@
             type="file"
             class="absolute top-0 left-0 w-full h-full opacity-0 cursor-pointer"
             accept="application/pdf"
-            multiple
+            multiple=""
           />
         </div>
 
@@ -215,7 +216,6 @@
           id="loader-text"
           class="text-white text-lg font-medium"
           data-i18n="loader.processing"
-          data-i18n="loader.processing"
         >
           Processing...
         </p>
@@ -234,7 +234,6 @@
           id="alert-title"
           class="text-xl font-bold text-white mb-2"
           data-i18n="alert.title"
-          data-i18n="alert.title"
         >
           Alert
         </h3>
@@ -249,6 +248,33 @@
     </div>
 
     <!-- How It Works Section -->
+    <section
+      class="max-w-4xl mx-auto px-4 py-10 border-t border-gray-800"
+      data-wf-tool-guide=""
+    >
+      <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
+        When to use this tool
+      </h2>
+      <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
+        <p>
+          Interleave pages from multiple PDFs in a custom order. Free PDF
+          Converter hosts this utility at web-free.site with processing in your
+          browser, which suits confidential paperwork.
+        </p>
+        <p>
+          Put the files in final order before merging - reordering afterward
+          means running another tool. If you only need one chapter from a long
+          PDF, use page ranges instead of importing the whole file.
+        </p>
+        <p>
+          <strong class="text-gray-200">Quick checklist:</strong> use an
+          up-to-date browser, confirm the input opens without errors, enter any
+          file password when asked, and download the result before closing the
+          tab. For modules that fail to load, visit the WASM settings page
+          linked from the footer.
+        </p>
+      </div>
+    </section>
     <section class="max-w-4xl mx-auto px-4 py-12">
       <h2
         class="text-2xl md:text-3xl font-bold text-white mb-8 text-center"
@@ -264,9 +290,12 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload File</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step1">
-              Click or drag and drop your file to begin
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Load documents
+            </h3>
+            <p class="text-gray-400">
+              Drop every PDF you want in the finished file, then add more if
+              needed.
             </p>
           </div>
         </div>
@@ -277,9 +306,12 @@
             2
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step2">
-              Click the process button to start
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Set order &amp; pages
+            </h3>
+            <p class="text-gray-400">
+              Reorder files, switch to Page Mode if needed, and type page ranges
+              such as 1-3, 5.
             </p>
           </div>
         </div>
@@ -290,9 +322,27 @@
             3
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
-            <p class="text-gray-400" data-i18n="howItWorks.step3">
-              Save your processed file instantly
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Choose merge options
+            </h3>
+            <p class="text-gray-400">
+              Toggle bookmark labels, duplicate-font cleanup, or other
+              checkboxes that match your output.
+            </p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div
+            class="flex-shrink-0 w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold"
+          >
+            4
+          </div>
+          <div class="flex-1">
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Download combined PDF
+            </h3>
+            <p class="text-gray-400">
+              Save one merged document with pages in the sequence you arranged.
             </p>
           </div>
         </div>
@@ -313,35 +363,48 @@
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
-          <p class="text-gray-400 text-sm">Free online merge PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Glue several PDFs end to end into one document and keep existing
+            bookmarks when possible.
+          </p>
         </a>
         <a
           href="compress-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
-          <p class="text-gray-400 text-sm">Free online compress PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Shrink oversized PDFs so they fit email attachments and chat
+            uploads.
+          </p>
         </a>
         <a
           href="split-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
-          <p class="text-gray-400 text-sm">Free online split PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Pull out page ranges from a PDF and save them as a smaller file.
+          </p>
         </a>
         <a
           href="edit-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
-          <p class="text-gray-400 text-sm">Free online edit PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Mark up PDFs with highlights, notes, shapes, and redactions without
+            desktop software.
+          </p>
         </a>
         <a
           href="rotate-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
           <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
-          <p class="text-gray-400 text-sm">Free online rotate PDF tool</p>
+          <p class="text-gray-400 text-sm">
+            Rotate selected pages by 90-degree steps.
+          </p>
         </a>
       </div>
     </section>
@@ -357,116 +420,110 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            What does alternate merge do that a normal merge doesn't?
+            How do I set the order in which files are interleaved?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            A normal merge appends whole files one after another. Alternate
-            merge takes page 1 from each file in turn, then page 2 from each,
-            and so on, so the pages of two or more PDFs are interleaved into a
-            single document. If you only need files back to back, use
-            <a href="/merge-pdf" class="text-indigo-300 hover:text-indigo-400"
-              >Merge PDF</a
-            >.
+            The order of the file list is the order of rotation. Drag the grip
+            handles to reposition files, so whichever file is on top contributes
+            page 1, followed by the next file's page 1, and so on.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            How do I fix a double-sided scan where the fronts and backs are in
-            separate PDFs?
+            What is the output file named?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Upload the fronts PDF first and the backs PDF second, then click Mix
-            Pages. The output alternates front 1, back 1, front 2, back 2 and so
-            on. If the backs were scanned last page first, flip that file with
+            The mixed PDF downloads as alternated-mixed.pdf. Rename it afterward
+            if you want it to carry a project or document name.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            Can I use this to merge a duplex scan done in two passes?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            Yes, that is one of the main uses. Scan all front sides into one PDF
+            and all back sides into another, then upload the fronts first and
+            backs second. If the stack was flipped and the backs come out in
+            reverse, use
             <a
               href="/reverse-pages"
               class="text-indigo-300 hover:text-indigo-400"
               >Reverse Pages</a
             >
-            before mixing.
+            on the backs file first.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            The fronts and backs are in the same PDF, not separate files. Which
-            tool do I need?
+            How do I mix pages from three files but keep one file's pages
+            together at the end?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            This tool interleaves separate files. If one PDF holds all the
-            fronts followed by all the backs,
+            This tool interleaves strictly in rotation. For custom groupings,
+            build the interleaved part first, then join the leftover section
+            with
+            <a href="/merge-pdf" class="text-indigo-300 hover:text-indigo-400"
+              >Merge PDF</a
+            >
+            to place whole files in the order you want.
+          </p>
+        </details>
+        <details class="faq-d">
+          <summary class="faq-d-q">
+            Does the tool accept files other than PDFs?
+            <i data-lucide="plus" class="faq-d-icon"></i>
+          </summary>
+          <p class="faq-d-a">
+            No. Only PDF files are accepted, and you need at least two valid
+            PDFs to run it. Convert other formats first, for example with
             <a
-              href="/duplex-collate"
+              href="/image-to-pdf"
               class="text-indigo-300 hover:text-indigo-400"
-              >Duplex Collate</a
+              >Image to PDF</a
             >
-            splits that single file at the midpoint and interleaves the two
-            halves, with an option to reverse the back block.
+            for scans saved as pictures.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            What happens if the PDFs have different page counts?
+            Will the page sizes from different files be preserved?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Interleaving continues until the shorter file runs out, and the
-            remaining pages from the longer file are appended in order at the
-            end. No pages are dropped.
+            Pages are copied across individually, so a landscape page from one
+            file can sit beside a portrait page from another. If you want
+            everything uniform afterward, use
+            <a
+              href="/fix-page-size"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Fix Page Size</a
+            >.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I interleave more than two PDFs?
+            Can I mix pages and also drop some of them?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Any number of files from two upward. With three files the output
-            goes A1, B1, C1, A2, B2, C2 and so on, following the order shown in
-            the file list, which you can change by dragging the grip handles.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Does the output keep bookmarks and page numbers from the original
-            files?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            Bookmarks from each source file are carried into the mixed PDF. Page
-            labels are reset to a plain 1 to N sequence by default; turn on the
-            option to keep original page labels if you want each file's own
-            labels, which can produce duplicates such as two pages both labeled
-            1.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Can I alternate pages from password-protected PDFs?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            If a file is encrypted you're asked for its password when it loads,
-            and the decrypted copy is used for mixing. The output isn't
-            encrypted, so use
-            <a href="/protect-pdf" class="text-indigo-300 hover:text-indigo-400"
-              >Protect PDF</a
+            This tool has no per-file page selection. Trim each source file
+            first with
+            <a
+              href="/extract-pages"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Extract Pages</a
             >
-            afterward if it needs a password again.
-          </p>
-        </details>
-        <details class="faq-d">
-          <summary class="faq-d-q">
-            Are the PDFs uploaded to a server while they're being interleaved?
-            <i data-lucide="plus" class="faq-d-icon"></i>
-          </summary>
-          <p class="faq-d-a">
-            No. The files are read in your browser and interleaved by a
-            WebAssembly build of cpdf running in a background worker on your
-            device, and the finished alternated-mixed.pdf is saved straight from
-            the browser.
+            or
+            <a
+              href="/delete-pages"
+              class="text-indigo-300 hover:text-indigo-400"
+              >Delete Pages</a
+            >, then interleave the trimmed copies.
           </p>
         </details>
       </div>
@@ -485,7 +542,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Alternate Merge - BentoPDF",
+        "name": "Alternate Merge - Free PDF Converter",
         "applicationCategory": "PDF Tool",
         "operatingSystem": "Any - Web Browser",
         "offers": {
@@ -500,26 +557,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to alternate merge online",
-        "description": "Learn how to alternate merge using BentoPDF",
+        "name": "How to Alternate & Mix Pages on Free PDF Converter",
+        "description": "Steps to use Alternate & Mix Pages at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload File",
-            "text": "Click or drag and drop your file"
+            "name": "Load documents",
+            "text": "Drop every PDF you want in the finished file, then add more if needed."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Process",
-            "text": "Click the process button"
+            "name": "Set order & pages",
+            "text": "Reorder files, switch to Page Mode if needed, and type page ranges such as 1-3, 5."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Download",
-            "text": "Download your processed file"
+            "name": "Choose merge options",
+            "text": "Toggle bookmark labels, duplicate-font cleanup, or other checkboxes that match your output."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 4,
+            "name": "Download combined PDF",
+            "text": "Save one merged document with pages in the sequence you arranged."
           }
         ]
       }
@@ -1001,7 +1064,7 @@
 
     <!-- Cloudflare Web Analytics -->
     <script
-      defer
+      defer=""
       src="https://static.cloudflareinsights.com/beacon.min.js"
       data-cf-beacon='{"token": "3e2f5f96ab32442ebb6e6f650615b58a"}'
     ></script>
