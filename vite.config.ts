@@ -668,15 +668,6 @@ function injectAdsterraPartialsPlugin(): Plugin {
           );
         }
         if (
-          out.includes('<!-- FAQ Section -->') &&
-          !out.includes('adsterra-mid')
-        ) {
-          out = out.replace(
-            '<!-- FAQ Section -->',
-            '{{> adsterra-mid }}\n    <!-- FAQ Section -->'
-          );
-        }
-        if (
           out.includes('{{> footer }}') &&
           !out.includes('adsterra-mobile-sticky')
         ) {

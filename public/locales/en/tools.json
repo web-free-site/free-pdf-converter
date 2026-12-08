@@ -43,7 +43,7 @@
       "merging": "Merging PDFs...",
       "loadingDocuments": "Loading PDF documents..."
     },
-    "seoH1": "Merge PDF Online Free - Glue several PDFs end to end into one document and keep existing book…"
+    "seoH1": "Merge PDF Online Free - Glue several PDFs end to end into one document"
   },
   "splitPdf": {
     "name": "Split PDF",
@@ -58,7 +58,7 @@
   "pdfEditor": {
     "name": "PDF Editor",
     "subtitle": "Mark up PDFs with highlights, notes, shapes, and redactions without desktop software.",
-    "seoH1": "PDF Editor Online Free - Mark up PDFs with highlights, notes, shapes, and redactions without d…"
+    "seoH1": "PDF Editor Online Free - Mark up PDFs with highlights, notes, shapes, and redactions"
   },
   "editPdfText": {
     "name": "Edit PDF Text",
@@ -177,7 +177,7 @@
     "tipDocumentProperties": "Document properties",
     "tipHideBar": "Hide bar",
     "tipShowBar": "Show bar",
-    "seoH1": "Edit PDF Text Online Free - Rewrite body text directly on the page with updated fonts and layout…"
+    "seoH1": "Edit PDF Text Online Free - Rewrite body text directly on the page with updated fonts and layout"
   },
   "jpgToPdf": {
     "name": "JPG to PDF",
@@ -307,7 +307,7 @@
   "batesNumbering": {
     "name": "Bates Numbering",
     "subtitle": "Stamp unique Bates identifiers across a document set for legal production.",
-    "seoH1": "Bates Numbering Online Free - Stamp unique Bates identifiers across a document set for legal produc…"
+    "seoH1": "Bates Numbering Online Free - Stamp unique Bates identifiers across a document set for legal production"
   },
   "addWatermark": {
     "name": "Add Watermark",
@@ -860,7 +860,7 @@
   "removeRestrictions": {
     "name": "Remove Restrictions",
     "subtitle": "Clear printing or editing locks on signed or protected PDFs when permitted.",
-    "seoH1": "Remove Restrictions Online Free - Clear printing or editing locks on signed or protected PDFs when perm…"
+    "seoH1": "Remove Restrictions Online Free - Clear printing or editing locks on signed or protected PDFs when permitted"
   },
   "repairPdf": {
     "name": "Repair PDF",
