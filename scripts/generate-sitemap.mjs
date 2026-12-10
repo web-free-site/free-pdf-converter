@@ -182,7 +182,7 @@ function generateSitemap() {
   }
 
   for (const guide of howToGuides) {
-    const url = `${SITE_URL}/${guide}`;
+    const url = `${SITE_URL}/${guide}/`;
     const sourcePath = path.join(projectRoot, 'public', guide, 'index.html');
     let lastmod;
     try {
@@ -210,7 +210,12 @@ function generateSitemap() {
       .map((file) => file.replace('.html', ''));
     for (const name of blogFiles) {
       const url =
-        name === 'index' ? `${SITE_URL}/blog` : `${SITE_URL}/blog/${name}`;
+        name === 'index'
+          ? `${SITE_URL}/blog/`
+          : name === 'author-alam'
+            ? null
+            : `${SITE_URL}/blog/${name}`;
+      if (!url) continue;
       const sourcePath = path.join(projectRoot, 'blog', `${name}.html`);
       let lastmod;
       try {

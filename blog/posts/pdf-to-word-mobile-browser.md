@@ -1,6 +1,6 @@
 ---
 {
-  "title": "How to Convert a PDF to Word on iPhone or Android in the Browser | BentoPDF",
+  "title": "PDF to Word on iPhone or Android in the Browser | Free PDF Converter Blog",
   "h1": "How to convert a PDF to Word on iPhone or Android in the browser",
   "ogTitle": "PDF to Word on iPhone or Android (Browser, Free)",
   "breadcrumb": "PDF to Word on mobile",

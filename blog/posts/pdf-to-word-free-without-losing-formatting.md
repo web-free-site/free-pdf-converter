@@ -1,6 +1,6 @@
 ---
 {
-  "title": "How to Convert PDF to Word for Free Without Losing Formatting | BentoPDF",
+  "title": "How to Convert PDF to Word Without Losing Formatting | Free PDF Converter Blog",
   "h1": "How to convert PDF to Word for free without losing formatting",
   "ogTitle": "Convert PDF to Word Free Without Losing Formatting",
   "breadcrumb": "PDF to Word without losing formatting",

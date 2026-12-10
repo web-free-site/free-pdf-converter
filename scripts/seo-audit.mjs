@@ -103,6 +103,13 @@ function hasTrailingSlash(href) {
   return pathname !== '/' && pathname.endsWith('/');
 }
 
+/** Paths where production serves 200 with a trailing slash (see worker static-site). */
+function urlPrefersTrailingSlash(pathname) {
+  if (pathname === '/blog' || pathname === '/blog/') return true;
+  if (/^\/how-to-[^/]+\/$/.test(pathname)) return true;
+  return false;
+}
+
 function hostFromHref(href) {
   try {
     return new URL(href).hostname;
@@ -178,10 +185,11 @@ function expectedCanonicalForFile(rel) {
   const baseName = fileName.replace(/\.html$/, '');
   const slug = baseName === 'index' ? '' : baseName;
   if (isBlogPage(rel)) {
-    return `${SITE_URL}/blog${slug ? `/${slug}` : ''}`;
+    if (!slug) return `${SITE_URL}/blog/`;
+    return `${SITE_URL}/blog/${slug}`;
   }
   if (parts.length === 1 && baseName === 'index') {
-    return `${SITE_URL}/${parts[0]}`;
+    return `${SITE_URL}/${parts[0]}/`;
   }
   const segments = [SITE_URL];
   const canonicalBase = canonicalBasePath();
@@ -263,7 +271,11 @@ function auditHtml(file, knownSlugs) {
       const isHomeCanonical =
         file.rel === 'index.html' &&
         (url.pathname === '/' || url.pathname === '');
-      if (hasTrailingSlash(actual) && !isHomeCanonical) {
+      if (
+        hasTrailingSlash(actual) &&
+        !isHomeCanonical &&
+        !urlPrefersTrailingSlash(url.pathname)
+      ) {
         fail(
           'canonical',
           `${file.rel}: canonical "${actual}" ends with "/" (the server redirects it to the slashless form)`
@@ -358,7 +370,11 @@ function auditHtml(file, knownSlugs) {
           `${file.rel}: hreflang href host "${url.hostname}" != expected "${HOST}"`
         );
       }
-      if (hasTrailingSlash(m[1])) {
+      if (
+        hasTrailingSlash(m[1]) &&
+        !urlPrefersTrailingSlash(url.pathname) &&
+        url.pathname !== '/'
+      ) {
         fail(
           'hreflang',
           `${file.rel}: hreflang "${m[1]}" ends with "/" (the server redirects it to the slashless form)`
@@ -461,7 +477,7 @@ function auditSitemap() {
 
     try {
       const url = new URL(loc);
-      if (hasTrailingSlash(loc)) {
+      if (hasTrailingSlash(loc) && !urlPrefersTrailingSlash(url.pathname)) {
         fail(
           'sitemap',
           `sitemap URL ends with "/" (the server redirects it to the slashless form): ${loc}`

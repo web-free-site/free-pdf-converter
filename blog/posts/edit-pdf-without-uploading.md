@@ -1,134 +1,122 @@
 ---
 {
-  "title": "How to Edit a PDF Without Uploading It Anywhere | BentoPDF Blog",
-  "h1": "How to edit a PDF without uploading it anywhere",
-  "ogTitle": "How to Edit a PDF Without Uploading It Anywhere",
-  "breadcrumb": "Edit a PDF without uploading",
-  "description": "Edit PDF text, fill forms, redact, and sign in your browser while the file stays on your device. Step by step, with the right tool for each job.",
-  "card": "Rewrite text, fill forms, redact properly, and sign, locally on your device.",
+  "title": "How to Edit a PDF Without Uploading It | Free PDF Converter Blog",
+  "h1": "How to edit a PDF without uploading it to a server",
+  "ogTitle": "Edit a PDF Without Uploading It",
+  "breadcrumb": "Edit without uploading",
+  "description": "Change text, fill forms, redact, and sign PDFs in your browser while the file stays on your device. Concrete steps using Free PDF Converter tools.",
+  "card": "Pick the right local tool for text edits, annotations, forms, redaction, and signatures.",
   "date": "2026-09-03",
+  "updated": "2026-12-10",
   "cta": {
-    "heading": "Edit your PDF now",
-    "text": "Free, no signup. Your file stays on your device.",
+    "heading": "Open the editor",
+    "text": "Free, no signup. Your file stays in this browser tab.",
     "href": "/edit-pdf",
-    "label": "Open the PDF editor"
-  }
+    "label": "Edit PDF"
+  },
+  "faqs": [
+    {
+      "q": "Does Free PDF Converter upload my PDF when I edit it?",
+      "a": "The editing tools run in your browser. The PDF is read from your device and the changed file is downloaded from your device. You can confirm in your browser network panel that the document bytes are not sent to our servers for normal editing tasks."
+    },
+    {
+      "q": "Which tool should I use first?",
+      "a": "Use [Edit PDF](/edit-pdf) for highlights, shapes, stamps, and general markup. Use [Edit PDF Text](/edit-pdf-text) when you need to change existing words. Use [Form Filler](/form-filler) for interactive fields, and [Sign PDF](/sign-pdf) when you only need a visible signature."
+    },
+    {
+      "q": "Can I edit a password-locked PDF?",
+      "a": "Only if you know the password and are allowed to change the file. Use [Unlock PDF](/unlock-pdf) with the correct password, edit locally, then protect again if needed."
+    },
+    {
+      "q": "Will editing break an existing digital signature?",
+      "a": "Yes. Any change to a cryptographically signed PDF invalidates the signature. Edit first, then apply a new [digital signature](/digital-sign-pdf) if verification matters."
+    },
+    {
+      "q": "What about scanned pages?",
+      "a": "Scans are images until you run [OCR](/ocr-pdf). After OCR you can edit text, or place text boxes on top of the scan in the editor."
+    }
+  ]
 }
 ---
-You can edit a PDF in your browser without uploading the file to a server.
+"Edit this PDF" rarely means one thing. Sometimes you need to fix a typo in body text. Sometimes you need checkboxes on a tax form. Sometimes you need a black redaction bar that actually removes data, not just covers it. Free PDF Converter splits those jobs across several browser tools so each task stays on your device without sending the file to a remote editor.
 
-Open [BentoPDF's PDF editor](/edit-pdf), pick your file, make your changes, and download the result. The PDF stays on your device. There's no account and no watermark.
+This guide maps common editing goals to the right page on this site, with steps you can follow immediately.
 
-But “edit a PDF” can mean a few different things. You might want to change existing text, fill out a form, add a signature, redact something, or just highlight a paragraph. The right tool depends on what you're trying to do.
+## Start with the main PDF editor
 
-## Why edit a PDF without uploading it?
+For most people, [Edit PDF](/edit-pdf) is the front door.
 
-Think about the PDFs you normally edit.
+1. Open **Edit PDF** from the home page or tool list.
+2. Add your file from your computer or phone storage.
+3. Use the toolbar to highlight passages, add comments, draw shapes, place stamps, or insert text boxes.
+4. When the layout looks right, download the updated PDF.
 
-Contracts. Bank statements. Tax documents. Forms with your address or ID number.
+Processing happens inside the tab. You do not create an account, and the site does not need to hold a copy of your document on a server while you work. If you are curious, open developer tools, select the **Network** tab, filter by **Doc** or **XHR**, and edit a small sample file. You should see the site load scripts and fonts, not upload the PDF itself.
 
-Those aren't necessarily files you want to upload to a random “free PDF editor.”
+## Change existing text (not just add new text)
 
-With an on-device PDF editor, the file stays on your computer while you're working on it.
+When the goal is to rewrite sentences that are already in the document, switch to [Edit PDF Text](/edit-pdf-text).
 
-You can even check this yourself. Open your browser's developer tools, go to the Network tab, and watch what happens while you edit. The PDF itself doesn't need to be sent to a server.
+1. Open **Edit PDF Text**.
+2. Drop in the PDF.
+3. Click the line you want to change.
+4. Type replacements and adjust spacing if the tool offers it.
+5. Download and open the result in your usual viewer.
 
-## How to edit the actual text in a PDF
+PDF text is positioned character by character, not stored like a Word paragraph. That means a one-word fix is often easy, while a long rewrite can shift lines on the page. Custom corporate fonts and complex magazines are the usual trouble spots. Always scroll through the downloaded file before you send it onward.
 
-If you want to change words that are already in the PDF, use [Edit PDF Text](/edit-pdf-text).
+## Annotate when you do not need to change the original words
 
-1. Open the tool.
-2. Drop in your PDF.
-3. Click on the text you want to change.
-4. Type your changes.
-5. Download the edited PDF.
+Lawyers, teachers, and reviewers often only need markup. Highlights, sticky-note comments, arrows, and callout boxes leave the underlying text intact, which is safer when you must show what you questioned without altering the source contract.
 
-BentoPDF loads the PDF in your browser and does the editing on your device.
+The same [Edit PDF](/edit-pdf) surface handles annotations. Keep comments short and place them in margins when possible so they do not hide important figures or signatures.
 
-This is one of the harder things to do with PDFs because PDF text doesn't work quite like text in a Word document. The PDF is mostly concerned with putting things at particular positions on a page, so changing a sentence can mean figuring out how the surrounding text should move.
+## Fill interactive forms locally
 
-It works well for ordinary documents, but PDFs with unusual embedded fonts or very complicated layouts can be trickier. I'd always open the downloaded PDF and check it.
+Government and HR PDFs frequently include AcroForm fields. Open them in [Form Filler](/form-filler), tab between fields, and type answers on your machine.
 
-## How to annotate a PDF
+Some older packages use **XFA** forms. Many browsers show those pages as blank. Firefox and this site's form filler can render XFA, which is why a "blank" IRS or benefits form may work here even when Chrome only shows an empty page.
 
-If you don't need to change the existing text, annotating a PDF is much simpler.
+If the form is a flat scan with no fields, draw text boxes in the editor on top of each blank line, or run [Create PDF Form](/form-creator) first to add real fields, then fill them.
 
-The [PDF editor](/edit-pdf) lets you add highlights, comments, shapes, stamps, text boxes, and images.
+## Redact sensitive lines for real
 
-Open the PDF, add your annotations, and download the result.
+Drawing a black rectangle is not redaction if the text still exists underneath. Proper redaction deletes the content so it cannot be copied or searched.
 
-Again, the editing happens in your browser rather than on a remote server.
+Use the redaction tools inside [Edit PDF](/edit-pdf) for targeted removals. When you also need to strip metadata, hidden attachments, or JavaScript, follow with [Sanitize PDF](/sanitize-pdf). Doing both steps locally matters: uploading an unredacted original to any online service gives that service the secrets you were trying to hide.
 
-## How to fill out a PDF form
+## Add a visible signature
 
-There are two common kinds of PDF forms.
+[Sign PDF](/sign-pdf) supports drawn, typed, and image signatures. Place the signature block, resize it, and download. Flatten the result if you want the signature baked into the page rather than left as a movable annotation.
 
-If the PDF has actual form fields, open it in [PDF Form Filler](/form-filler) and type into the fields. It handles standard AcroForm fields, and also XFA forms, which are the legacy XML-based format. XFA is worth calling out because Chrome and most other viewers show those files as blank pages, which is why some government forms tell you to open them in Adobe Reader. Firefox and BentoPDF's form filler render them properly.
+Remember that a picture of a signature is not the same as a PKCS digital signature. When a recipient must verify identity and integrity, use [Digital Sign PDF](/digital-sign-pdf) with your certificate. The private key and certificate password stay in the browser during signing.
 
-If it's a scanned or flattened form, there aren't any fields to click. In that case, you can put text boxes over the blank spaces in the [PDF editor](/edit-pdf) and type into them. If you'd rather have real fields, [Create PDF Form](/form-creator) can add them to the document first.
+## Work offline after the tool loads
 
-This is especially useful for government and HR forms, which often contain personal information I'd rather not upload somewhere just to fill in a few boxes.
+Each tool downloads WebAssembly and JavaScript once. After the page finishes loading, you can often turn off Wi-Fi and still edit a local file. That is a quick sanity check that the heavy work is not delegating your PDF to a remote API.
 
-If the PDF is a scan and you actually need to edit the scanned text itself, you'll need OCR first. [BentoPDF's OCR tool](/ocr-pdf) can recognize the text in the document while keeping the processing on your device.
+You can also self-host the upstream project if your organization requires it; the site footer links to the AGPL source.
 
-## How to redact a PDF properly
+## Practical limits to expect
 
-This one is important because putting a black box over text isn't necessarily redaction.
+There is no hard upload cap because there is no upload step, but your device memory still matters. A five-page letter is trivial. A thousand-page scanned archive may choke a phone long before it troubles a desktop. For huge jobs, split with [Split PDF](/split-pdf), edit in chunks, and merge again with [Merge PDF](/merge-pdf).
 
-If you draw a rectangle over a name, the original name may still exist underneath it. It might still be selectable, searchable, or extractable.
+Digitally signed files should be edited only when policy allows. Plan on **edit first, sign last**.
 
-Proper redaction removes the underlying content.
+## Quick picking guide
 
-The [PDF editor](/edit-pdf) has redaction tools that permanently remove the underlying content rather than drawing over it. For documents where you also want to strip metadata or other hidden content, [Sanitize PDF](/sanitize-pdf) can help with that.
+| Your goal | Tool on this site |
+| --- | --- |
+| Highlights, comments, shapes | [Edit PDF](/edit-pdf) |
+| Fix typos in body text | [Edit PDF Text](/edit-pdf-text) |
+| Government or HR form fields | [Form Filler](/form-filler) |
+| Remove names or account numbers | Redaction in [Edit PDF](/edit-pdf), then optional [Sanitize PDF](/sanitize-pdf) |
+| Handwritten-style signature image | [Sign PDF](/sign-pdf) |
+| Verifiable certificate signature | [Digital Sign PDF](/digital-sign-pdf) |
+| Scanned pages you need as text | [OCR PDF](/ocr-pdf) then text tools |
 
-There's also a privacy reason to do redaction locally: if you upload the original, unredacted PDF to a redaction service, that service has already received the information you're trying to hide.
+## Before you share the file
 
-## How to sign a PDF without uploading it
+Zoom to 100% on every page that contains numbers, dates, or signatures. Print to PDF or "Save as PDF" only if you understand that another conversion can flatten layers you still need. When the document is final, apply passwords with [Protect PDF](/protect-pdf) if policy requires it.
 
-[Sign PDF](/sign-pdf) lets you add a drawn, typed, or image signature to a PDF. Place it on the page, resize it, and optionally flatten it so it becomes part of the page instead of an annotation someone can drag away later.
-
-The signature is added on your device, so you don't need to upload the document to a signing service just to place a signature on it.
-
-One thing to keep in mind: adding a signature image to a PDF is not the same thing as applying a cryptographic digital signature. If the recipient needs a signature that can actually be verified, use [Digital Signature](/digital-sign-pdf) instead. It signs the document with an X.509 certificate (PKCS#12 .pfx and .p12, or PEM), which proves who signed it and shows whether anything changed afterwards. You can also add a visible signature block on top of that. The certificate password and private key stay in your browser, same as the PDF.
-
-## Can you edit a PDF offline?
-
-Yes.
-
-There's an easy way to test it: load the editor, turn off Wi-Fi, and edit a PDF.
-
-The PDF processing code runs in your browser using WebAssembly. Once the application has loaded, the actual PDF processing doesn't need a server.
-
-This is also something you can inspect yourself in your browser's developer tools. The website is how you get the software; it doesn't have to be where your PDF gets processed.
-
-If you want to run the whole thing yourself, BentoPDF is [open source and self-hostable](https://github.com/alam00000/bentopdf). You can run your own instance instead of relying on ours.
-
-## What about scanned PDFs?
-
-A scanned PDF is basically a collection of images.
-
-If you want to change the words in it, an ordinary PDF text editor can't simply edit them because there isn't any text there yet.
-
-You'll need OCR (optical character recognition) to turn the pixels into text.
-
-You can either OCR the PDF first and then edit the resulting text, or, if you're just filling out a scanned form, put text boxes on top of the existing page.
-
-## Is there a file size limit?
-
-There isn't an imposed file-size limit.
-
-The practical limit is your device's available memory. Normal PDFs are usually fine, but a thousand-page scanned archive is a very different workload from a five-page contract.
-
-For very large PDFs, a desktop application may be a better choice.
-
-## Will editing a digitally signed PDF break the signature?
-
-Yes.
-
-Changing a digitally signed PDF will invalidate its existing signature. This isn't specific to BentoPDF; it's a consequence of changing a document that has already been signed.
-
-So the usual order is:
-
-**Edit first. Sign last.**
-
-If you need to make changes to a signed document, make sure you understand the signature requirements before doing so.
+Editing in the browser is not magic: it is a set of focused tools that keep your bytes on your hardware. Choose the narrowest tool for the job, verify the download, then send the finished PDF through whatever channel you already trust.

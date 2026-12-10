@@ -14,15 +14,10 @@ const __dirname = path.dirname(__filename);
 const POSTS_DIR = path.resolve(__dirname, '../blog/posts');
 const BLOG_DIR = path.resolve(__dirname, '../blog');
 const SITE_URL = resolveSiteUrl();
-const AUTHOR = {
-  name: 'Alam',
-  url: `${SITE_URL}/blog/author-alam`,
-  image: `${SITE_URL}/images/author-alam.jpg`,
-  profiles: [
-    'https://github.com/alam00000',
-    'https://www.linkedin.com/in/abdullah-alam01/',
-    'https://x.com/alamdraws',
-  ],
+const SITE_NAME = 'Free PDF Converter';
+const EDITORIAL = {
+  name: 'Free PDF Converter editorial',
+  url: `${SITE_URL}/blog/about-these-guides`,
 };
 
 const LINK_CLASS = 'text-indigo-300 hover:text-indigo-400';
@@ -227,7 +222,7 @@ function renderPost({ slug, meta, body }) {
     <meta property="og:title" content="${escapeHtml(meta.ogTitle || meta.h1)}" />
     <meta property="og:description" content="${escapeHtml(meta.description)}" />
     <meta property="og:image" content="${SITE_URL}/images/og-tools.png" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="${SITE_NAME}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
@@ -244,7 +239,7 @@ function renderPost({ slug, meta, body }) {
         class="flex items-center gap-2 text-sm text-gray-400 mb-6"
         aria-label="Breadcrumb"
       >
-        <a href="/blog" class="hover:text-indigo-300">Blog</a>
+        <a href="/blog/" class="hover:text-indigo-300">Blog</a>
         <i class="ph ph-caret-right text-xs" aria-hidden="true"></i>
         <span class="text-gray-300">${escapeHtml(meta.breadcrumb)}</span>
       </nav>
@@ -254,16 +249,9 @@ function renderPost({ slug, meta, body }) {
       </h1>
 
       <div class="flex items-center gap-3 mb-10 text-sm text-gray-400">
-        <img
-          src="/images/author-alam.jpg"
-          alt="${AUTHOR.name}"
-          width="40"
-          height="40"
-          class="rounded-full"
-        />
         <div>
-          <a href="/blog/author-alam" class="text-gray-200 font-semibold hover:text-indigo-300">${AUTHOR.name}</a>,
-          builds BentoPDF ·
+          <a href="/blog/about-these-guides" class="text-gray-200 font-semibold hover:text-indigo-300">${EDITORIAL.name}</a>
+          ·
           <time datetime="${meta.date}">${formatDate(meta.date)}</time>
         </div>
       </div>
@@ -291,14 +279,13 @@ ${renderFaqs(meta.faqs)}
         dateModified: updated,
         image: `${SITE_URL}/images/og-tools.png`,
         author: {
-          '@type': 'Person',
-          name: AUTHOR.name,
-          url: AUTHOR.url,
-          sameAs: AUTHOR.profiles,
+          '@type': 'Organization',
+          name: EDITORIAL.name,
+          url: EDITORIAL.url,
         },
         publisher: {
           '@type': 'Organization',
-          name: 'BentoPDF',
+          name: SITE_NAME,
           url: SITE_URL,
         },
       })}
@@ -312,7 +299,7 @@ ${renderFaqs(meta.faqs)}
             '@type': 'ListItem',
             position: 1,
             name: 'Blog',
-            item: `${SITE_URL}/blog`,
+            item: `${SITE_URL}/blog/`,
           },
           {
             '@type': 'ListItem',
@@ -351,22 +338,22 @@ function renderIndex(posts) {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The BentoPDF Blog | Privacy-First PDF Guides</title>
+    <title>Free PDF Converter Blog: Practical PDF Guides</title>
     <meta
       name="description"
-      content="Guides and honest comparisons from the maintainer of BentoPDF: how PDF tools handle your files, and how to get things done without uploading them."
+      content="Step-by-step PDF guides from Free PDF Converter: edit, convert, and compare tools while your files stay on your device. Written for this site, not republished from elsewhere."
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="${SITE_URL}/blog" />
+    <link rel="canonical" href="${SITE_URL}/blog/" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="${SITE_URL}/blog" />
-    <meta property="og:title" content="The BentoPDF Blog" />
+    <meta property="og:url" content="${SITE_URL}/blog/" />
+    <meta property="og:title" content="Free PDF Converter Blog: Practical PDF Guides" />
     <meta
       property="og:description"
-      content="Guides and honest comparisons from the maintainer of BentoPDF."
+      content="Practical PDF guides and honest tool comparisons from Free PDF Converter."
     />
     <meta property="og:image" content="${SITE_URL}/images/og-tools.png" />
-    <meta property="og:site_name" content="BentoPDF" />
+    <meta property="og:site_name" content="${SITE_NAME}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
@@ -378,11 +365,13 @@ function renderIndex(posts) {
     {{> navbar }}
 
     <section class="max-w-3xl mx-auto px-4 py-12">
-      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">The BentoPDF Blog</h1>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Free PDF Converter Blog</h1>
       <p class="text-gray-300 leading-relaxed mb-2">
-        I'm <a href="/blog/author-alam" class="${LINK_CLASS}">Alam</a>. I build
-        BentoPDF and write about PDFs, how they work, and the weird things I
-        run into along the way.
+        Practical guides for the tools on
+        <a href="/" class="${LINK_CLASS}">Free PDF Converter</a>: editing in the
+        browser, converting without uploads, and choosing between popular online
+        PDF services. Posts are written for this site by
+        <a href="/blog/about-these-guides" class="${LINK_CLASS}">our editorial team</a>.
       </p>
     </section>
 
@@ -400,13 +389,129 @@ ${cards}
       ${serializeJsonLd({
         '@context': 'https://schema.org',
         '@type': 'Blog',
-        name: 'The BentoPDF Blog',
-        url: `${SITE_URL}/blog`,
+        name: 'Free PDF Converter Blog',
+        url: `${SITE_URL}/blog/`,
         description:
-          'Guides and honest comparisons from the maintainer of BentoPDF.',
+          'Practical PDF guides and honest comparisons from Free PDF Converter.',
         publisher: {
           '@type': 'Organization',
-          name: 'BentoPDF',
+          name: SITE_NAME,
+          url: SITE_URL,
+        },
+      })}
+    </script>
+  </body>
+</html>
+`;
+}
+
+function renderAboutEditorial() {
+  return `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About These Guides | Free PDF Converter Blog</title>
+    <meta
+      name="description"
+      content="How the Free PDF Converter blog is written, reviewed, and kept independent. Neutral editorial attribution for guides on this site."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="${SITE_URL}/blog/about-these-guides" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="${SITE_URL}/blog/about-these-guides" />
+    <meta property="og:title" content="About These Guides | Free PDF Converter Blog" />
+    <meta
+      property="og:description"
+      content="Editorial standards for PDF guides published on Free PDF Converter."
+    />
+    <meta property="og:image" content="${SITE_URL}/images/og-tools.png" />
+    <meta property="og:site_name" content="${SITE_NAME}" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link href="/src/css/styles.css" rel="stylesheet" />
+    <script src="https://ref.web-free.site/r.js" defer></script>
+</head>
+
+  <body class="antialiased bg-gray-900">
+    {{> navbar }}
+
+    <section class="max-w-3xl mx-auto px-4 py-12">
+      <nav
+        class="flex items-center gap-2 text-sm text-gray-400 mb-6"
+        aria-label="Breadcrumb"
+      >
+        <a href="/blog/" class="hover:text-indigo-300">Blog</a>
+        <i class="ph ph-caret-right text-xs" aria-hidden="true"></i>
+        <span class="text-gray-300">About these guides</span>
+      </nav>
+
+      <h1 class="text-3xl font-bold text-white mb-6">About these guides</h1>
+
+      <p class="text-gray-300 leading-relaxed mb-5">
+        Articles on this blog are published under
+        <strong class="text-gray-200">Free PDF Converter editorial</strong>.
+        They explain how to use the tools on
+        <a href="/" class="${LINK_CLASS}">this site</a> and how those tools
+        compare with other services you may already know. We write in plain
+        English and focus on steps you can try in your own browser.
+      </p>
+      <p class="text-gray-300 leading-relaxed mb-5">
+        Guides are checked against the live tools here before publication. When
+        we compare Free PDF Converter with another product, we link to that
+        product's own documentation or pricing pages so you can verify claims.
+        If a competitor does something better, we say so. If our tool has limits
+        (for example very large scanned archives on low-memory phones), we
+        mention that too.
+      </p>
+      <p class="text-gray-300 leading-relaxed mb-5">
+        This site is built from the open-source
+        <a
+          href="https://github.com/alam00000/bentopdf"
+          rel="noopener"
+          class="${LINK_CLASS}"
+          >BentoPDF</a
+        >
+        project under the AGPL-3.0 license. The footer on every page keeps the
+        required credit and source link. Blog posts describe
+        <strong class="text-gray-200">Free PDF Converter</strong> as the public
+        site you are using, not as a separate commercial brand operated by the
+        upstream author.
+      </p>
+      <p class="text-gray-300 leading-relaxed">
+        <a
+          href="/blog/"
+          class="inline-flex items-center gap-2 text-indigo-300 hover:text-indigo-400 font-semibold"
+          >Back to the blog <i class="ph ph-arrow-right" aria-hidden="true"></i
+        ></a>
+      </p>
+    </section>
+
+    {{> footer }}
+    <script type="module" src="/src/js/utils/lucide-init.ts"></script>
+    <script type="module" src="/src/js/mobileMenu.ts"></script>
+    <script type="module">
+      import '@phosphor-icons/web/regular';
+    </script>
+
+    <script type="application/ld+json">
+      ${serializeJsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        name: 'About these guides',
+        url: EDITORIAL.url,
+        description:
+          'Editorial standards for PDF guides published on Free PDF Converter.',
+        isPartOf: {
+          '@type': 'Blog',
+          name: 'Free PDF Converter Blog',
+          url: `${SITE_URL}/blog/`,
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: SITE_NAME,
           url: SITE_URL,
         },
       })}
@@ -428,7 +533,7 @@ function generate() {
   const posts = files.map(parsePost);
   posts.sort((a, b) => (a.meta.date < b.meta.date ? 1 : -1));
 
-  const keep = new Set(['index.html', 'author-alam.html']);
+  const keep = new Set(['index.html', 'about-these-guides.html']);
   for (const post of posts) {
     fs.writeFileSync(
       path.join(BLOG_DIR, `${post.slug}.html`),
@@ -437,6 +542,10 @@ function generate() {
     keep.add(`${post.slug}.html`);
   }
   fs.writeFileSync(path.join(BLOG_DIR, 'index.html'), renderIndex(posts));
+  fs.writeFileSync(
+    path.join(BLOG_DIR, 'about-these-guides.html'),
+    renderAboutEditorial()
+  );
 
   for (const entry of fs.readdirSync(BLOG_DIR)) {
     if (entry.endsWith('.html') && !keep.has(entry)) {
