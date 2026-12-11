@@ -14,7 +14,7 @@ const __dirname = path.dirname(__filename);
 const DIST_DIR = path.resolve(__dirname, '../dist');
 const LOCALES_DIR = path.resolve(__dirname, '../public/locales');
 const SITE_URL = resolveSiteUrl();
-const EXCLUDED_PAGES = new Set(['404', 'wasm-settings']);
+const EXCLUDED_PAGES = new Set(['404', 'wasm-settings', 'advertise']);
 
 const SITEMAP_LANGS = (process.env.SITEMAP_LANGUAGES || 'en,fr')
   .split(',')
