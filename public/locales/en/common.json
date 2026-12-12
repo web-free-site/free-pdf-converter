@@ -215,7 +215,7 @@
   },
   "support": {
     "title": "Like My Work?",
-    "description": "BentoPDF is a passion project, built to provide a free, private, and powerful PDF toolkit for everyone. If you find it useful, consider supporting its development. Every coffee helps!",
+    "description": "Free PDF Converter is an independent site built to provide a free, private, and powerful PDF toolkit. If you find it useful, consider supporting its maintenance through the contact page.",
     "buyMeCoffee": "Buy Me a Coffee"
   },
   "footer": {
@@ -288,7 +288,7 @@
     "philosophy": {
       "label": "Our Core Philosophy",
       "title": "Privacy First. Always.",
-      "description": "Every BentoPDF tool runs locally in your browser. Your files are never uploaded, nobody else sees your documents, and nothing tracks what you do."
+      "description": "Every Free PDF Converter tool runs locally in your browser. Your files are never uploaded, nobody else sees your documents, and your PDFs are not sent to us for processing."
     },
     "whyBentopdf": {
       "title": "Why",
@@ -298,7 +298,7 @@
       },
       "free": {
         "title": "Free to Use",
-        "description": "Every tool is free, with no trials, no subscriptions and no watermarks. Development is funded by commercial licenses."
+        "description": "Every tool is free, with no trials, no subscriptions and no watermarks on your PDFs. The site is supported by clearly labeled display advertising."
       },
       "noAccount": {
         "title": "No Account Required",
@@ -311,7 +311,7 @@
     },
     "cta": {
       "title": "Ready to get started?",
-      "description": "Join thousands of users who trust BentoPDF for their daily document needs. Experience the difference that privacy and performance can make.",
+      "description": "Join thousands of users who rely on Free PDF Converter for everyday PDF tasks. Experience the difference that privacy and in-browser performance can make.",
       "button": "Explore All Tools"
     }
   },

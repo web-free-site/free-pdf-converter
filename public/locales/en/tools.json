@@ -387,7 +387,7 @@
     "subtitle": "Complete interactive PDF forms, including many legacy XFA layouts.",
     "uploadHint": "Upload a PDF with form fields. Fill them directly in the viewer below, then click the button to save and download the filled form. Also supports XFA forms.",
     "xfaNoteTitle": "Note on XFA Forms:",
-    "xfaNoteDescription": "XFA (XML Forms Architecture) is a legacy format that's only supported by certain PDF viewers like BentoPDF and Firefox. If you open an XFA PDF in other software and see blank pages or no form fields, it means that viewer doesn't support XFA. To view and fill XFA forms properly, use Firefox or BentoPDF's Form Filler.",
+    "xfaNoteDescription": "XFA (XML Forms Architecture) is a legacy format that's only supported by certain PDF viewers like Firefox and our Form Filler. If you open an XFA PDF in other software and see blank pages or no form fields, it means that viewer doesn't support XFA. To view and fill XFA forms properly, use Firefox or the Form Filler tool on this site.",
     "seoH1": "PDF Form Filler Online Free - Complete interactive PDF forms, including many legacy XFA layouts"
   },
   "createPdfForm": {
@@ -1110,7 +1110,7 @@
   },
   "digitalSignPdf": {
     "name": "Digital Signature PDF",
-    "pageTitle": "Digital Signature PDF - Add Cryptographic Signature | BentoPDF",
+    "pageTitle": "Digital Signature PDF - Add Cryptographic Signature | Free PDF Converter",
     "subtitle": "Apply a certificate-based digital signature recognized by validators.",
     "certificateSection": "Certificate",
     "uploadCert": "Upload certificate (.pfx, .p12, .pem)",
@@ -1197,13 +1197,13 @@
   },
   "validateSignaturePdf": {
     "name": "Validate PDF Signature",
-    "pageTitle": "Validate PDF Signature - Verify Digital Signatures | BentoPDF",
+    "pageTitle": "Validate PDF Signature - Verify Digital Signatures | Free PDF Converter",
     "subtitle": "Check whether signatures are intact and view signer certificates.",
     "seoH1": "Validate PDF Signature Online Free - Check whether signatures are intact and view signer certificates"
   },
   "timestampPdf": {
     "name": "Timestamp PDF",
-    "pageTitle": "Timestamp PDF Online Free - RFC 3161 Document Timestamp | BentoPDF",
+    "pageTitle": "Timestamp PDF Online Free - RFC 3161 Document Timestamp | Free PDF Converter",
     "subtitle": "Attach a trusted RFC 3161 timestamp proving when the file existed.",
     "tsaSectionTitle": "Timestamp Server (TSA)",
     "selectTsa": "Select a TSA server",
@@ -1400,7 +1400,7 @@
     "resetWithDefaults": "Custom overrides cleared. Pre-configured defaults are active.",
     "resetNoDefaults": "All configurations and cached modules have been cleared.",
     "licenseTitle": "License Notice:",
-    "licenseDescription": "The external modules (PyMuPDF, Ghostscript, CoherentPDF) are licensed under AGPL-3.0 or similar copyleft licenses. By configuring and using these modules, you agree to their respective license terms. BentoPDF is compatible with any Ghostscript WASM and PyMuPDF WASM implementation that follows the expected interface.",
+    "licenseDescription": "The external modules (PyMuPDF, Ghostscript, CoherentPDF) are licensed under AGPL-3.0 or similar copyleft licenses. By configuring and using these modules, you agree to their respective license terms. This site is compatible with any Ghostscript WASM and PyMuPDF WASM implementation that follows the expected interface.",
     "seoH1": "wasmSettings Online Free - Browser-based wasmsettings with no upload"
   },
   "pdfOverlay": {
