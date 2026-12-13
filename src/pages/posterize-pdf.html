@@ -7,13 +7,16 @@
     <!-- Primary Meta Tags -->
     <meta
       name="title"
-      content="Posterize PDF Online Free - Posterize PDF Tool | Free PDF Converter"
+      content="Posterize PDF Online Free - Convert PDF to Poster Tiles | Free PDF Converter"
     />
     <meta
       name="description"
-      content="Slice an oversized poster page into printable tiles."
+      content="Split a large PDF page into A4 or Letter tiles with optional overlap. Print at home and assemble a poster—free, in-browser, no upload."
     />
-    <meta name="keywords" content="posterize pdf, online pdf" />
+    <meta
+      name="keywords"
+      content="posterize pdf, convert pdf to poster online, pdf poster tiles, print large pdf on multiple pages, tiled poster printing"
+    />
     <meta name="author" content="Free PDF Converter" />
     <meta
       name="robots"
@@ -28,11 +31,11 @@
     <meta property="og:url" content="https://www.bentopdf.com/posterize-pdf" />
     <meta
       property="og:title"
-      content="Posterize PDF Online Free - Posterize PDF Tool | Free PDF Converter"
+      content="Posterize PDF Online Free - Convert PDF to Poster Tiles | Free PDF Converter"
     />
     <meta
       property="og:description"
-      content="Split a large page into multiple smaller pages. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Tile an oversized PDF across printer sheets. Set rows, columns, overlap, and paper size locally—your file never leaves the browser."
     />
     <meta
       property="og:image"
@@ -45,10 +48,10 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://www.bentopdf.com/posterize-pdf" />
-    <meta name="twitter:title" content="Posterize PDF Free" />
+    <meta name="twitter:title" content="Posterize PDF Online Free" />
     <meta
       name="twitter:description"
-      content="Split a large page into multiple smaller pages. Free, no uploads, no signup. Runs entirely in your browser."
+      content="Free tiled poster printing from a PDF: grid layout, overlap, and A4/Letter output in your browser."
     />
     <meta
       name="twitter:image"
@@ -61,9 +64,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Posterize PDF" />
 
-    <title>
-      Posterize PDF - Split Pages for Poster Printing - Free PDF Converter
-    </title>
+    <title>Posterize PDF Online Free - Free PDF Converter</title>
 
     <link href="/src/css/styles.css" rel="stylesheet" />
 
@@ -118,11 +119,12 @@
           class="text-2xl font-bold text-white mb-2"
           data-i18n="tools:posterizePdf.seoH1"
         >
-          Posterize PDF Online Free - Slice an oversized poster page into
-          printable tiles
+          Posterize PDF Online Free - Convert PDF to Poster Tiles for A4 and
+          Letter Printing
         </h1>
         <p class="text-gray-400 mb-6" data-i18n="tools:posterizePdf.subtitle">
-          Slice an oversized poster page into printable tiles.
+          Split a wide PDF page into a grid of Letter or A4 tiles you can print
+          at home and tape into a poster.
         </p>
 
         <div
@@ -411,24 +413,60 @@
       data-wf-tool-guide=""
     >
       <h2 class="text-xl md:text-2xl font-bold text-white mb-4">
-        When to use this tool
+        When to posterize a PDF for tiled printing
       </h2>
       <div class="space-y-4 text-gray-400 text-sm leading-relaxed">
         <p>
-          Slice an oversized poster page into printable tiles. Free PDF
-          Converter hosts this utility at web-free.site with processing in your
-          browser, which suits confidential paperwork.
+          Posterizing cuts one large PDF page into a row-and-column grid that
+          fits your printer. Each output page is a tile; print them at actual
+          size, trim or overlap the edges, and tape the grid back together for
+          classroom banners, science-fair boards, shop signage, or architectural
+          elevations that exceed A4 or Letter bed limits.
         </p>
         <p>
-          Keep the tab open until the progress message clears. If your browser
-          blocks downloads, allow them for this site once.
+          The live preview draws dashed cut lines so you can tune rows and
+          columns before exporting. Choose Fit scaling to keep every detail
+          visible (with margins), or Fill to crop evenly into each tile. Add a
+          few millimeters or inches of overlap when your printer cannot print
+          edge-to-edge, so adjacent sheets hide the non-printable band.
         </p>
         <p>
-          <strong class="text-gray-200">Quick checklist:</strong> use an
-          up-to-date browser, confirm the input opens without errors, enter any
-          file password when asked, and download the result before closing the
-          tab. For modules that fail to load, visit the WASM settings page
-          linked from the footer.
+          Processing stays on your machine at web-free.site—nothing is uploaded
+          to a conversion server. That matters for unreleased artwork, floor
+          plans, and event graphics you would rather not send across the
+          internet.
+        </p>
+        <h3 class="text-lg font-semibold text-white pt-2">
+          Assembly workflow that usually works
+        </h3>
+        <ol class="list-decimal list-inside space-y-2">
+          <li>
+            Set output to the paper loaded in your printer (A4 or Letter is
+            most common).
+          </li>
+          <li>
+            Print every tile at <strong class="text-gray-200">100% scale</strong
+            >—disable “fit to page” or shrink-to-fit options.
+          </li>
+          <li>
+            Lay tiles out left-to-right, top-to-bottom (page 1 is the upper-left
+            corner).
+          </li>
+          <li>
+            Tape on the back or trim with a ruler, using overlap to align faces
+            when margins differ between sheets.
+          </li>
+        </ol>
+        <p>
+          Multi-page documents can be limited with the page-range field. For
+          folded pamphlets instead of wall posters, switch to
+          <a href="/pdf-booklet" class="text-indigo-300 hover:text-indigo-400"
+            >PDF Booklet</a
+          >. To put many small pages on one sheet without tiling one giant
+          page, use
+          <a href="/n-up-pdf" class="text-indigo-300 hover:text-indigo-400"
+            >N-Up PDF</a
+          >.
         </p>
       </div>
     </section>
@@ -447,9 +485,12 @@
             1
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Upload</h3>
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Open the large-page PDF
+            </h3>
             <p class="text-gray-400">
-              Add the file(s) required for posterize pdf.
+              Upload a PDF whose page is wider or taller than your printer bed.
+              Use the preview arrows if the file has multiple pages.
             </p>
           </div>
         </div>
@@ -461,10 +502,11 @@
           </div>
           <div class="flex-1">
             <h3 class="text-lg font-semibold text-white mb-1">
-              Adjust settings
+              Plan the tile grid
             </h3>
             <p class="text-gray-400">
-              Use the on-screen options that control how this tool behaves.
+              Set rows and columns, output paper size, scaling mode, and
+              overlap until the red guide lines match the poster size you want.
             </p>
           </div>
         </div>
@@ -475,9 +517,12 @@
             3
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Process</h3>
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Export the tile PDF
+            </h3>
             <p class="text-gray-400">
-              Click the main action button and let the worker finish the job.
+              Click Posterize PDF and wait for the multi-page output to build in
+              your browser.
             </p>
           </div>
         </div>
@@ -488,9 +533,12 @@
             4
           </div>
           <div class="flex-1">
-            <h3 class="text-lg font-semibold text-white mb-1">Download</h3>
+            <h3 class="text-lg font-semibold text-white mb-1">
+              Print and assemble
+            </h3>
             <p class="text-gray-400">
-              Save the output to your downloads folder.
+              Print tiles at actual size, then tape or mount them following the
+              row-major page order from the download.
             </p>
           </div>
         </div>
@@ -507,23 +555,22 @@
       </h2>
       <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
         <a
-          href="merge-pdf.html"
+          href="pdf-booklet.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
-          <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
+          <h3 class="text-white font-semibold mb-1">PDF Booklet</h3>
           <p class="text-gray-400 text-sm">
-            Glue several PDFs end to end into one document and keep existing
-            bookmarks when possible.
+            Impose many pages for folded saddle-stitch booklets, not single-page
+            posters.
           </p>
         </a>
         <a
-          href="compress-pdf.html"
+          href="n-up-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
-          <h3 class="text-white font-semibold mb-1">Compress PDF</h3>
+          <h3 class="text-white font-semibold mb-1">N-Up PDF</h3>
           <p class="text-gray-400 text-sm">
-            Shrink oversized PDFs so they fit email attachments and chat
-            uploads.
+            Shrink multiple normal pages onto one sheet—opposite of poster tiling.
           </p>
         </a>
         <a
@@ -532,26 +579,26 @@
         >
           <h3 class="text-white font-semibold mb-1">Split PDF</h3>
           <p class="text-gray-400 text-sm">
-            Pull out page ranges from a PDF and save them as a smaller file.
+            Isolate the poster page before you tile it, when it lives inside a
+            longer document.
           </p>
         </a>
         <a
-          href="edit-pdf.html"
+          href="merge-pdf.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
-          <h3 class="text-white font-semibold mb-1">Edit PDF</h3>
+          <h3 class="text-white font-semibold mb-1">Merge PDF</h3>
           <p class="text-gray-400 text-sm">
-            Mark up PDFs with highlights, notes, shapes, and redactions without
-            desktop software.
+            Join exported tile sets or companion pages after printing.
           </p>
         </a>
         <a
-          href="rotate-pdf.html"
+          href="fix-page-size.html"
           class="block bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-colors border border-gray-700"
         >
-          <h3 class="text-white font-semibold mb-1">Rotate PDF</h3>
+          <h3 class="text-white font-semibold mb-1">Fix Page Size</h3>
           <p class="text-gray-400 text-sm">
-            Rotate selected pages by 90-degree steps.
+            Normalize mixed dimensions before posterizing architectural exports.
           </p>
         </a>
       </div>
@@ -568,69 +615,74 @@
       <div class="faq-list">
         <details class="faq-d">
           <summary class="faq-d-q">
-            How do I print a large banner or poster at home?
+            How do I convert a PDF to a poster I can print on A4 or Letter?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Set the rows and columns to the number of sheets you want across and
-            down, choose your paper size, and download. Print all pages at 100
-            percent scale, trim or fold the margins where needed, and assemble
-            the tiles in order.
+            Upload the PDF, set rows and columns to match how many sheets you
+            want across and down, pick A4 or Letter output, then download the
+            tiled PDF. Print every page at full scale and assemble the grid.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            How much overlap should I use?
+            What is the difference between Fit and Fill scaling?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            A small strip, such as 0.25 to 0.5 inch, is common for taping or
-            gluing. If you will trim the margins and butt the edges together,
-            leave it at 0. The overlap values use the units shown in the tool.
+            Fit scales the entire artwork into the tile grid and may leave white
+            margins so nothing is clipped. Fill enlarges until each tile is
+            covered, which can crop content along the outer edges—useful when
+            you want edge-to-edge color on every sheet.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Does the preview show where the cuts happen?
+            How much overlap helps with home printer margins?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Yes. Dashed red lines show the grid on the page preview, so you can
-            change rows and columns until the tiles look right before you create
-            the output.
+            Try 3–5 mm or about ¼ inch when ink stops short of the paper edge.
+            Overlap duplicates a thin strip on neighboring tiles so you can
+            align and tape without a visible gap. Use zero overlap if you plan
+            to trim each sheet with a straight edge.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            In what order should I assemble the tiles?
+            Does posterizing upload my file to a server?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Tiles are ordered row by row from left to right, so page 1 is the
-            top left piece and the last page is the bottom right. Lay them out
-            in that order before you tape.
+            No. Slicing and page generation run locally in your browser on
+            web-free.site. The poster PDF never leaves your device during
+            conversion.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Will printers add their own margins to the tiles?
+            How do I read the tile numbering when I tape sheets together?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Many home printers cannot print to the paper edge. Use the overlap
-            setting so that unprinted edges are covered by the neighboring tile,
-            and print at actual size without "fit to page."
+            Output pages follow row-major order: start at the top-left tile, move
+            right across the row, then drop to the next row. Matching the preview
+            grid to your floor layout before printing avoids swapping two
+            middle sections.
           </p>
         </details>
         <details class="faq-d">
           <summary class="faq-d-q">
-            Can I print a poster in a different orientation than the source?
+            I need a folded booklet, not a wall poster—wrong tool?
             <i data-lucide="plus" class="faq-d-icon"></i>
           </summary>
           <p class="faq-d-a">
-            Yes. Choose Portrait or Landscape for the output pages instead of
-            Automatic, then adjust rows and columns until the preview fits your
-            layout.
+            Posterize is for one large page split into tiles. Sequential documents
+            meant to fold and staple should use
+            <a href="/pdf-booklet" class="text-indigo-300 hover:text-indigo-400"
+              >PDF Booklet</a
+            >
+            imposition instead.
           </p>
         </details>
       </div>
@@ -664,32 +716,32 @@
       {
         "@context": "https://schema.org",
         "@type": "HowTo",
-        "name": "How to Posterize PDF on Free PDF Converter",
-        "description": "Steps to use Posterize PDF at web-free.site without uploading files.",
+        "name": "How to posterize a PDF on Free PDF Converter",
+        "description": "Tile a large PDF page across printer sheets at web-free.site without uploading files.",
         "step": [
           {
             "@type": "HowToStep",
             "position": 1,
-            "name": "Upload",
-            "text": "Add the file(s) required for posterize pdf."
+            "name": "Open the large-page PDF",
+            "text": "Upload a PDF whose page is wider or taller than your printer bed. Use the preview arrows if the file has multiple pages."
           },
           {
             "@type": "HowToStep",
             "position": 2,
-            "name": "Adjust settings",
-            "text": "Use the on-screen options that control how this tool behaves."
+            "name": "Plan the tile grid",
+            "text": "Set rows and columns, output paper size, scaling mode, and overlap until the red guide lines match the poster size you want."
           },
           {
             "@type": "HowToStep",
             "position": 3,
-            "name": "Process",
-            "text": "Click the main action button and let the worker finish the job."
+            "name": "Export the tile PDF",
+            "text": "Click Posterize PDF and wait for the multi-page output to build in your browser."
           },
           {
             "@type": "HowToStep",
             "position": 4,
-            "name": "Download",
-            "text": "Save the output to your downloads folder."
+            "name": "Print and assemble",
+            "text": "Print tiles at actual size, then tape or mount them following the row-major page order from the download."
           }
         ]
       }

@@ -839,8 +839,8 @@
   },
   "posterizePdf": {
     "name": "Posterize PDF",
-    "subtitle": "Slice an oversized poster page into printable tiles.",
-    "seoH1": "Posterize PDF Online Free - Slice an oversized poster page into printable tiles"
+    "subtitle": "Split a wide PDF page into a grid of Letter or A4 tiles you can print at home and tape into a poster.",
+    "seoH1": "Posterize PDF Online Free - Convert PDF to Poster Tiles for A4 and Letter Printing"
   },
   "fixPageSize": {
     "name": "Fix Page Size",
@@ -960,20 +960,20 @@
   },
   "pdfBooklet": {
     "name": "PDF Booklet",
-    "subtitle": "Reorder spreads so you can print and fold a booklet.",
-    "howItWorks": "How it works:",
-    "step1": "Upload a PDF file.",
-    "step2": "Pages will be rearranged in booklet order.",
-    "step3": "Print double-sided, flip on short edge, fold and staple.",
+    "subtitle": "Convert a normal PDF into saddle-stitch spreads: print duplex, fold in half, and staple along the spine.",
+    "howItWorks": "Quick imposition workflow:",
+    "step1": "Add the PDF that should become a folded booklet.",
+    "step2": "Pick paper size, 1×2 booklet grid, and optional page rotation.",
+    "step3": "Preview sheet layout, then download and print double-sided (flip on short edge).",
     "paperSize": "Paper Size",
     "orientation": "Orientation",
     "portrait": "Portrait",
     "landscape": "Landscape",
     "pagesPerSheet": "Pages per Sheet",
     "createBooklet": "Create Booklet",
-    "processing": "Processing...",
+    "processing": "Building your imposition…",
     "pageCount": "Page count will be padded to multiple of 4 if needed.",
-    "seoH1": "PDF Booklet Online Free - Reorder spreads so you can print and fold a booklet"
+    "seoH1": "PDF to Booklet Online Free - Saddle-Stitch Imposition for Duplex Printing"
   },
   "xpsToPdf": {
     "name": "XPS to PDF",

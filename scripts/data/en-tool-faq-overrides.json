@@ -2166,28 +2166,28 @@
   "pdf-booklet": {
     "faqs": [
       {
-        "q": "How should I print the booklet so it folds correctly?",
-        "a": "Print the PDF double-sided, flipping on the short edge for the landscape sheets the booklet mode creates. Then stack the sheets, fold them in half together, and staple along the fold. Do a test print with a few pages first."
+        "q": "Is booklet imposition the same as 2-up printing?",
+        "a": "No. Two-up in reading order keeps page 1 beside page 2 on one sheet. Booklet mode pairs distant pages (such as the last page with the first) so a center fold reveals the correct sequence. For ordinary handouts without folding, use <a href=\"/n-up-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">N-Up PDF</a>."
       },
       {
-        "q": "What does the preview do?",
-        "a": "Generate Preview shows how the pages will be arranged on each sheet before you create the file, so you can confirm the order and the blank slots before printing."
+        "q": "Which duplex option should I choose in my printer dialog?",
+        "a": "Print on both sides and select flip on the short edge when the imposed sheets are landscape, which is typical for Letter and A4 booklets. Long-edge flipping mirrors spreads and page numbers will not line up after folding."
       },
       {
-        "q": "Which grid mode should I choose for a standard booklet?",
-        "a": "1x2 (Booklet). The other modes place pages in reading order and do not reorder them for folding."
+        "q": "Why does the preview show empty page slots?",
+        "a": "Signatures work in multiples of four pages per sheet set. When your document length is not divisible by four, the tool adds blank padding at the end so duplex printing still collates correctly."
       },
       {
-        "q": "What if my source pages are bigger than the sheet?",
-        "a": "Each source page is scaled in proportion to fit its slot with a small margin. If the text becomes too small, start from a PDF with a smaller page size, using <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a>."
+        "q": "Are my PDF files uploaded to convert to a booklet online?",
+        "a": "No. Imposition runs locally in your browser on web-free.site. The file stays on your device, which makes the tool suitable for unpublished drafts and client-facing programs."
       },
       {
-        "q": "Can I make a booklet from a document with an odd number of pages?",
-        "a": "Yes. The tool rounds up to the next multiple of 4 and leaves blank slots at the end, so you do not need to add pages yourself."
+        "q": "My text shrank too much on each mini page—what can I change?",
+        "a": "Source pages are scaled to fit each half-sheet. If type becomes hard to read, export a version with smaller physical pages via <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a>, or split content with <a href=\"/split-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Split PDF</a> before imposing."
       },
       {
-        "q": "How do I print several pages per sheet without making a booklet?",
-        "a": "Use <a href=\"/n-up-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">N-Up PDF</a>, which arranges pages in reading order on each sheet."
+        "q": "When should I use Posterize PDF instead of a booklet?",
+        "a": "Booklets assume many sequential pages folded along a spine. When you have one very wide diagram, map, or poster page to cover a wall, use <a href=\"/posterize-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Posterize PDF</a> to slice that single page into overlapping tiles."
       }
     ]
   },
@@ -2738,28 +2738,28 @@
   "posterize-pdf": {
     "faqs": [
       {
-        "q": "How do I print a large banner or poster at home?",
-        "a": "Set the rows and columns to the number of sheets you want across and down, choose your paper size, and download. Print all pages at 100 percent scale, trim or fold the margins where needed, and assemble the tiles in order."
+        "q": "How do I convert a PDF to a poster I can print on A4 or Letter?",
+        "a": "Upload the PDF, set rows and columns to match how many sheets you want across and down, pick A4 or Letter output, then download the tiled PDF. Print every page at full scale and assemble the grid."
       },
       {
-        "q": "How much overlap should I use?",
-        "a": "A small strip, such as 0.25 to 0.5 inch, is common for taping or gluing. If you will trim the margins and butt the edges together, leave it at 0. The overlap values use the units shown in the tool."
+        "q": "What is the difference between Fit and Fill scaling?",
+        "a": "Fit scales the entire artwork into the tile grid and may leave white margins so nothing is clipped. Fill enlarges until each tile is covered, which can crop content along the outer edges—useful when you want edge-to-edge color on every sheet."
       },
       {
-        "q": "Does the preview show where the cuts happen?",
-        "a": "Yes. Dashed red lines show the grid on the page preview, so you can change rows and columns until the tiles look right before you create the output."
+        "q": "How much overlap helps with home printer margins?",
+        "a": "Try 3–5 mm or about ¼ inch when ink stops short of the paper edge. Overlap duplicates a thin strip on neighboring tiles so you can align and tape without a visible gap. Use zero overlap if you plan to trim each sheet with a straight edge."
       },
       {
-        "q": "In what order should I assemble the tiles?",
-        "a": "Tiles are ordered row by row from left to right, so page 1 is the top left piece and the last page is the bottom right. Lay them out in that order before you tape."
+        "q": "Does posterizing upload my file to a server?",
+        "a": "No. Slicing and page generation run locally in your browser on web-free.site. The poster PDF never leaves your device during conversion."
       },
       {
-        "q": "Will printers add their own margins to the tiles?",
-        "a": "Many home printers cannot print to the paper edge. Use the overlap setting so that unprinted edges are covered by the neighboring tile, and print at actual size without \"fit to page.\""
+        "q": "How do I read the tile numbering when I tape sheets together?",
+        "a": "Output pages follow row-major order: start at the top-left tile, move right across the row, then drop to the next row. Matching the preview grid to your floor layout before printing avoids swapping two middle sections."
       },
       {
-        "q": "Can I print a poster in a different orientation than the source?",
-        "a": "Yes. Choose Portrait or Landscape for the output pages instead of Automatic, then adjust rows and columns until the preview fits your layout."
+        "q": "I need a folded booklet, not a wall poster—wrong tool?",
+        "a": "Posterize is for one large page split into tiles. Sequential documents meant to fold and staple should use <a href=\"/pdf-booklet\" class=\"text-indigo-300 hover:text-indigo-400\">PDF Booklet</a> imposition instead."
       }
     ]
   },
