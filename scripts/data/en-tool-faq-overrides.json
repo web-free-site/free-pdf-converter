@@ -234,36 +234,28 @@
   "split-pdf": {
     "faqs": [
       {
-        "q": "Which split mode fits pulling one chapter?",
-        "a": "Extract by Page Range accepts comma lists and hyphen ranges like 12-24. Choose combined output for a single PDF, or one file per range when each section should stay separate in split-pages.zip."
+        "q": "How do I send only a few pages from a long PDF by email?",
+        "a": "Choose Extract by Page Range, type something like 5-9 or 5, 7, 9, pick Single combined PDF if you want one attachment, then download. The original stays untouched on your device."
       },
       {
-        "q": "How do I explode every page into its own file?",
-        "a": "Select Split All Pages into Separate Files. The tool writes page-1.pdf, page-2.pdf, and so on, packaged in split-pages.zip - handy for per-sheet workflows."
+        "q": "What is the difference between combined output and one PDF per range?",
+        "a": "Combined merges every range you list into one file—ideal when the recipient should open a single attachment. One PDF per range creates separate files (often inside split-pages.zip), which helps when each chunk goes to a different person or upload slot."
       },
       {
-        "q": "Can bookmark structure define split boundaries?",
-        "a": "Use Split by Bookmarks and pick a level (All or 0–3). A new file begins at each bookmark’s page. PDFs without bookmarks at that depth return an error instead of guessing chapters."
+        "q": "Can I split a large file every N pages for portal upload limits?",
+        "a": "Yes. Select Split N Times, enter how many pages each part should contain, and review the warning if the last chunk is shorter. You get sequential parts sized for forms that cap file size or page count."
       },
       {
-        "q": "How does Split N Times work?",
-        "a": "Enter a chunk size - for example 5 on a 23-page file - and you receive sequential PDFs covering full chunks plus a shorter tail file. The UI warns when the last segment will be smaller than the chunk."
+        "q": "Does splitting upload my PDF to a server?",
+        "a": "No. Extraction and ZIP packaging run locally in your browser on web-free.site. The source file is read from your device and never sent to a cloud converter."
       },
       {
-        "q": "Is there a visual alternative to typing page numbers?",
-        "a": "Select Pages Visually loads thumbnails; click pages to include them in extraction order. Combined output merges selections into one PDF; the separate option emits one PDF per selected page inside a ZIP."
+        "q": "When should I use even or odd page split?",
+        "a": "Use it when a duplex print came out wrong or you rescanned fronts and backs separately. Odd pages and even pages land in their own PDFs in reading order, which makes it easier to reprint one side on a simplex printer."
       },
       {
-        "q": "How do I isolate odd or even sheets?",
-        "a": "Split by Even/Odd Pages extracts either set in original order - useful when reprinting duplex jobs on a simplex printer."
-      },
-      {
-        "q": "Does splitting degrade image or text quality?",
-        "a": "No. QPDF copies page objects without rasterizing, so fonts, vectors, and images match the source."
-      },
-      {
-        "q": "Where does splitting execute?",
-        "a": "Page extraction and ZIP creation run in the browser. Results save from your device without uploading the source PDF."
+        "q": "Will splitting reduce the quality of scans or vector text?",
+        "a": "No. The tool copies existing page objects instead of re-rendering them, so fonts, vectors, and embedded images stay as sharp as in the original."
       }
     ],
     "uiHints": [
@@ -438,32 +430,28 @@
   "add-watermark": {
     "faqs": [
       {
-        "q": "What file types can I use for an image watermark?",
-        "a": "Image mode accepts PNG or JPG files. A transparent PNG is usually the best choice for a logo because the background stays clear, while JPG always has a solid background rectangle."
+        "q": "Is this a free PDF watermark maker that keeps files on my computer?",
+        "a": "Yes. You can watermark PDF online free in your browser: type custom text or upload a logo, preview the result, and download. Nothing is uploaded to a remote server during processing."
       },
       {
-        "q": "How do I put a small watermark in a corner instead of across the middle?",
-        "a": "Choose the Single layout and use the position presets, such as Top Left or Top Right, or drag the mark in the preview. Lower the font size or scale so it stays small, and reduce the angle to 0 for a straight corner label."
+        "q": "How do I add a logo to a PDF without covering the main text?",
+        "a": "Switch to Image mode, upload a transparent PNG, choose Single layout, and place the mark in a corner with the grid or by dragging. Lower opacity and scale so the logo reads as branding, not a blocker."
       },
       {
-        "q": "What is the difference between the Single and Tiled layouts?",
-        "a": "Single places one copy of the text or image where you put it. Tiled repeats it in a grid across the entire page, which is harder to crop out. The horizontal and vertical gap sliders set how far apart the repeats are."
+        "q": "When should I use Tiled instead of Single for a DRAFT stamp?",
+        "a": "Tiled repeats the phrase across the sheet, which discourages someone from cropping out one corner label. Single works when you only need a discreet corner tag on quotes or review copies."
       },
       {
-        "q": "Can I choose the color and font size of a text watermark?",
-        "a": "Yes. Text mode has a color picker, a font size slider, an opacity slider, and an angle slider. Light grey at moderate opacity is a common choice because it is visible without competing with the document text."
+        "q": "What does flatten watermark do?",
+        "a": "Flattening draws the mark into the page pixels so it is harder to delete as a separate layer. Text in the body may no longer be selectable afterward—use it when you want a fixed visual stamp, not an editable overlay."
       },
       {
-        "q": "Will a watermark survive printing and saving as an image?",
-        "a": "Yes. The mark is part of the page, so it prints with the page and also appears if someone converts the PDF into images with a tool like <a href=\"/pdf-to-jpg\" class=\"text-indigo-300 hover:text-indigo-400\">PDF to JPG</a>. That is one reason watermarks deter casual copying even though a determined person can try to retouch them out."
+        "q": "Is a watermark the same as password protection?",
+        "a": "No. A watermark is a visible label; it does not stop a determined editor from removing it. For access control, watermark first, then use <a href=\"/protect-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Protect PDF</a> to restrict printing or copying."
       },
       {
-        "q": "Should I watermark before or after protecting the PDF?",
-        "a": "Watermark first. The tool needs to read and rewrite the file, and a document locked with owner restrictions can be harder to process. Once it looks right, apply a password or permissions with <a href=\"/protect-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Protect PDF</a>."
-      },
-      {
-        "q": "Can I preview the watermark before downloading?",
-        "a": "Yes. The preview updates as you change the text, image, size, opacity, and angle, and you can drag the mark to a new position. Nothing is saved until you press the final button to apply it."
+        "q": "Can I add a watermark to only some pages?",
+        "a": "Uncheck Apply to all pages and set a page range such as 1-3 or 2, 5, 8-10. The preview page selector helps you confirm placement on a representative sheet before you run Add Watermark."
       }
     ]
   },

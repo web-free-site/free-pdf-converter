@@ -47,8 +47,8 @@
   },
   "splitPdf": {
     "name": "Split PDF",
-    "subtitle": "Pull out page ranges from a PDF and save them as a smaller file.",
-    "seoH1": "Split PDF Online Free - Pull out page ranges from a PDF and save them as a smaller file"
+    "subtitle": "Carve out page ranges, every N pages, or odd/even sheets—processing stays in your browser with no upload.",
+    "seoH1": "Split PDF Online Free - Extract Pages, Page Ranges or Every N Pages Without Uploading"
   },
   "compressPdf": {
     "name": "Compress PDF",
@@ -311,9 +311,9 @@
   },
   "addWatermark": {
     "name": "Add Watermark",
-    "subtitle": "Layer repeating text or a logo image across pages to discourage copying.",
+    "subtitle": "Stamp DRAFT or CONFIDENTIAL text, or add a logo to PDF pages with live preview—free watermarking in the browser.",
     "applyToAllPages": "Apply to all pages",
-    "seoH1": "Add Watermark Online Free - Layer repeating text or a logo image across pages to discourage copying"
+    "seoH1": "Add Watermark to PDF Online Free - Text or Logo Watermark Maker"
   },
   "headerFooter": {
     "name": "Header & Footer",
