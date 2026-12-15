@@ -1622,32 +1622,28 @@
   "image-to-pdf": {
     "faqs": [
       {
-        "q": "Can I turn a multi-page TIFF into a PDF here?",
-        "a": "Use the dedicated <a href=\"/tiff-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">TIFF to PDF</a> tool for TIFF files, which is built for that format. This mixed-format tool is better for collections of single images."
+        "q": "Can I mix PNG, JPG, WebP, and HEIC in one PDF?",
+        "a": "Yes. Add every supported still image in one queue; each file becomes its own page. For iPhone shots that stay in HEIC until you export them, you can drop those here alongside JPG or PNG receipts from email."
       },
       {
-        "q": "How do I make the file smaller without losing readability?",
-        "a": "Use the Medium or Low PDF Quality setting, which re-encodes images as JPEG and caps their size. For a result that is already built, <a href=\"/compress-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Compress PDF</a> offers more control."
+        "q": "How do I control page order before converting?",
+        "a": "After you add files, drag the rows in the list to match the order you want—first row is page one. You can also add more files with Add More Files without starting over."
       },
       {
-        "q": "Can I put several images on one page?",
-        "a": "Each image gets its own page here. To place multiple pages on one sheet afterward, run the PDF through <a href=\"/n-up-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">N-Up PDF</a>."
+        "q": "Does image to PDF free processing upload my pictures?",
+        "a": "No. Conversion runs locally in your browser tab on web-free.site. Your photos and scans are read from your device and are not sent to a cloud converter."
       },
       {
-        "q": "Will the tool make scanned pages searchable?",
-        "a": "No. The output contains images only. After conversion, add a text layer with <a href=\"/ocr-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">OCR PDF</a> to search and copy the text."
+        "q": "Which PDF Quality setting keeps phone scans readable?",
+        "a": "High Quality embeds pixels as-is and is best for printing IDs or homework. Medium shrinks long edges and re-encodes for smaller email attachments; Low is for quick previews. Run <a href=\"/compress-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Compress PDF</a> afterward if a portal still rejects the size."
       },
       {
-        "q": "What name does the finished file have?",
-        "a": "The combined document is saved as images_to_pdf.pdf, which you can rename after downloading."
+        "q": "Can I make the scanned text searchable after conversion?",
+        "a": "The PDF stores pictures, not live text. Run <a href=\"/ocr-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">OCR PDF</a> on the download to add a searchable layer for receipts and typed worksheets."
       },
       {
-        "q": "Which quality setting should I use for photos I want to print?",
-        "a": "Choose High Quality, which embeds your images exactly as they are. Medium and Low are better for sharing on screen, since they resize and recompress."
-      },
-      {
-        "q": "Why do some of my images look rotated?",
-        "a": "Pages follow the image's own pixel layout. If an image was saved sideways, rotate the page in the PDF afterward with <a href=\"/rotate-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Rotate PDF</a>."
+        "q": "Should I use Image to PDF or JPG to PDF?",
+        "a": "Use Image to PDF when formats differ—PNG diagrams plus JPG photos, WebP exports, or HEIC camera files. Use <a href=\"/jpg-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">JPG to PDF</a> when every file is already JPEG or JPEG2000 and you want a focused JPEG workflow."
       }
     ]
   },
@@ -1682,32 +1678,28 @@
   "jpg-to-pdf": {
     "faqs": [
       {
-        "q": "Which tool should I use for photos from a digital camera?",
-        "a": "This one is a good fit, since camera photos are normally JPEGs. For a mix of formats, use <a href=\"/image-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Images to PDF</a>; for iPhone HEIC files, use <a href=\"/heic-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">HEIC to PDF</a>."
+        "q": "How do I combine several JPG files into one PDF for a job application?",
+        "a": "Add each certificate scan or photo in the order recruiters should read them—drag rows to reorder—pick Medium or High PDF Quality, then download from_jpgs.pdf and rename it. If the portal caps file size, follow with <a href=\"/compress-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Compress PDF</a>."
       },
       {
-        "q": "How do I keep an ID or receipt photo readable while making the PDF small?",
-        "a": "Medium quality is a good balance, because it reduces the longest side to 2500 pixels and re-encodes at 75% quality. If the document is for upload to a portal with a size cap, follow with <a href=\"/compress-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Compress PDF</a>."
+        "q": "Is this the right jpeg to PDF converter for camera and WhatsApp photos?",
+        "a": "Yes. Phone galleries and chat exports are usually JPG or JPEG. This tool accepts .jpg, .jpeg, JP2, and JPX. Mixed PNG or HEIC shots belong on <a href=\"/image-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Image to PDF</a> instead."
       },
       {
-        "q": "Can I choose A4 or Letter page size?",
-        "a": "There is no paper size setting, and each page follows its photo's proportions. Standardize afterward with <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a>."
+        "q": "Can I fit photos to A4 or Letter before printing?",
+        "a": "Each page keeps the photo's aspect ratio—there is no paper picker here. After conversion, run <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a> to standardize on A4, Letter, or another sheet if a printer expects margins."
       },
       {
-        "q": "What name does the PDF have?",
-        "a": "The combined file downloads as from_jpgs.pdf. Rename it afterward if needed."
+        "q": "Does jpg to PDF free mode send my images to a server?",
+        "a": "Nothing uploads. The JPEG files are combined inside your browser on web-free.site, which suits invoices and school assignments you would not email to a third-party converter."
       },
       {
-        "q": "How do I add searchable text to a scanned page in the PDF?",
-        "a": "The PDF only contains the pictures. Run <a href=\"/ocr-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">OCR PDF</a> to add text you can search and copy."
+        "q": "How do I keep homework photos sharp but not huge?",
+        "a": "High Quality preserves full resolution for typed worksheets you might print. Medium caps the long edge and recompresses—good for submitting several pages in one PDF. Low is for quick teacher previews."
       },
       {
-        "q": "Does the order of selecting files matter?",
-        "a": "Yes. Pages follow the order of the list. If you want a different order, reorder the pages in the output with <a href=\"/organize-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Organize PDF</a>."
-      },
-      {
-        "q": "Is the photo's location or camera information kept in the PDF?",
-        "a": "At Medium and Low, each image is redrawn and re-encoded, which normally drops that information. At High Quality the original JPEG data is embedded, so some metadata may remain. If privacy matters, check the result or run <a href=\"/remove-metadata\" class=\"text-indigo-300 hover:text-indigo-400\">Remove Metadata</a>."
+        "q": "Can I remove GPS or camera metadata from the finished PDF?",
+        "a": "Medium and Low redraw pixels, which usually strips EXIF location data. High Quality embeds original JPEG bytes, so metadata may remain—use <a href=\"/remove-metadata\" class=\"text-indigo-300 hover:text-indigo-400\">Remove Metadata</a> on the PDF if that matters."
       }
     ]
   },
@@ -2382,28 +2374,28 @@
   "pdf-to-jpg": {
     "faqs": [
       {
-        "q": "How do I get a bigger or sharper JPG?",
-        "a": "Rendering is fixed at 2x the PDF's page size, so the way to get a larger image is to enlarge the page first, for example with <a href=\"/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Fix Page Size</a> to a bigger paper size, and then convert."
+        "q": "How do I convert PDF pages to images for WhatsApp or Instagram?",
+        "a": "Upload the PDF, move the Image Quality slider toward the middle for smaller JPGs that still read on a phone screen, and convert. Multi-page files download as a ZIP of page_1.jpg, page_2.jpg, and so on; one-page files save as a single .jpg you can attach directly."
       },
       {
-        "q": "What are the pages named in the ZIP?",
-        "a": "Files are named page_1.jpg, page_2.jpg, and so on, in page order. Single-page PDFs download as a plain .jpg."
+        "q": "What quality should I pick for pdf to jpg high quality prints?",
+        "a": "Slide Image Quality closer to 90–100% before converting. Each page renders at about twice the PDF page dimensions, so text stays crisp for slide decks. For lossless edges or transparency, use <a href=\"/pdf-to-png\" class=\"text-indigo-300 hover:text-indigo-400\">PDF to PNG</a> instead."
       },
       {
-        "q": "Can I use these images on a website or social media?",
-        "a": "Yes. JPG is universally supported. Lower the quality slider to reduce file size for web use, but check text for artifacts around the edges."
+        "q": "Does PDF to JPG export every page or just one?",
+        "a": "By default every page becomes its own JPG inside a ZIP when there are multiple pages. To grab only chapter three, split that range first with <a href=\"/split-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Split PDF</a>, then convert the smaller file."
       },
       {
-        "q": "Does JPG keep transparent backgrounds?",
-        "a": "No. JPG has no transparency, so pages appear on a white background. For lossless output, use <a href=\"/pdf-to-png\" class=\"text-indigo-300 hover:text-indigo-400\">PDF to PNG</a>."
+        "q": "Are my documents uploaded when I use pdf to jpg free in the browser?",
+        "a": "No. Rendering uses pdf.js locally on web-free.site. Payroll summaries, medical letters, and signed contracts never leave your machine."
       },
       {
-        "q": "Can I turn the JPG files back into a PDF?",
-        "a": "Yes. <a href=\"/jpg-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">JPG to PDF</a> assembles them into one document, one image per page."
+        "q": "Why is my JPG on a white background?",
+        "a": "JPEG has no alpha channel. Slides with transparent areas flatten to white. Keep the PDF for vectors, or export with PDF to PNG when you need a clear background."
       },
       {
-        "q": "Why does the text look blurry when I zoom in?",
-        "a": "The page is a bitmap at roughly 144 DPI. For printing or close reading, use PNG, or keep the PDF, which stores text as sharp vectors."
+        "q": "Can I rebuild a PDF after exporting JPG pages?",
+        "a": "Yes. Edit the images if needed, then assemble them with <a href=\"/jpg-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">JPG to PDF</a>—one image per page—or <a href=\"/image-to-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Image to PDF</a> if formats differ."
       }
     ]
   },

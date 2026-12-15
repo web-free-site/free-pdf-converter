@@ -181,8 +181,8 @@
   },
   "jpgToPdf": {
     "name": "JPG to PDF",
-    "subtitle": "Turn JPEG photos into a single PDF, ready to print or share.",
-    "seoH1": "JPG to PDF Online Free - Turn JPEG photos into a single PDF, ready to print or share"
+    "subtitle": "Combine JPEG and JPEG2000 photos into one PDF for job applications, school work, or invoices—no upload, runs in your browser.",
+    "seoH1": "JPG to PDF Online Free - Combine JPEG photos into one printable PDF without uploading"
   },
   "signPdf": {
     "name": "Sign PDF",
@@ -404,9 +404,9 @@
     "seoH1": "Remove Blank Pages Online Free - Find and remove pages that contain almost no visible content"
   },
   "imageToPdf": {
-    "name": "Images to PDF",
-    "subtitle": "Batch assorted image formats into one or more PDF documents.",
-    "seoH1": "Images to PDF Online Free - Batch assorted image formats into one or more PDF documents"
+    "name": "Image to PDF",
+    "subtitle": "Mix PNG, JPG, WebP, HEIC, and other pictures into one PDF—ideal when scans and camera shots use different formats.",
+    "seoH1": "Image to PDF Online Free - Convert mixed photos and scans into one PDF without uploading"
   },
   "pngToPdf": {
     "name": "PNG to PDF",
@@ -474,7 +474,7 @@
   },
   "pdfToJpg": {
     "name": "PDF to JPG",
-    "subtitle": "Rasterize every PDF page to a JPEG image file.",
+    "subtitle": "Export every PDF page as a JPG image—pick quality for WhatsApp, social posts, or sharper prints.",
     "imageQuality": "Image Quality",
     "imageQualityExplanation": "Higher quality = larger file size",
     "alert": {
@@ -488,7 +488,7 @@
     "loader": {
       "converting": "Converting to JPG..."
     },
-    "seoH1": "PDF to JPG Online Free - Rasterize every PDF page to a JPEG image file"
+    "seoH1": "PDF to JPG Online Free - Convert PDF pages to JPG images in your browser"
   },
   "pdfToPng": {
     "name": "PDF to PNG",
