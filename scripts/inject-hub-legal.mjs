@@ -10,14 +10,14 @@ const LEGAL =
   '<p class="web-free-legal-links"><a href="https://web-free.site/terms/">Terms</a> · <a href="https://web-free.site/privacy/">Privacy</a></p>';
 
 const GA_ID = 'G-8DG5MK8YPM';
-const GTAG =
-  '<!-- Google tag (gtag.js) -->' +
-  '<script async src="https://www.googletagmanager.com/gtag/js?id=' +
-  GA_ID +
-  '"></script>' +
-  "<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '" +
-  GA_ID +
-  "');</script>";
+const GTAG = `<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', '${GA_ID}');
+</script>`;
 
 function walk(dir, acc = []) {
   if (!fs.existsSync(dir)) return acc;

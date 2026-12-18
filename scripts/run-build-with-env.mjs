@@ -30,3 +30,9 @@ spawnSync('node', ['scripts/inject-ad-placements.mjs'], {
   stdio: 'inherit',
   env: process.env,
 });
+
+spawnSync('node', ['scripts/inject-hub-legal.mjs', 'dist'], {
+  cwd: root,
+  stdio: 'inherit',
+  env: process.env,
+});
