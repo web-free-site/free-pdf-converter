@@ -13,28 +13,28 @@
     "breadcrumb": "Breadcrumb"
   },
   "hero": {
-    "title": "Your",
-    "pdfToolkit": "PDF workbench",
-    "builtForPrivacy": "runs locally in the browser",
+    "title": "Finish PDF",
+    "pdfToolkit": "tasks on your device",
+    "builtForPrivacy": "with zero server upload",
     "noSignups": "No account",
-    "unlimitedUse": "No usage cap",
-    "worksOffline": "Works offline after load",
-    "startUsing": "Browse tools"
+    "unlimitedUse": "No export watermark",
+    "worksOffline": "Offline after first load",
+    "startUsing": "Open the tool grid"
   },
   "features": {
-    "title": "Why people use",
-    "bentoPdf": "Free PDF Converter",
+    "title": "The toolkit in",
+    "bentoPdf": "four numbers",
     "noSignup": {
       "title": "No Signup",
       "description": "Open any tool and start immediately; we do not ask for an email."
     },
     "noUploads": {
-      "title": "No Uploads",
-      "description": "Files are processed on your machine, not on our servers."
+      "title": "Server copies",
+      "description": "We ship pages and WASM; you bring the PDF bytes locally."
     },
     "foreverFree": {
-      "title": "Forever Free",
-      "description": "Every tool stays free without trials, tiers, or export stamps."
+      "title": "Subscription-free",
+      "description": "No checkout flow, no pro plan, no watermark baked into exports."
     },
     "noLimits": {
       "title": "No Limits",
@@ -51,8 +51,8 @@
   },
   "tools": {
     "title": "Choose a",
-    "toolsLabel": "tool",
-    "subtitle": "Each card opens a focused workflow for one job",
+    "toolsLabel": "Workflows",
+    "subtitle": "Search or scroll. Every card is a single-purpose PDF errand.",
     "searchPlaceholder": "Search for a tool (e.g., 'split', 'organize'...)",
     "backToTools": "Back to Tools",
     "firstLoadNotice": "First load takes a moment as we download our conversion engine. After that, all loads will be instant."
@@ -158,11 +158,11 @@
     "proceed": "Proceed"
   },
   "compliance": {
-    "title": "Your data never leaves your device",
-    "weKeep": "We keep",
-    "yourInfoSafe": "your information safe",
-    "byFollowingStandards": "by following global security standards.",
-    "processingLocal": "Conversion happens in your browser tab; files are not sent to us for processing.",
+    "title": "Your PDF bytes stay in the tab",
+    "weKeep": "We built",
+    "yourInfoSafe": "no document upload path",
+    "byFollowingStandards": "into every tool on this site.",
+    "processingLocal": "Pick a tool, choose a file from disk, and download the result when the tab finishes working. We do not operate a conversion backend for your documents.",
     "gdpr": {
       "title": "GDPR compliance",
       "description": "Protects the personal data and privacy of individuals within the European Union."
@@ -181,36 +181,36 @@
     "questions": "Questions",
     "sectionTitle": "Frequently Asked Questions",
     "isFree": {
-      "question": "Is Free PDF Converter really free?",
-      "answer": "Yes, absolutely. All tools on Free PDF Converter are 100% free to use, with no file limits, no sign-ups, and no watermarks. We believe everyone deserves access to simple, powerful PDF tools without a paywall."
+      "question": "Does this site cost money or stamp my PDFs?",
+      "answer": "Every tool is free to run and exports arrive without a site watermark. There is no premium unlock. Hosting is supported by display ads; that does not change the fact that PDF jobs execute on your device."
     },
     "areFilesSecure": {
-      "question": "Are my files secure? Where are they processed?",
-      "answer": "Your files are as secure as possible because they never leave your computer. All processing happens directly in your web browser (client-side). We never upload your files to a server, so you maintain complete privacy and control over your documents."
+      "question": "Can anyone on the internet see my files?",
+      "answer": "Processing does not send your PDF through our servers. The browser reads the file you selected, works in memory, and hands you a download link. Closing the tab drops that working copy unless you saved the output yourself."
     },
     "platforms": {
-      "question": "Does it work on Mac, Windows, and Mobile?",
-      "answer": "Yes! Since Free PDF Converter runs entirely in your browser, it works on any operating system with a modern web browser, including Windows, macOS, Linux, iOS, and Android."
+      "question": "Will it work on a phone or Chromebook?",
+      "answer": "If the device runs a current browser (iOS Safari, Android Chrome, Windows, macOS, Linux, or ChromeOS), you can open the tools. Heavy files simply take longer on slower chips, but nothing is offloaded to a cloud converter."
     },
     "gdprCompliant": {
-      "question": "Is Free PDF Converter GDPR compliant?",
-      "answer": "Yes. Free PDF Converter is fully GDPR compliant. Since all file processing happens locally in your browser and we never collect or transmit your files to any server, we have no access to your data. This ensures you are always in control of your documents."
+      "question": "How does that relate to GDPR-style privacy?",
+      "answer": "Because we do not ingest document contents, there is no file warehouse to breach. You choose what to process and when to delete downloads. Site operators may still see normal web traffic statistics separate from your PDF bytes."
     },
     "dataStorage": {
-      "question": "Do you store or track any of my files?",
-      "answer": "No. We never store, track, or log your files. Everything you do on Free PDF Converter happens in your browser memory and disappears once you close the page. There are no uploads, no history logs, and no servers involved."
+      "question": "Do you keep a history of my documents?",
+      "answer": "No document archive exists behind these tools. We do not log filenames from your disk or retain outputs on a server. Only aggregate page metrics may be collected for operating the website, not the contents of your PDFs."
     },
     "different": {
-      "question": "What makes Free PDF Converter different from other PDF tools?",
-      "answer": "Most PDF tools upload your files to a server for processing. Free PDF Converter never does that. We use secure, modern web technology to process your files directly in your browser. This means faster performance, stronger privacy, and complete peace of mind."
+      "question": "Why pick this over a typical online converter?",
+      "answer": "Cloud converters queue your file on shared hardware. This site delivers code to your browser and lets WASM do the heavy lifting locally, which removes an entire class of upload-and-wait data risks."
     },
     "browserBased": {
-      "question": "How does browser-based processing keep me safe?",
-      "answer": "By running entirely inside your browser, Free PDF Converter ensures that your files never leave your device. This eliminates the risks of server hacks, data breaches, or unauthorized access. Your files remain yours, always."
+      "question": "What does WebAssembly do here?",
+      "answer": "WASM modules package mature PDF engines so they can run at near-native speed inside a tab. That is how merge, compress, and convert tasks finish without installing desktop software or exposing files to a remote API."
     },
     "analytics": {
-      "question": "Do you use cookies or analytics to track me?",
-      "answer": "No. Free PDF Converter does not track you at all. We do not use cookies, analytics, or any tracking scripts, not even on the live website. We never know who you are or what you do with the tools."
+      "question": "Is analytics used on this site?",
+      "answer": "We use privacy-oriented site analytics (Google Analytics 4) to understand traffic patterns. That measures page views, not the contents of files you process locally. PDF bytes never leave your device for conversion."
     }
   },
   "support": {
