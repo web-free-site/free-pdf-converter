@@ -13,6 +13,7 @@ import {
 } from './indexing-policy.mjs';
 import { loadProductionEnv } from './load-production-env.mjs';
 import { applyServerTranslations } from './server-translations.mjs';
+import { applyLocalizedToolContent } from './localized-tool-content.mjs';
 
 loadProductionEnv();
 
@@ -35,6 +36,7 @@ const languages = I18N_LANGS.filter((file) => {
 });
 
 const OFFICIAL_DOCS_URL = `${OFFICIAL_SITE_URL}/docs`;
+const BRAND_NAME = process.env.VITE_BRAND_NAME || 'Free PDF Converter';
 
 const docsLanguages = completeDocsLanguages(
   path.resolve(__dirname, '../docs'),
@@ -132,7 +134,6 @@ function injectOrganizationLd(document) {
 }
 
 const BREADCRUMB_MARKER = 'data-bentopdf-breadcrumb';
-const BRAND_NAME = process.env.VITE_BRAND_NAME || 'Free PDF Converter';
 
 function buildLocalHomeHref(lang) {
   const langSegment = lang === 'en' ? '/' : `/${lang}`;
@@ -282,6 +283,7 @@ function processFileForLanguage(
   const contentStats = processPage(document, filenameNoExt, {
     translate: (id) => translations[lang].content[id] || null,
   });
+  applyLocalizedToolContent(document, filenameNoExt, lang);
   contentTotals[lang] ??= { found: 0, translated: 0, invalid: 0 };
   contentTotals[lang].found += contentStats.found;
   contentTotals[lang].translated += contentStats.translated;
@@ -294,7 +296,7 @@ function processFileForLanguage(
     title =
       tools[translationKey].pageTitle ||
       (tools[translationKey].name
-        ? `${tools[translationKey].name} - BentoPDF`
+        ? `${tools[translationKey].name} - ${BRAND_NAME}`
         : null);
     description = tools[translationKey].subtitle;
   }

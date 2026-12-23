@@ -64,7 +64,8 @@ const META_SELECTORS = [
 ];
 
 const PROTECTED_TERMS = [
-  'BentoPDF',
+  'Free PDF Converter',
+  'Convertisseur PDF Gratuit',
   'Hyper Compress',
   'Kura',
   'GitHub',

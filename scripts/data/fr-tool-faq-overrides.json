@@ -1,0 +1,90 @@
+{
+  "merge-pdf": {
+    "faqs": [
+      {
+        "q": "Quand utiliser le mode Fichier plutôt que le mode Page ?",
+        "a": "Le mode Fichier convient quand chaque PDF doit apporter ses pages dans l’ordre des fichiers, éventuellement limité par des plages comme 1-3, 5. Le mode Page affiche chaque feuille en vignette pour entrelacer des documents différents, par exemple une couverture entre deux chapitres."
+      },
+      {
+        "q": "Les signets de navigation sont-ils conservés ?",
+        "a": "Oui. La fusion passe par le moteur CoherentPDF (WebAssembly) dans votre navigateur : les signets de chaque source sont repris dans le PDF final, et les annotations ne sont pas aplaties."
+      },
+      {
+        "q": "Puis-je limiter les pages prises de chaque fichier ?",
+        "a": "En mode Fichier, saisissez une plage dans le champ Pages à côté du nom (par ex. 2, 4-7) ou laissez vide pour tout le document. En mode Page, vous choisissez les vignettes une par une."
+      },
+      {
+        "q": "À quoi sert l’option Conserver les étiquettes de page d’origine ?",
+        "a": "Désactivée, le PDF fusionné est numéroté 1 à N. Activée, les étiquettes d’origine (chiffres romains, préfixes) sont gardées, ce qui peut créer des doublons. Pour une numérotation visible à l’impression, utilisez ensuite <a href=\"/fr/page-numbers\" class=\"text-indigo-300 hover:text-indigo-400\">Numéros de page</a>."
+      },
+      {
+        "q": "Comment réduire un PDF fusionné devenu trop lourd ?",
+        "a": "Cochez Supprimer les polices en double si plusieurs fichiers embarquent la même police. Ensuite, passez le résultat dans <a href=\"/fr/compress-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Compresser un PDF</a> pour réencoder les images sans supprimer le texte sélectionnable."
+      },
+      {
+        "q": "Les formats de page mélangés restent-ils mélangés ?",
+        "a": "Chaque page garde sa taille et son orientation. Pour une taille uniforme à l’impression, utilisez <a href=\"/fr/fix-page-size\" class=\"text-indigo-300 hover:text-indigo-400\">Corriger la taille des pages</a> après la fusion."
+      },
+      {
+        "q": "Où s’exécute la fusion ?",
+        "a": "Entièrement dans votre navigateur sur web-free.site. Les fichiers choisis ne sont jamais envoyés à un service de conversion distant : le PDF fusionné est écrit localement dans vos téléchargements."
+      },
+      {
+        "q": "Que se passe-t-il avec des PDF protégés par mot de passe ?",
+        "a": "Un mot de passe d’ouverture vous est demandé à l’import. Les pages sont déchiffrées pour la fusion, mais le fichier téléchargé n’est pas chiffré sauf si vous ajoutez une protection avec <a href=\"/fr/protect-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">Protéger un PDF</a>."
+      }
+    ],
+    "uiHints": [
+      "Faites glisser les fichiers dans la liste pour définir l’ordre de fusion ; Ajouter d’autres fichiers n’efface pas l’ordre actuel.",
+      "Basculez entre mode Fichier et mode Page avec l’interrupteur au-dessus de la liste."
+    ]
+  },
+  "split-pdf": {
+    "faqs": [
+      {
+        "q": "La division envoie-t-elle mon PDF sur un serveur ?",
+        "a": "Non. Le découpage s’effectue localement dans l’onglet du navigateur sur web-free.site. Vos contrats et relevés ne quittent pas l’appareil."
+      },
+      {
+        "q": "Puis-je extraire plusieurs plages en une fois ?",
+        "a": "Oui. Indiquez plusieurs intervalles ou points de coupe selon les options du formulaire, puis téléchargez chaque extrait ou une archive selon l’outil."
+      },
+      {
+        "q": "Que faire si la numérotation ne correspond pas à l’aperçu ?",
+        "a": "Certains PDF numérisés contiennent des pages blanches comptées dans le total. Vérifiez les vignettes avant de valider la plage."
+      }
+    ]
+  },
+  "compress-pdf": {
+    "faqs": [
+      {
+        "q": "Où sont traités mes fichiers ?",
+        "a": "La compression s’exécute en WebAssembly dans votre navigateur sur web-free.site. Aucun octet n’est envoyé à un convertisseur cloud tiers."
+      },
+      {
+        "q": "Pourquoi la taille change peu parfois ?",
+        "a": "Les PDF surtout textuels ou déjà fortement compressés offrent peu de marge. Essayez un niveau plus élevé, une taille cible, ou la conversion en niveaux de gris."
+      },
+      {
+        "q": "Le texte recherchable est-il préservé ?",
+        "a": "En général oui : images et structure sont optimisées sans supprimer le texte sélectionnable, sauf si vous activez l’aplatissement ou la rasterisation volontairement."
+      }
+    ]
+  },
+  "pdf-to-word": {
+    "faqs": [
+      {
+        "q": "Mon document est-il envoyé dans le cloud ?",
+        "a": "Non. La conversion vers Word s’effectue dans le navigateur sur web-free.site lorsque le module WASM est chargé ; le fichier source reste sur votre machine."
+      },
+      {
+        "q": "Pourquoi la mise en page diffère-t-elle parfois ?",
+        "a": "Les PDF complexes (colonnes, polices embarquées) se convertissent mieux en édition qu’en reproduction pixel par pixel. Relisez le .docx avant envoi."
+      },
+      {
+        "q": "Les PDF scannés sont-ils pris en charge ?",
+        "a": "Les pages image seul donnent peu de texte éditable. Utilisez d’abord <a href=\"/fr/ocr-pdf\" class=\"text-indigo-300 hover:text-indigo-400\">OCR PDF</a> pour rendre le contenu recherchable."
+      }
+    ]
+  }
+}

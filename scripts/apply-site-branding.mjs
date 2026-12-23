@@ -26,6 +26,11 @@ function walk(dir, files = []) {
 function brandHtml(html) {
   let out = html.split(OFFICIAL).join(SITE_URL);
   out = out.replaceAll('https://bentopdf.com', SITE_URL);
+  out = out.replaceAll(
+    'https://hyper.bentopdf.com',
+    `${SITE_URL}/hyper-compress.html`
+  );
+  out = out.replaceAll('https://kura.bentopdf.com', `${SITE_URL}/kura.html`);
   out = out.replaceAll('http://www.bentopdf.com', SITE_URL);
   out = out.replaceAll('http://bentopdf.com', SITE_URL);
   out = out.replace(/\|\s*BentoPDF/g, `| ${BRAND}`);
