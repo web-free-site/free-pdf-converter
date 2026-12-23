@@ -2,6 +2,7 @@ import i18next from 'i18next';
 import HttpBackend from 'i18next-http-backend';
 import { setStoredItem } from '../utils/safe-storage.js';
 import { fillPlaceholders } from './placeholders.js';
+import { initGa4ToolTracking } from '../utils/ga4-events.js';
 import enCommon from '../../../public/locales/en/common.json';
 import enTools from '../../../public/locales/en/tools.json';
 
@@ -143,6 +144,8 @@ const domReady = (): Promise<void> =>
     : Promise.resolve();
 
 const I18N_READY_TIMEOUT_MS = 5000;
+
+initGa4ToolTracking();
 
 export const onPageReady = (callback: () => void | Promise<void>): void => {
   const i18nReady = Promise.race([

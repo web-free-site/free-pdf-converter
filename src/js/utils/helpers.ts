@@ -6,6 +6,7 @@ import { state, resetState } from '../state.js';
 import * as pdfjsLib from 'pdfjs-dist';
 import DOMPurify from 'dompurify';
 import type { DocumentInitParameters } from 'pdfjs-dist/types/src/display/api';
+import { trackFileDownloaded } from './ga4-events.js';
 
 const STANDARD_SIZES = {
   A4: { width: 595.28, height: 841.89 },
@@ -80,6 +81,7 @@ export const downloadFile = (blob: Blob, filename: string): void => {
   a.click();
   document.body.removeChild(a);
   URL.revokeObjectURL(url);
+  trackFileDownloaded();
 };
 
 export const readFileAsArrayBuffer = (
