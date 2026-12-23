@@ -65,12 +65,36 @@ function injectLegal(text) {
   return text;
 }
 
+const GA_LOADER_RE =
+  /<script\b[^>]*\bsrc=(["'])https:\/\/www\.googletagmanager\.com\/gtag\/js\?id=G-8DG5MK8YPM\1[^>]*>\s*<\/script>/gi;
+const GA_INLINE_RE =
+  /<script\b(?![^>]*\bsrc=)[^>]*>[\s\S]*?gtag\s*\(\s*['"]config['"]\s*,\s*['"]G-8DG5MK8YPM['"]\s*\)[\s\S]*?<\/script>/gi;
+const GA_COMMENT_RE = /<!--\s*Google tag \(gtag\.js\)\s*-->\s*/gi;
+
+function stripGtag(html) {
+  return html
+    .replace(GA_COMMENT_RE, '')
+    .replace(GA_LOADER_RE, '')
+    .replace(GA_INLINE_RE, '');
+}
+
+function gtagLoaderCount(html) {
+  return (html.match(GA_LOADER_RE) || []).length;
+}
+
 function injectGtag(text) {
-  if (text.includes(GA_ID) && text.includes('gtag/js')) return text;
-  const lower = text.toLowerCase();
+  const loaders = gtagLoaderCount(text);
+  const inlineCount = (text.match(GA_INLINE_RE) || []).length;
+  if (loaders === 1 && inlineCount === 1) return text;
+  let out =
+    loaders > 0 || inlineCount > 0 || text.includes(`gtag/js?id=${GA_ID}`)
+      ? stripGtag(text)
+      : text;
+  if (gtagLoaderCount(out) >= 1) return out;
+  const lower = out.toLowerCase();
   const idx = lower.lastIndexOf('</head>');
-  if (idx !== -1) return text.slice(0, idx) + GTAG + '\n' + text.slice(idx);
-  return text;
+  if (idx !== -1) return out.slice(0, idx) + GTAG + '\n' + out.slice(idx);
+  return out;
 }
 
 function inject(text) {
