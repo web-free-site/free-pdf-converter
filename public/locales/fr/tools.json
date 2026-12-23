@@ -25,7 +25,9 @@
   },
   "mergePdf": {
     "name": "Fusionner des PDF",
-    "subtitle": "Assembler plusieurs PDF en un seul fichier, tout en conservant les signets.",
+    "pageTitle": "Fusionner des PDF en ligne gratuit | Convertisseur PDF Gratuit",
+    "seoH1": "Fusionner des PDF en ligne gratuit - Dans le navigateur, sans envoi de fichiers",
+    "subtitle": "Assembler plusieurs PDF en un seul fichier dans votre navigateur, sans compte ni file d’attente cloud.",
     "retainPageLabels": "Conserver les étiquettes de page d'origine de chaque fichier",
     "retainPageLabelsHint": "Désactivé (par défaut) : le PDF fusionné utilise une numérotation naturelle 1–N. Activé : les étiquettes de page d'origine de chaque fichier sont conservées (peut produire des étiquettes en double).",
     "removeDuplicateFonts": "Supprimer les polices en double",
